@@ -23,5 +23,7 @@ export async function onRequestPost({ request, env }) {
     headers: { "content-type": "application/x-www-form-urlencoded", accept: "application/json" },
     body: new URLSearchParams({ email_address: email }).toString(),
   });
-  return ok({ ok: r.ok }, r.ok ? 200 : 502);
+  // Kit may hold server-sent sign-ups ("quarantined") until a person passes its check: hand that link to the browser.
+  const j = await r.json().catch(() => ({}));
+  return ok({ ok: r.ok, guard: j.status === "quarantined" && /^https:\/\/app\.kit\.com\//.test(j.url || "") ? j.url : undefined }, r.ok ? 200 : 502);
 }

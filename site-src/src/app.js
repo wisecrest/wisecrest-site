@@ -144,9 +144,20 @@ async function subscribe(e, f) {
   if (!em || !em.value) return false;
   b && (b.disabled = true);
   try {
-    const r = await fetch("/api/subscribe", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: em.value.trim() }) });
-    const d = await r.json().catch(() => ({}));
-    if (r.ok && d.ok) { toast(u("nl_ok")); f.reset(); } else toast(u("nl_err"));
+    // Send straight from the visitor's browser to Kit (Kit quarantines sign-ups sent from servers).
+    let d = null;
+    try {
+      const fd = new FormData(); fd.append("email_address", em.value.trim());
+      const r = await fetch("https://app.kit.com/forms/10259591/subscriptions", { method: "POST", body: fd, headers: { accept: "application/json" } });
+      d = await r.json();
+    } catch (x) { d = null; }
+    if (d && d.status === "success") { toast(u("nl_ok")); f.reset(); }
+    else if (d && d.status === "quarantined" && d.url) { toast(u("nl_ok")); f.reset(); window.open(d.url, "_blank", "noopener"); }
+    else {
+      const r = await fetch("/api/subscribe", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: em.value.trim() }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.ok) { toast(u("nl_ok")); f.reset(); if (j.guard) window.open(j.guard, "_blank", "noopener"); } else toast(u("nl_err"));
+    }
   } catch (err) { toast(u("nl_err")); }
   b && (b.disabled = false);
   return false;
