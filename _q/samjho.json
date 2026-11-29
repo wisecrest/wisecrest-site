@@ -1,10 +1,15 @@
 {
-  "next": 2,
+  "next": 3,
   "done": [
     {
       "n": 1,
       "topic": "Repo rate and your EMI",
       "date": "2026-11-29"
+    },
+    {
+      "n": 2,
+      "topic": "Inflation and the repo rate; bonds and FDs",
+      "date": "2026-11-30"
     }
   ],
   "plan": [
@@ -69,9 +74,7 @@
     "IPO basics (how they work, not picks)",
     "Digital rupee (e₹)"
   ],
-  "override": {
-    "for_date": "2026-11-30",
-    "topic": "How inflation and the RBI repo rate are connected — and what it does to bonds and FDs",
-    "brief": "Pradeep's request: explain it 'for dummies' so anyone can follow. Cover: (1) what inflation is, with a simple everyday example (₹100 shopping basket); (2) why RBI raises the repo rate when inflation is high — borrowing gets costlier, people and businesses spend a little less, prices cool; (3) that a repo hike works mainly by raising the PRICE of money, while CRR/open market operations change the AMOUNT of cash; (4) why RBI may hike even when inflation is food-driven (October 2026: CPI 6.09%, food 8.94%) — to stop expectations and second-round effects spreading, and to support the rupee; (5) effect on bonds: when rates rise, existing bond prices fall (simple seesaw example with a ₹1,000 bond paying 7% vs new bonds paying 7.5%); (6) effect on FDs: banks usually raise FD rates after a hike, so new FDs earn more, existing FDs stay at their old rate; (7) effect on EMIs (link back to Money Samjho #1). Use one simple analogy throughout (e.g. a thermostat or a car brake). Worked numbers calculated in Python. RBI decision is Friday 4 Dec 2026."
-  }
+  "skip_dates": [
+    "2026-11-30"
+  ]
 }
