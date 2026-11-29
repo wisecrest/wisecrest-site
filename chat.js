@@ -145,6 +145,7 @@
   fab.className = "wc-fab"; fab.type = "button";
   const panel = document.createElement("div");
   panel.className = "wc-panel"; panel.setAttribute("role", "dialog"); panel.setAttribute("aria-modal", "false");
+  fab.setAttribute("data-nosnippet", ""); panel.setAttribute("data-nosnippet", "");
   document.body.appendChild(fab); document.body.appendChild(panel);
 
   function frame() {

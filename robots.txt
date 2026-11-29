@@ -1,0 +1,23 @@
+# Wisecrest: free money tools and plain-English money news for India
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_q/
+Disallow: /search
+
+# AI search and assistants may read and cite the public pages
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_q/
+
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://wisecrest.in/sitemap.xml
