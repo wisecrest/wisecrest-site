@@ -1,0 +1,41 @@
+# Wisecrest
+
+> Wisecrest (wisecrest.in) is a free, independent money website for India. It explains gold, silver, crude oil, the rupee and RBI interest rates in plain English (and Hindi): what changed, why, and what it means for ordinary people. It also has 50+ free calculators for Indian tax, loans, savings and investing. Wisecrest gives information only, not financial advice, and does not sell loans, cards or policies.
+
+Pages are written by the Wisecrest editorial team from official sources such as RBI, the Income Tax Department, PIB, NSE/BSE and bank websites. See https://wisecrest.in/how-we-work for how facts are checked and corrected.
+
+## Markets today
+- [Gold rate today in India](https://wisecrest.in/gold-rate-today): latest gold price move, trend and the news behind it
+- [Silver rate today](https://wisecrest.in/silver-rate-today)
+- [Crude oil price (Brent) and India impact](https://wisecrest.in/crude-oil-price)
+- [Rupee vs dollar, euro, pound, dirham](https://wisecrest.in/rupee-dollar-rate)
+- [RBI repo rate, inflation and bond yields](https://wisecrest.in/interest-rates-rbi)
+- [Money calendar: tax dates, RBI meetings, deadlines](https://wisecrest.in/money-calendar)
+- [Updates: short money news explainers](https://wisecrest.in/updates)
+
+## Calculators
+- [All calculators](https://wisecrest.in/calculators)
+- [Old vs new tax regime](https://wisecrest.in/calculators/old-vs-new-tax-regime-calculator)
+- [Income tax calculator](https://wisecrest.in/calculators/income-tax-calculator)
+- [Home loan EMI](https://wisecrest.in/calculators/home-loan-emi-calculator)
+- [FD calculator (real return)](https://wisecrest.in/calculators/fd-calculator)
+- [SIP calculator](https://wisecrest.in/calculators/sip-calculator)
+- [PPF calculator](https://wisecrest.in/calculators/ppf-calculator)
+- [HRA exemption](https://wisecrest.in/calculators/hra-exemption-calculator)
+- [Gratuity](https://wisecrest.in/calculators/gratuity-calculator)
+- [Gold jewellery price](https://wisecrest.in/calculators/gold-jewellery-price-calculator)
+
+## Learn
+- [Guides and Money Samjho (beginner explainers)](https://wisecrest.in/learn)
+- [Is my money safe if a bank fails? (DICGC)](https://wisecrest.in/learn/is-my-money-safe-if-bank-fails)
+- [UPI safety rules](https://wisecrest.in/learn/upi-safety-rules)
+- [Lost money to fraud? What to do now](https://wisecrest.in/learn/lost-money-to-fraud)
+- [Credit score (CIBIL) explained](https://wisecrest.in/learn/cibil-score-explained)
+- [FD rates of Indian banks](https://wisecrest.in/fd-rates)
+- [Government schemes](https://wisecrest.in/government-schemes)
+- [Glossary of money words](https://wisecrest.in/glossary)
+
+## About
+- [About Wisecrest](https://wisecrest.in/about)
+- [Disclaimer](https://wisecrest.in/disclaimer)
+- [Contact](https://wisecrest.in/contact)

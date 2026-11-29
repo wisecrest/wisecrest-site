@@ -1,0 +1,52 @@
+# Rebuilds every page of wisecrest.in (and the chat's knowledge file kb.json) from site-src/.
+# Free: runs on GitHub's computers (public repo). Uses no paid service and no Claude usage.
+name: Rebuild website
+
+on:
+  workflow_run:
+    workflows: ["Money Pulse daily update"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["site-src/**", "chat.js"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-site
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright (uses the Chrome already on the runner)
+        run: pip install playwright==1.49.1
+      - name: Build, prerender, publish
+        working-directory: site-src
+        run: |
+          python build.py
+          python prerender.py ..
+          sh publish.sh ..
+      - name: Commit if anything changed
+        run: |
+          git config user.name "wisecrest-bot"
+          git config user.email "info@wisecrest.in"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Rebuild website pages and chat knowledge (automatic)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
