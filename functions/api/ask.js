@@ -8,7 +8,13 @@
  *    used up, Cloudflare returns an error, this function answers {fallback:true}, and the
  *    chat shows normal search results instead. Nothing is billed on the free plan.
  *  - Never upgrade the account to Workers Paid.
- *  - Only "@cf/..." Workers AI models. Never put third-party models here.
+ *  - Only "@cf/..." Workers AI models in MODEL.
+ *
+ * Gemini (added 29 Nov 2026, Pradeep's choice): if the secret GEMINI_API_KEY is set
+ * (a FREE key from Google AI Studio, on a project with NO billing account), questions go to
+ * Google Gemini first. Any Gemini error (free limit reached, busy, slow) → Workers AI → search.
+ * Without billing, Google cannot charge. Never add billing to that Google project.
+ * Note: Google may use free-tier requests to improve its products (stated in the privacy page).
  *
  * Privacy: questions are not stored or logged by this code.
  * The AI never does maths: it only picks a calculator + the numbers the visitor typed.
@@ -83,7 +89,36 @@ function extractJson(text) {
   try { return JSON.parse(text.slice(a, b + 1)); } catch (e) { return null; }
 }
 
-async function runModel(env, system, user, maxTokens) {
+// Free Gemini model. Override with the plain variable GEMINI_MODEL if Google renames it.
+const GEMINI_MODEL = "gemini-flash-lite-latest";
+
+async function runGemini(env, system, user, maxTokens, wantJson) {
+  const model = (env.GEMINI_MODEL || GEMINI_MODEL).replace(/[^\w.-]/g, "");
+  const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 9000);
+  try {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: "POST", signal: ctl.signal,
+      headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: system }] },
+        contents: [{ role: "user", parts: [{ text: user }] }],
+        generationConfig: { temperature: 0.2, maxOutputTokens: Math.max(1024, maxTokens * 4), ...(wantJson ? { responseMimeType: "application/json" } : {}) }
+      })
+    });
+    if (!r.ok) throw new Error("gemini " + r.status);
+    const j = await r.json();
+    const parts = j?.candidates?.[0]?.content?.parts || [];
+    const text = parts.filter(p => !p.thought && typeof p.text === "string").map(p => p.text).join("").trim();
+    if (!text) throw new Error("gemini empty");
+    return text;
+  } finally { clearTimeout(timer); }
+}
+
+async function runModel(env, system, user, maxTokens, wantJson) {
+  if (env.GEMINI_API_KEY) {
+    try { return await runGemini(env, system, user, maxTokens, wantJson); } catch (e) { /* fall through to Workers AI */ }
+  }
+  if (!env.AI) throw new Error("no-ai");
   const out = await env.AI.run(MODEL, {
     messages: [{ role: "system", content: system }, { role: "user", content: user }],
     max_tokens: maxTokens,
@@ -137,7 +172,7 @@ function buildExplainPrompt(b) {
 /* ---------- handlers ---------- */
 export async function onRequestPost({ request, env }) {
   if (!hostAllowed(request)) return json({ error: "forbidden" }, 403);
-  if (!env.AI) return json({ fallback: true, why: "ai-not-bound" });
+  if (!env.AI && !env.GEMINI_API_KEY) return json({ fallback: true, why: "ai-not-bound" });
 
   const raw = await request.text();
   if (raw.length > MAX_BODY) return json({ error: "too-large" }, 413);
@@ -150,7 +185,7 @@ export async function onRequestPost({ request, env }) {
       const text = await runModel(env, EXPLAIN_SYSTEM, buildExplainPrompt(b), 180);
       return json({ text: s(text, 900) });
     }
-    const text = await runModel(env, PICK_SYSTEM, buildPickPrompt(b), 260);
+    const text = await runModel(env, PICK_SYSTEM, buildPickPrompt(b), 260, true);
     const j = extractJson(text);
     if (!j) return json({ say: s(text, 500), tool: "", values: {}, guides: [], ask: "" });
     const values = {};

@@ -17,7 +17,7 @@
     hello: ["Hi! Ask any money question in English, Hindi or Hinglish. I'll open the right Wisecrest calculator with your numbers filled in.", "नमस्ते! पैसे का कोई भी सवाल अंग्रेज़ी, हिंदी या हिंग्लिश में पूछें। मैं सही Wisecrest कैलकुलेटर आपके नंबरों के साथ खोल दूँगा।"],
     ph: ["Type your question…", "अपना सवाल लिखें…"],
     send: ["Send", "भेजें"],
-    fine: ["Information only, not financial advice. Answers come from Wisecrest's own pages and calculators. Please don't type PAN, Aadhaar, phone or account numbers.", "सिर्फ़ जानकारी, वित्तीय सलाह नहीं। जवाब Wisecrest के अपने पेज और कैलकुलेटर से आते हैं। PAN, आधार, फ़ोन या खाता नंबर न लिखें।"],
+    fine: ["Information only, not financial advice. Answers come from Wisecrest's own pages and calculators. Questions are processed by Google Gemini. Please don't type PAN, Aadhaar, phone or account numbers.", "सिर्फ़ जानकारी, वित्तीय सलाह नहीं। जवाब Wisecrest के अपने पेज और कैलकुलेटर से आते हैं। सवाल Google Gemini से प्रोसेस होते हैं। PAN, आधार, फ़ोन या खाता नंबर न लिखें।"],
     thinking: ["Thinking…", "सोच रहा हूँ…"],
     calc: ["Calculating…", "हिसाब लगा रहा हूँ…"],
     open: ["Open full calculator", "पूरा कैलकुलेटर खोलें"],
