@@ -85,6 +85,23 @@
       current: current ? Object.entries(current).map(([k, v]) => k + "=" + v).join(", ") : undefined
     };
   }
+  /* "Common questions" from the gold/silver pages and calculator pages, best matches first */
+  const HI_WORDS = { "सोना": "gold", "सोने": "gold", "गोल्ड": "gold", "चाँदी": "silver", "चांदी": "silver", "हॉलमार्क": "hallmark huid", "गहने": "jewellery", "गहना": "jewellery", "जेवर": "jewellery", "मेकिंग": "making", "शुद्धता": "purity 24k 22k", "कैरेट": "24k 22k 18k", "भाव": "rate price", "दाम": "rate price", "जीएसटी": "gst", "टैक्स": "tax", "किराया": "rent hra", "ग्रेच्युटी": "gratuity", "पीएफ": "epf pf", "लोन": "loan", "ईएमआई": "emi" };
+  const HL_WORDS = { sona: "gold", sone: "gold", chandi: "silver", gehne: "jewellery", gehna: "jewellery", zevar: "jewellery", bhav: "rate price", daam: "rate price", shuddh: "purity", kiraya: "rent hra" };
+  function faqCtx(q, toolIds) {
+    if (typeof GOLD_FAQ === "undefined") return [];
+    let words = q.toLowerCase();
+    for (const [k, v] of Object.entries(HI_WORDS)) if (words.includes(k)) words += " " + v;
+    for (const [k, v] of Object.entries(HL_WORDS)) if (new RegExp("\\b" + k + "\\b").test(words)) words += " " + v;
+    const ws = new Set(words.split(/[^a-z0-9]+/).filter(x => x.length > 2 && !["the", "and", "for", "what", "how", "why", "does", "with", "kya", "hai", "kaise"].includes(x)));
+    const all = [];
+    const val = a => typeof a === "function" ? a() : a;
+    GOLD_FAQ.forEach(([qq, a]) => all.push([qq, val(a), "gold"]));
+    SILVER_FAQ.forEach(([qq, a]) => all.push([qq, val(a), "silver"]));
+    Object.entries(TOOL_EXTRA).forEach(([id, x]) => x.faq.forEach(([qq, a]) => all.push([qq, a, id])));
+    const score = ([qq, a, tag]) => { const t = (qq + " " + tag).toLowerCase(), b = a.toLowerCase(); let n = toolIds.includes(tag) ? 2 : 0; ws.forEach(w => { if (t.includes(w)) n += 2; else if (b.includes(w)) n += 1; }); return n; };
+    return all.map(x => [score(x), x]).filter(([n]) => n >= 2).sort((a, b) => b[0] - a[0]).slice(0, 4).map(([, x]) => ({ q: x[0], a: x[1] }));
+  }
   const catalog = () => TOOLS.map(t => t.id + " = " + en(t.n)).join("; ");
   function guideCtx(g, withText) {
     return { id: g.id, title: en(g.t), summary: en(g.s), text: withText ? strip(T(g.b)).slice(0, 900) : undefined };
@@ -266,7 +283,8 @@
         q, ui: LANG, lang, facts: facts(), catalog: catalog(),
         tools: toolIds.slice(0, 5).map(id => spec(TOOL[id], last && last.id === id ? last.vals : null)),
         guides: guideIds.map((id, n) => GUIDES.find(g => g.id === id)).filter(Boolean).map((g, n) => guideCtx(g, n === 0)),
-        history: hist.slice(-4)
+        history: hist.slice(-4),
+        faq: faqCtx(q + " " + sc.q, toolIds)
       };
       let res = await post(body);
 
@@ -303,7 +321,7 @@
         hist.push({ r: "u", t: q }, { r: "a", t: `[opened ${t.id} calculator with ${Object.entries(used).map(([k, v]) => k + "=" + v).join(", ") || "default values"}] ${text}`.slice(0, 300) });
       } else {
         wait.remove();
-        const gsrc = [q, facts()].concat((res.guides || []).map(id => GUIDES.find(g => g.id === id)).filter(Boolean).map(g => strip(T(g.b)) + " " + strip(g.b[0]) + " " + en(g.s) + " " + en(g.t)));
+        const gsrc = [q, facts()].concat((body.faq || []).map(f => f.q + " " + f.a)).concat((res.guides || []).map(id => GUIDES.find(g => g.id === id)).filter(Boolean).map(g => strip(T(g.b)) + " " + strip(g.b[0]) + " " + en(g.s) + " " + en(g.t)));
         let text = res.ask || res.say || "";
         if (!text || !numbersOk(text, gsrc)) text = res.offtopic ? w("nothing") : (lang === "hi" ? W.found[1] : W.found[0]);
         add("a", text);
