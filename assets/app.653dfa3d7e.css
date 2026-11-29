@@ -458,3 +458,12 @@ body[data-theme="govt"]{--a1:#ff9933;--a2:#22c55e}
 .upd{max-width:760px}.upd .upd-img{width:100%;max-width:520px;border-radius:18px;margin:8px 0 20px;display:block;border:1px solid rgba(255,255,255,.08)}
 .upd h2{margin-top:28px}.upd .srcs{margin-top:26px;padding:14px 16px;border-radius:14px;background:var(--glass);border:1px solid rgba(255,255,255,.08);font-size:14px}.upd .srcs ul{margin:6px 0 0;padding-left:18px}.upd .srcs a{color:var(--acc)}
 .catblock.samjho h2 small{font-size:14px;font-weight:500;color:#94a3b8;margin-left:8px}
+/* SEO content blocks */
+.faq{display:grid;gap:10px}
+.faq details{padding:14px 16px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:800;opacity:.6}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin-top:10px;line-height:1.6}
+.seo-x p{margin-top:8px;line-height:1.65}
