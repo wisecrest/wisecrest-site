@@ -114,9 +114,11 @@ async function runGemini(env, system, user, maxTokens, wantJson) {
   } finally { clearTimeout(timer); }
 }
 
+let VIA = "workers-ai", GEMINI_ERR = "";
 async function runModel(env, system, user, maxTokens, wantJson) {
+  VIA = "workers-ai"; GEMINI_ERR = "";
   if (env.GEMINI_API_KEY) {
-    try { return await runGemini(env, system, user, maxTokens, wantJson); } catch (e) { /* fall through to Workers AI */ }
+    try { const t = await runGemini(env, system, user, maxTokens, wantJson); VIA = "gemini"; return t; } catch (e) { GEMINI_ERR = String(e.message || e).slice(0, 60); }
   }
   if (!env.AI) throw new Error("no-ai");
   const out = await env.AI.run(MODEL, {
@@ -183,11 +185,11 @@ export async function onRequestPost({ request, env }) {
   try {
     if (b.mode === "explain") {
       const text = await runModel(env, EXPLAIN_SYSTEM, buildExplainPrompt(b), 180);
-      return json({ text: s(text, 900) });
+      return json({ text: s(text, 900), via: VIA, gerr: GEMINI_ERR });
     }
     const text = await runModel(env, PICK_SYSTEM, buildPickPrompt(b), 260, true);
     const j = extractJson(text);
-    if (!j) return json({ say: s(text, 500), tool: "", values: {}, guides: [], ask: "" });
+    if (!j) return json({ say: s(text, 500), tool: "", values: {}, guides: [], ask: "", via: VIA, gerr: GEMINI_ERR });
     const values = {};
     if (j.values && typeof j.values === "object") {
       for (const [k, v] of Object.entries(j.values).slice(0, 15)) {
@@ -200,7 +202,8 @@ export async function onRequestPost({ request, env }) {
       values,
       guides: arr(j.guides, 3).map(g => s(g, 30)),
       ask: s(j.ask, 300),
-      offtopic: j.offtopic === true
+      offtopic: j.offtopic === true,
+      via: VIA, gerr: GEMINI_ERR
     });
   } catch (e) {
     // Free daily limit reached, model busy, or any other error → browser falls back to search.
