@@ -42,6 +42,7 @@ Skip if NSE was closed today (check the NSE holiday list). One post, **values on
 - **Big move:** if Nifty or Sensex moved **≥1.5%** today, ALSO write a separate `news` post (topic `market`) stating what moved and the reported reason, with source. No advice.
 
 ### `samjho` — daily ~3:30 pm Irish time: **Money Samjho #N**
+- **Always write for complete beginners ("for dummies").** Assume the reader has never studied finance: no jargon without a one-line plain explanation, short sentences, everyday Indian examples (a ₹100 shopping basket, a home loan EMI, an FD at the local bank), and **one simple analogy carried through the whole thread** (e.g. a car brake, a thermostat, a seesaw). If a 15-year-old couldn't follow a sentence, rewrite it.
 - N = `_q/samjho.json` → `next`. After writing, increase `next` and append to `done`.
 - **Topic override:** if `_q/samjho.json` has an `override` whose `for_date` is today (or earlier), write exactly that topic following its `brief`, then delete the `override` key. Otherwise:
 - Topic: if a big money event is happening this week (e.g. RBI decision, Budget, CPI release), explain the concept behind it; otherwise take the next unused topic from `plan`.
