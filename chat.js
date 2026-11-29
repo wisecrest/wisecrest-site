@@ -102,6 +102,7 @@
     const score = ([qq, a, tag]) => { const t = (qq + " " + tag).toLowerCase(), b = a.toLowerCase(); let n = toolIds.includes(tag) ? 2 : 0; ws.forEach(w => { if (t.includes(w)) n += 2; else if (b.includes(w)) n += 1; }); return n; };
     return all.map(x => [score(x), x]).filter(([n]) => n >= 2).sort((a, b) => b[0] - a[0]).slice(0, 4).map(([, x]) => ({ q: x[0], a: x[1] }));
   }
+  const bankTable = () => BANKS.map(b => `${b.n} (${b.s}), effective ${b.d}: ` + [1, 2, 3, 5].map(n => `${n}-yr ${b.r[n] != null ? b.r[n] + "%" : "n/a"} / senior ${b.sr[n] != null ? b.sr[n] + "%" : "n/a"}`).join(", ") + (b.sp ? `; special: ${en(b.sp)}` : "") + (b.sb != null ? `; savings a/c ${b.sb}%` : "")).join("\n");
   const catalog = () => TOOLS.map(t => t.id + " = " + en(t.n)).join("; ");
   function guideCtx(g, withText) {
     return { id: g.id, title: en(g.t), summary: en(g.s), text: withText ? strip(T(g.b)).slice(0, 900) : undefined };
@@ -280,6 +281,7 @@
       if (last && TOOL[last.id] && !toolIds.includes(last.id)) toolIds.unshift(last.id);
       const guideIds = hits.filter(h => h.h.startsWith("#g-")).map(h => h.h.slice(3)).slice(0, 3);
       const body = {
+        mode: "answer", bank_table: bankTable(),
         q, ui: LANG, lang, facts: facts(), catalog: catalog(),
         tools: toolIds.slice(0, 5).map(id => spec(TOOL[id], last && last.id === id ? last.vals : null)),
         guides: guideIds.map((id, n) => GUIDES.find(g => g.id === id)).filter(Boolean).map((g, n) => guideCtx(g, n === 0)),
@@ -319,6 +321,14 @@
         add("a", text + (missing ? "\n\n" + w("change") : ""));
         last = { id: t.id, vals: Object.fromEntries(t.in.filter(i => i.t !== "txt" && i.t !== "area").map(i => [i.id, vals[i.id]])) };
         hist.push({ r: "u", t: q }, { r: "a", t: `[opened ${t.id} calculator with ${Object.entries(used).map(([k, v]) => k + "=" + v).join(", ") || "default values"}] ${text}`.slice(0, 300) });
+      } else if (res.via === "gemini-site") {
+        wait.remove();
+        let text = res.ask || res.say || "";
+        if (!text || !res.verified) text = res.offtopic ? w("nothing") : (lang === "hi" ? W.found[1] : W.found[0]);
+        add("a", text);
+        if (res.links && res.links.length && res.verified) addNode(linkList(res.links.map(l => ({ ic: "📄", t: [l.t, l.t], s: W.read, h: l.u }))));
+        else if (!res.ask && !res.offtopic) addNode(searchLinks(sc.q));
+        hist.push({ r: "u", t: q }, { r: "a", t: text.slice(0, 300) });
       } else {
         wait.remove();
         const gsrc = [q, facts()].concat((body.faq || []).map(f => f.q + " " + f.a)).concat((res.guides || []).map(id => GUIDES.find(g => g.id === id)).filter(Boolean).map(g => strip(T(g.b)) + " " + strip(g.b[0]) + " " + en(g.s) + " " + en(g.t)));
