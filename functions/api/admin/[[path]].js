@@ -192,6 +192,30 @@ async function loadQueue(env, url) {
   return posts.map((p) => ({ ...p, ...(state[p.id] || {}) }));
 }
 
+// ---------- publishing approved posts to the website ----------
+// A post goes on wisecrest.in only when it is marked posted AND has a website version AND "show on website" is on.
+async function syncWebsite(env, url, id) {
+  const item = (await loadQueue(env, url)).find((p) => p.id === id);
+  let index = JSON.parse((await env.ADMIN.get("pub-index")) || "[]").filter((i) => i.id !== id);
+  const live = item && item.web && (item.status || "pending") === "posted" && item.showOnWeb !== false;
+  if (live) {
+    const w = item.web;
+    const pub = {
+      id, kind: w.kind || "news", topic: w.topic || "neo", title: w.title, summary: w.summary || "",
+      body: w.body || "", sources: w.sources || [], samjho: w.samjho || null, events: w.events || null,
+      date: w.date || (item.statusAt || new Date().toISOString()).slice(0, 10),
+      image: item.image || null, publishedAt: item.statusAt || new Date().toISOString(),
+    };
+    await env.ADMIN.put("pub:" + id, JSON.stringify(pub));
+    index.unshift({ id, kind: pub.kind, topic: pub.topic, title: pub.title, summary: pub.summary, date: pub.date, image: !!pub.image, samjho: pub.samjho, publishedAt: pub.publishedAt });
+    index.sort((a, b) => (b.date + b.publishedAt).localeCompare(a.date + a.publishedAt));
+  } else {
+    await env.ADMIN.delete("pub:" + id);
+  }
+  await env.ADMIN.put("pub-index", JSON.stringify(index.slice(0, 500)));
+  return !!live;
+}
+
 // ---------- Web Push (notifications to the iPhone Home Screen app) ----------
 // Pushes carry no content: the phone wakes up and shows "N new posts ready".
 async function vapidKeys(env) {
@@ -374,9 +398,11 @@ export async function onRequest({ request, env, params }) {
       const cur = state[id] || {};
       if (Array.isArray(body.parts)) cur.parts = body.parts.slice(0, 25).map((t) => String(t).slice(0, 4000));
       if (["pending", "posted", "skipped"].includes(body.status)) { cur.status = body.status; cur.statusAt = new Date().toISOString(); }
+      if (typeof body.showOnWeb === "boolean") cur.showOnWeb = body.showOnWeb;
       state[id] = cur;
       await env.ADMIN.put("post-state", JSON.stringify(state));
-      return json({ ok: true });
+      const onWebsite = (body.status !== undefined || body.showOnWeb !== undefined) ? await syncWebsite(env, url, id) : undefined;
+      return json({ ok: true, onWebsite });
     }
     // --- notifications: logged-in parts ---
     if (path === "push/subscribe" && method === "POST") {
