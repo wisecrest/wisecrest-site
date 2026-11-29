@@ -156,7 +156,7 @@ function buildPickPrompt(b) {
   }
   const faq = arr(b.faq, 4);
   if (faq.length) {
-    lines.push("COMMON QUESTIONS ANSWERED ON WISECREST (you may answer from these, copying facts and numbers exactly):");
+    lines.push("COMMON QUESTIONS ANSWERED ON WISECREST (English; you may answer from these, keeping every fact and number exactly, but write your reply in the LANGUAGE given below):");
     for (const f of faq) lines.push(`- Q: ${s(f.q, 160)}\n  A: ${s(f.a, 600)}`);
   }
   const hist = arr(b.history, 4).map(h => `${h.r === "a" ? "Wisecrest" : "Visitor"}: ${s(h.t, 300)}`).join("\n");
