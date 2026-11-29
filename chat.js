@@ -62,7 +62,7 @@
     return q;
   }
   const numsIn = q => (q.match(/\d+(?:\.\d+)?/g) || []).map(Number);
-  const HINGLISH = /\b(kya|kaise|kitna|kitni|kitne|hai|hain|ka|ki|ke|ko|mein|mai|pe|aur|ya|nahi|nahin|mera|meri|mere|mujhe|aap|saal|mahina|mahine|karu|karna|karein|milega|milegi|milta|lagega|hoga|hogi|chahiye|batao|bataye|wala|wali|kab|kyun|agar|toh|bhi|abhi|kaun|konsa|kaunsa|kitne|paisa|paise|byaj|kar)\b/gi;
+  const HINGLISH = /\b(kya|kaise|kitna|kitni|kitne|hai|hain|ka|ki|ke|ko|mein|mai|pe|aur|ya|nahi|nahin|mera|meri|mere|mujhe|aap|saal|mahina|mahine|karu|karna|karein|milega|milegi|milta|lagega|hoga|hogi|chahiye|batao|bataye|wala|wali|kab|kyun|agar|toh|bhi|abhi|kaun|konsa|kaunsa|kitne|paisa|paise|byaj|kar|konse|kaunse|kis|kisme|kahan|me|mil|rha|raha|rahi|rhi|jayda|jyada|zyada|sabse|accha|achha|acha|dena|lena|bata|samjhao|hota|hoti)\b/gi;
   const langOf = q => /[ऀ-ॿ]/.test(q) ? "hi" : ((q.match(HINGLISH) || []).length >= 2 ? "hinglish" : "en");
   // Every number the AI writes must come from the site's own data; otherwise its text is not shown.
   function numbersOk(text, sources) {
