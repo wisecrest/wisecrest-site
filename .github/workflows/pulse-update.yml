@@ -1,0 +1,30 @@
+# Free daily refresh of currency and Brent data for wisecrest.in.
+# Public repository = GitHub Actions minutes are free; no card or billing is involved.
+# To stop it: GitHub → Actions → "Money Pulse daily update" → ••• → Disable workflow.
+name: Money Pulse daily update
+on:
+  schedule:
+    - cron: "23 16 * * 1-5"   # 16:23 UTC (9:53 pm IST) on weekdays, after the ECB publishes
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: pulse-update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install xlrd==2.0.1
+      - run: python scripts/update_pulse.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data/pulse.json; then echo "No change"; exit 0; fi
+          git config user.name "wisecrest-bot"
+          git config user.email "info@wisecrest.in"
+          git add data/pulse.json
+          git commit -m "Money Pulse: daily data update"
+          git push
