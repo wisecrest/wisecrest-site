@@ -119,7 +119,7 @@ const CITY = {
   hyderabad: ["Hyderabad", "हैदराबाद", "Hyderabad's jewellery market is centred around the old city near Charminar and in Abids."]
 };
 const GOLD_FAQ = [
-  ["What is the gold rate today in India?", () => `The IBJA 24K (999) benchmark was ${inr(PULSE.gold.v)} per 10 grams on ${fmtDate(PULSE.gold.d)}, before 3% GST and making charges. 22K is about ${inr(Math.round(PULSE.gold.v * 0.916))} per 10 grams.`],
+  ["What is the gold rate today in India?", () => `The IBJA 24K (999) benchmark was ${inr(PULSE.gold.v)} per 10 grams on ${fmtDate(PULSE.gold.d)}, before 3% GST and making charges. 22K is about ${inr(Math.round(gPur(0.916)))} per 10 grams.`],
   ["What is the difference between 24K, 22K and 18K gold?", () => "24K is 99.9% pure and is used for coins and bars. 22K (91.6% pure) is the usual jewellery gold. 18K (75% pure) is used for stone-set and lightweight jewellery. Lower purity means a lower price per gram."],
   ["Why is gold priced differently in each city?", () => "Local taxes, transport, dealer margins and demand add a small premium, so city rates differ from the national IBJA benchmark by a few hundred rupees per 10 grams."],
   ["How much will I pay for gold jewellery?", () => "Gold value (rate × weight) plus making charges (often 8–25%) plus 3% GST on the total. Use the gold jewellery price calculator to work it out."],
@@ -145,10 +145,10 @@ function toolExtra(id) {
 function purityTable(k) {
   const v = PULSE[k].v;
   if (k === "gold") {
-    const row = (l, f) => { const g = v * f / 10; return `<tr><td>${l}</td><td class="n">${inr(Math.round(g))}</td><td class="n">${inr(Math.round(g * 8))}</td><td class="n">${inr(Math.round(g * 10))}</td></tr>`; };
+    const row = (l, f) => { const g = gPur(f) / 10; return `<tr><td>${l}</td><td class="n">${inr(Math.round(g))}</td><td class="n">${inr(Math.round(g * 8))}</td><td class="n">${inr(Math.round(g * 10))}</td></tr>`; };
     return `<div class="card glass"><h2 class="st" style="margin-top:0">${T(["Gold rate today: 24K, 22K and 18K", "आज का सोने का भाव: 24K, 22K, 18K"])}</h2>
     <div class="tw"><table class="t"><thead><tr><th>${T(["Purity", "शुद्धता"])}</th><th class="n">1 g</th><th class="n">8 g</th><th class="n">10 g</th></tr></thead><tbody>${row("24K (999)", 1)}${row("22K (916)", 0.916)}${row("18K (750)", 0.75)}</tbody></table></div>
-    <p class="meta" style="margin-top:8px">${T([`Worked out from the IBJA 999 benchmark of ${fmtDate(PULSE.gold.d)}. Before 3% GST and making charges. 22K and 18K are approximate.`, `${fmtDate(PULSE.gold.d)} के IBJA 999 भाव से निकाला गया। 3% GST और मेकिंग चार्ज अलग। 22K और 18K लगभग।`])}</p></div>`;
+    <p class="meta" style="margin-top:8px">${T([`${gPurIsIbja(0.916) ? "Rates published by IBJA (ibjarates.com) for" : "Worked out from the IBJA 999 benchmark of"} ${fmtDate(PULSE.gold.d)}. Before 3% GST and making charges. ${gPurIsIbja(0.916) ? "22K and 18K are IBJA's own published rates." : "22K and 18K are approximate."}`, `${fmtDate(PULSE.gold.d)} के IBJA 999 भाव से निकाला गया। 3% GST और मेकिंग चार्ज अलग। 22K और 18K लगभग।`])}</p></div>`;
   }
   const row = (l, q) => `<tr><td>${l}</td><td class="n">${inr(Math.round(v * q / 1000))}</td></tr>`;
   return `<div class="card glass"><h2 class="st" style="margin-top:0">${T(["Silver rate today", "आज का चाँदी का भाव"])}</h2>

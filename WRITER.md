@@ -71,6 +71,28 @@ RBI announcements, government decisions (duty, tax, GST, small savings, fuel), n
 - If nothing qualifies: **change nothing and do not commit** (so no notification is sent).
 - Never cover a story already in `covered.json`. Don't duplicate what the `morning` post already covered unless there is genuinely new information.
 
+### `rates` — Monday–Friday, about 5:40 pm India time: **gold / silver / city rates check**
+This job does NOT write an X post. It drafts the day's rates for the website; Pradeep approves them in BB Admin ("✅ Approve – update website") and only then do they appear on wisecrest.in.
+1. **Gold and silver: IBJA only** (India Bullion and Jewellers Association, https://ibjarates.com). Open the page with WebFetch and read the latest **PM** rates (published ~5:05 pm IST on business days; use AM only if PM is not out yet and say so in `note`). Take: gold 999 (24K), 995, 916 (22K), 750 (18K), 585 (14K) per **10 g**, and silver 999 per **kg**, plus the date. If IBJA cannot be opened, you may use a news report that clearly quotes that day's IBJA rate (name it in `sources`). If you cannot confirm the IBJA numbers, **do not draft** – reply "IBJA rates not confirmed".
+2. **City rates** (24K and 22K per 10 g, silver per kg) for Delhi, Mumbai, Chennai, Kolkata, Bengaluru, Hyderabad from one reputable source that lists all of them for today (e.g. Business Today, Goodreturns, Economic Times). Use the same source for every city; `null` where it gives no silver price. Hindi names: दिल्ली, मुंबई, चेन्नई, कोलकाता, बेंगलुरु, हैदराबाद.
+3. Check: numbers must be in the right range (gold 999 per 10 g roughly ₹50,000–₹5,00,000; 916 ≈ 91–92% of 999; 750 ≈ 75%), and a move of more than 6% from the last approved rate needs a second source (say so in `note`). No IBJA rates on Saturdays, Sundays and central government holidays: then don't draft.
+4. Add ONE queue item (no image, no `web`):
+```json
+{"id": "2026-12-01-rates", "type": "Rates check", "when": "Tue 1 Dec, 17:40 IST",
+ "parts": ["Gold 24K ₹1,26,299 · 22K ₹1,15,690 · Silver ₹1,54,300/kg (IBJA PM, 1 Dec)"],
+ "note": "IBJA PM rates opened at ibjarates.com 17:35 IST. Cities: Business Today, 1 Dec.",
+ "rates": {
+   "gold":   {"d": "2026-12-01", "v": 126299, "session": "PM", "pur": {"995": 125793, "916": 115690, "750": 94724, "585": 73885},
+              "src": ["India Bullion and Jewellers Association (IBJA), ibjarates.com – 999 PM rate, excl. 3% GST & making charges", "इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन (IBJA), ibjarates.com – 999 PM भाव, 3% GST और मेकिंग चार्ज अलग"]},
+   "silver": {"d": "2026-12-01", "v": 154300, "session": "PM",
+              "src": ["India Bullion and Jewellers Association (IBJA), ibjarates.com – 999 PM rate, excl. 3% GST", "इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन (IBJA), ibjarates.com – 999 PM भाव, 3% GST अलग"]},
+   "cities": {"d": "2026-12-01", "src": "Business Today, 1 Dec 2026", "rows": [["Delhi", "दिल्ली", 125560, 115097, 153100], ["Mumbai", "मुंबई", 125770, 115289, 153360]]},
+   "sources": [{"name": "IBJA rates", "url": "https://ibjarates.com/"}, {"name": "Business Today city rates", "url": "https://…"}]
+ }}
+```
+   Numbers are plain rupees (no commas). Leave out `prev` – the website works out the change from the last approved rate. If only gold/silver or only cities could be confirmed, include just those.
+5. One rates item per day: if `<date>-rates` already exists, don't add another.
+
 ## 3. Queue format (`_q/queue.json`)
 ```json
 {"posts": [

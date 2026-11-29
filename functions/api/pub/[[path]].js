@@ -2,6 +2,7 @@
 //   GET /api/pub/list?topic=gold&kind=news&limit=20
 //   GET /api/pub/item/<id>
 //   GET /api/pub/img/<id>   (image of an approved post)
+//   GET /api/pub/rates      (gold / silver / city rates approved in BB Admin)
 function json(data, status = 200, maxAge = 60) {
   return new Response(JSON.stringify(data), {
     status,
@@ -19,6 +20,11 @@ export async function onRequestGet({ request, env, params }) {
     if (kind) items = items.filter((i) => kind.split(",").includes(i.kind));
     const limit = Math.min(Number(url.searchParams.get("limit")) || 30, 200);
     return json({ items: items.slice(0, limit) });
+  }
+  if (what === "rates") {
+    // gold / silver / city rates Pradeep approved in BB Admin (daily rates check)
+    const raw = await env.ADMIN.get("rates-live");
+    return json(raw ? JSON.parse(raw) : {}, 200, 60);
   }
   if (what === "item" && id) {
     const raw = await env.ADMIN.get("pub:" + id);

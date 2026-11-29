@@ -284,12 +284,33 @@ function xLen(t) { return [...t.replace(/https?:\/\/\S+/g, "x".repeat(23))].redu
 function where(w) { const k = { news: "Updates", market: "Home · market board", weekly: "Updates", samjho: "Learn · Money Samjho", calendar: "Calendar + Updates" }; return k[w.kind] || "Updates"; }
 function partsOf(p) { return p.parts || (p.text != null ? [p.text] : []); }
 
+// Daily gold / silver / city rates check: approving puts the rates on wisecrest.in
+const rs = (n) => (n == null || n === "" ? "–" : "₹" + Number(n).toLocaleString("en-IN"));
+function ratesCard(p, st) {
+  const r = p.rates, g = r.gold || {}, sv = r.silver || {}, c = r.cities || {}, pur = g.pur || {};
+  const chg = (n, o) => (n && o && o.v ? ` <small style="color:${n >= o.v ? "#22c55e" : "#f87171"}">${n >= o.v ? "▲" : "▼"} ₹${Math.abs(n - o.v).toLocaleString("en-IN")} vs ${esc(o.d || "")}</small>` : "");
+  const row = (l, v, extra) => `<tr><td>${esc(l)}</td><td style="text-align:right;font-weight:700">${rs(v)}${extra || ""}</td></tr>`;
+  return `<div class="post" data-id="${esc(p.id)}">
+    <div class="meta"><span class="tag">💰 Rates check</span><span class="when">${esc(p.when || "")}</span><span class="status ${st}">${st === "pending" ? "To approve" : st === "posted" ? "on website" : st}</span></div>
+    <div class="web" style="margin-top:6px"><b>🪙 Gold, IBJA ${esc(g.session || "")} rate · ${esc(g.d || "")}</b>
+      <table style="width:100%;margin-top:6px;font-size:14px">${row("24K (999) · 10 g", g.v, chg(g.v, g.prev))}${row("22K (916) · 10 g", pur["916"])}${row("18K (750) · 10 g", pur["750"])}</table>
+      <b style="display:block;margin-top:10px">🥈 Silver (999), IBJA · ${esc(sv.d || "")}</b>
+      <table style="width:100%;margin-top:6px;font-size:14px">${row("1 kg", sv.v, chg(sv.v, sv.prev))}</table>
+      ${c.rows && c.rows.length ? `<b style="display:block;margin-top:10px">🏙️ City rates · ${esc(c.src || "")}</b><table style="width:100%;margin-top:6px;font-size:13px"><tr><td></td><td style="text-align:right">24K</td><td style="text-align:right">22K</td><td style="text-align:right">Silver/kg</td></tr>${c.rows.map((x) => `<tr><td>${esc(x[0])}</td><td style="text-align:right">${rs(x[2])}</td><td style="text-align:right">${rs(x[3])}</td><td style="text-align:right">${rs(x[4])}</td></tr>`).join("")}</table>` : ""}
+      ${r.sources ? `<p style="font-size:12px;opacity:.75;margin-top:8px">Sources: ${r.sources.map((s) => esc(s.name || s.url)).join(" · ")}</p>` : ""}
+    </div>
+    ${p.note ? `<div class="note">${esc(p.note)}</div>` : ""}
+    <div class="row"><button class="x" data-act="posted">✅ Approve – update website</button></div>
+    <div class="row"><button class="ghost small" data-act="skipped">Skip</button>${st !== "pending" ? `<button class="ghost small" data-act="pending">Undo</button>` : ""}</div>
+  </div>`;
+}
 function render() {
   const list = POSTS.filter((p) => FILTER === "all" || (p.status || "pending") === FILTER)
     .sort((a, b) => String(a.when || "").localeCompare(String(b.when || "")));
   if (!list.length) { $("list").innerHTML = `<div class="empty">${FILTER === "pending" ? "Nothing waiting. New posts will appear here." : "Nothing here yet."}</div>`; return; }
   $("list").innerHTML = list.map((p) => {
     const parts = partsOf(p), st = p.status || "pending";
+    if (p.rates) return ratesCard(p, st);
     return `<div class="post" data-id="${esc(p.id)}">
       <div class="meta"><span class="tag">${esc(p.type || "Post")}</span><span class="when">${esc(p.when || "")}</span><span class="status ${st}">${st === "pending" ? "To post" : st}</span></div>
       ${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}

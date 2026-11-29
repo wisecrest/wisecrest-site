@@ -194,8 +194,51 @@ async function loadQueue(env, url) {
 
 // ---------- publishing approved posts to the website ----------
 // A post goes on wisecrest.in only when it is marked posted AND has a website version AND "show on website" is on.
+// ---------- daily rates check: approved gold / silver / city rates go live ----------
+// KV "rates-live" is what wisecrest.in shows (via /api/pub/rates); "rates-prev" lets Undo put back the old one.
+const num = (x, lo, hi) => (typeof x === "number" && isFinite(x) && x >= lo && x <= hi ? Math.round(x * 100) / 100 : null);
+const day = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(String(d || "")) ? String(d) : null);
+const txt = (t, n) => String(t ?? "").slice(0, n);
+function cleanRates(r) {
+  const out = {};
+  const metal = (m, lo, hi) => {
+    if (!m || !day(m.d) || !num(m.v, lo, hi)) return null;
+    const o = { d: day(m.d), v: num(m.v, lo, hi) };
+    if (m.prev && day(m.prev.d) && num(m.prev.v, lo, hi)) o.prev = { d: day(m.prev.d), v: num(m.prev.v, lo, hi) };
+    if (m.pur && typeof m.pur === "object") { o.pur = {}; for (const k of ["995", "916", "750", "585"]) if (num(m.pur[k], lo * 0.4, hi)) o.pur[k] = num(m.pur[k], lo * 0.4, hi); }
+    if (Array.isArray(m.src)) o.src = m.src.slice(0, 2).map((t) => txt(t, 200));
+    if (m.session) o.session = txt(m.session, 10);
+    return o;
+  };
+  const g = metal(r.gold, 30000, 600000); if (g) out.gold = g;
+  const sv = metal(r.silver, 30000, 2000000); if (sv) out.silver = sv;
+  const c = r.cities;
+  if (c && day(c.d) && Array.isArray(c.rows)) {
+    const rows = c.rows.slice(0, 12).map((x) => [txt(x[0], 30), txt(x[1], 30), num(x[2], 30000, 600000), num(x[3], 30000, 600000), num(x[4], 30000, 2000000)]).filter((x) => x[0] && x[2]);
+    if (rows.length) out.cities = { d: day(c.d), src: txt(c.src, 120), rows };
+  }
+  return out;
+}
+async function syncRates(env, item, live) {
+  const cur = JSON.parse((await env.ADMIN.get("rates-live")) || "null");
+  if (live) {
+    if (cur && cur.id === item.id) return true;
+    const r = cleanRates(item.rates || {});
+    if (!r.gold && !r.silver && !r.cities) return false;
+    if (cur) await env.ADMIN.put("rates-prev", JSON.stringify(cur));
+    await env.ADMIN.put("rates-live", JSON.stringify({ id: item.id, approvedAt: new Date().toISOString(), ...r }));
+    return true;
+  }
+  if (cur && cur.id === item.id) {
+    const prev = await env.ADMIN.get("rates-prev");
+    if (prev) await env.ADMIN.put("rates-live", prev); else await env.ADMIN.delete("rates-live");
+  }
+  return false;
+}
+
 async function syncWebsite(env, url, id) {
   const item = (await loadQueue(env, url)).find((p) => p.id === id);
+  if (item && item.rates) return syncRates(env, item, (item.status || "pending") === "posted");
   let index = JSON.parse((await env.ADMIN.get("pub-index")) || "[]").filter((i) => i.id !== id);
   const live = item && item.web && (item.status || "pending") === "posted" && item.showOnWeb !== false;
   if (live) {

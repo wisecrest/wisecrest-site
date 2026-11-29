@@ -9,6 +9,8 @@ on:
   push:
     branches: [main]
     paths: ["site-src/**", "chat.js"]
+  schedule:
+    - cron: "10 21 * * *"   # every evening, picks up rates approved in BB Admin during the day
   workflow_dispatch:
 
 permissions:
@@ -32,6 +34,8 @@ jobs:
           python-version: "3.12"
       - name: Install Playwright (uses the Chrome already on the runner)
         run: pip install playwright==1.49.1
+      - name: Add rates approved in BB Admin to data/pulse.json
+        run: python scripts/merge_rates.py
       - name: Build, prerender, publish
         working-directory: site-src
         run: |

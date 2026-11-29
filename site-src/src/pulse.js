@@ -8,14 +8,14 @@ const PULSE = {
   gold: {
     d: "2026-11-27", v: 126299, prev: { d: "2026-11-20", v: 123584 }, m1: { d: "2026-10-27", v: 141082 }, y1: { d: "2025-11-07", v: 120231 },
     peak: { d: "2026-01-30", v: 180986 },
-    src: ["IBJA benchmark (999), excl. 3% GST & making charges", "IBJA बेंचमार्क (999), 3% GST और मेकिंग चार्ज अलग"],
+    src: ["India Bullion and Jewellers Association (IBJA), ibjarates.com – 999 rate, excl. 3% GST & making charges", "इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन (IBJA), ibjarates.com – 999 भाव, 3% GST और मेकिंग चार्ज अलग"],
     // IBJA 999 AM rate, ₹ per 10 g (selected days published by IBJA; see sources)
     hist: [["2025-11-07", 120231], ["2026-04-13", 150081], ["2026-04-15", 152949], ["2026-04-22", 152250], ["2026-05-15", 158159], ["2026-05-21", 158947], ["2026-05-25", 158622], ["2026-05-29", 157043], ["2026-06-24", 143890], ["2026-06-29", 141911], ["2026-08-06", 148361], ["2026-08-07", 149020], ["2026-10-27", 141082], ["2026-10-30", 140891], ["2026-11-02", 137772], ["2026-11-03", 138118], ["2026-11-04", 141062], ["2026-11-05", 143950], ["2026-11-06", 141023], ["2026-11-11", 140805], ["2026-11-12", 138294], ["2026-11-13", 135884], ["2026-11-16", 134380], ["2026-11-17", 134418], ["2026-11-18", 131505], ["2026-11-19", 129985], ["2026-11-20", 123584], ["2026-11-27", 126299]]
   },
   silver: {
     d: "2026-11-27", v: 154300, prev: { d: "2026-11-20", v: 150650 }, m1: { d: "2026-10-27", v: 192037 }, y1: { d: "2025-11-07", v: 148010 },
     peak: { d: "2026-01-29", v: 379988 },
-    src: ["IBJA benchmark (999), excl. 3% GST", "IBJA बेंचमार्क (999), 3% GST अलग"],
+    src: ["India Bullion and Jewellers Association (IBJA), ibjarates.com – 999 rate, excl. 3% GST", "इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन (IBJA), ibjarates.com – 999 भाव, 3% GST अलग"],
     hist: [["2025-11-07", 148010], ["2026-04-13", 237181], ["2026-04-15", 250855], ["2026-04-22", 249677], ["2026-04-23", 243937], ["2026-05-15", 267500], ["2026-05-18", 266778], ["2026-05-21", 265808], ["2026-05-25", 269754], ["2026-05-29", 263966], ["2026-06-24", 226689], ["2026-06-29", 221600], ["2026-08-06", 225493], ["2026-08-07", 229950], ["2026-10-26", 195050], ["2026-10-27", 192037], ["2026-11-03", 177300], ["2026-11-04", 184200], ["2026-11-05", 187882], ["2026-11-06", 181863], ["2026-11-11", 186495], ["2026-11-12", 181999], ["2026-11-13", 177500], ["2026-11-17", 168950], ["2026-11-18", 164506], ["2026-11-19", 161575], ["2026-11-20", 150650], ["2026-11-27", 154300]]
   },
   // City retail snapshot (₹; gold per 10 g, silver per kg). Retail rates differ from IBJA by local premiums and costs.
@@ -263,7 +263,7 @@ function boardRows() {
   const P = PULSE, rows = [];
   const g = P.gold, s = P.silver, cr = P.crude, rp = P.rupee;
   rows.push(["XAU", ["Gold 24K · 10 g", "सोना 24K · 10 ग्राम"], inr(g.v), delta(g.v, g.prev.v), g.hist.slice(-12), "#gold", "gold"]);
-  rows.push(["XAU22", ["Gold 22K · 10 g", "सोना 22K · 10 ग्राम"], inr(Math.round(g.v * .916)), delta(g.v * .916, g.prev.v * .916), g.hist.slice(-12), "#gold", "gold"]);
+  rows.push(["XAU22", ["Gold 22K · 10 g", "सोना 22K · 10 ग्राम"], inr(Math.round(gPur(.916))), delta(gPur(.916), g.prev.v * .916), g.hist.slice(-12), "#gold", "gold"]);
   rows.push(["XAG", ["Silver 999 · 1 kg", "चाँदी 999 · 1 किलो"], inr(s.v), delta(s.v, s.prev.v), s.hist.slice(-12), "#silver", "silver"]);
   rows.push(["BRENT", ["Brent crude · bbl", "ब्रेंट क्रूड · बैरल"], fmtUsd(cr.v), delta(cr.v, cr.prev.v, 2), cr.hist.slice(-12), "#crude", "crude"]);
   rows.push(["USDINR", ["US $ → ₹", "US $ → ₹"], fmtFx(rp.v), delta(rp.v, rp.prev.v, 2, 1), rp.hist.slice(-12), "#rupee", "rupee"]);
@@ -280,7 +280,7 @@ function heroCards(k) {
   const P = PULSE;
   const card = (label, v, sub, rows) => `<div class="qcard"><div class="q-l">${T(label)}</div><div class="q-v">${v}</div><div class="q-s">${sub}</div>${rows ? `<div class="q-rows">${rows.map(([l, d]) => d ? `<div><span>${T(l)}</span><b class="${d.cls}">${arrow(d.arr || d.cls)} ${d.txt}</b></div>` : "").join("")}</div>` : ""}</div>`;
   if (k === "gold") { const g = P.gold, f = [[["24 carat (999)", "24 कैरेट (999)"], 1], [["22 carat (916)", "22 कैरेट (916)"], .916], [["18 carat (750)", "18 कैरेट (750)"], .75]];
-    return f.map(([l, m], i) => card(l, inr(Math.round(g.v * m)), `${T(SEC.gold.unit)} · ${inr(Math.round(g.v * m / 10))}/${T(["g", "ग्रा"])}${i ? " · " + T(["worked out from the 999 rate", "999 भाव से गणना"]) : ""}`, i ? null : [[["vs 20 Nov", "20 नवंबर से"], delta(g.v, g.prev.v)], [["vs 1 month ago", "1 महीने पहले से"], delta(g.v, g.m1.v)], [["vs 1 year ago", "1 साल पहले से"], delta(g.v, g.y1.v)], [["vs record (30 Jan)", "रिकॉर्ड (30 जनवरी) से"], delta(g.v, g.peak.v)]])).join("") + card(["With 3% GST (24K, 10 g)", "3% GST के साथ (24K, 10 ग्राम)"], inr(Math.round(g.v * 1.03)), T(["before making charges", "मेकिंग चार्ज से पहले"])); }
+    return f.map(([l, m], i) => card(l, inr(Math.round(gPur(m))), `${T(SEC.gold.unit)} · ${inr(Math.round(gPur(m) / 10))}/${T(["g", "ग्रा"])}${i ? " · " + (gPurIsIbja(m) ? T(["IBJA rate", "IBJA भाव"]) : T(["worked out from the 999 rate", "999 भाव से गणना"])) : ""}`, i ? null : [[[`vs ${fmtDate(g.prev.d)}`, `${fmtDate(g.prev.d)} से`], delta(g.v, g.prev.v)], [["vs 1 month ago", "1 महीने पहले से"], delta(g.v, g.m1.v)], [["vs 1 year ago", "1 साल पहले से"], delta(g.v, g.y1.v)], [["vs record (30 Jan)", "रिकॉर्ड (30 जनवरी) से"], delta(g.v, g.peak.v)]])).join("") + card(["With 3% GST (24K, 10 g)", "3% GST के साथ (24K, 10 ग्राम)"], inr(Math.round(g.v * 1.03)), T(["before making charges", "मेकिंग चार्ज से पहले"])); }
   if (k === "silver") { const s = P.silver;
     return card(["Silver 999 · 1 kg", "चाँदी 999 · 1 किलो"], inr(s.v), `${inr(Math.round(s.v / 100))} / 10 ${T(["g", "ग्रा"])} · ${inr(Math.round(s.v / 1000))}/${T(["g", "ग्रा"])}`, [[["vs 20 Nov", "20 नवंबर से"], delta(s.v, s.prev.v)], [["vs 1 month ago", "1 महीने पहले से"], delta(s.v, s.m1.v)], [["vs 1 year ago", "1 साल पहले से"], delta(s.v, s.y1.v)], [["vs record (29 Jan)", "रिकॉर्ड (29 जनवरी) से"], delta(s.v, s.peak.v)]]) + card(["With 3% GST (1 kg)", "3% GST के साथ (1 किलो)"], inr(Math.round(s.v * 1.03)), T(["before making charges", "मेकिंग चार्ज से पहले"])) + card(["Gold–silver ratio", "गोल्ड–सिल्वर अनुपात"], (P.gold.v / (s.v / 100)).toFixed(1), T(["10 g gold ÷ 10 g silver", "10 ग्राम सोना ÷ 10 ग्राम चाँदी"])); }
   if (k === "crude") { const c = P.crude;
@@ -390,13 +390,36 @@ const FX = (() => {
 })();
 
 /* ================= live data refresh ================= */
+/* gold value for a purity: IBJA's own published rate when we have it, else worked out from 999 */
+const gPur = f => { const k = String(Math.round(f * 1000)), p = PULSE.gold.pur; return f !== 1 && p && p[k] ? p[k] : PULSE.gold.v * f; };
+const gPurIsIbja = f => !!(f !== 1 && PULSE.gold.pur && PULSE.gold.pur[String(Math.round(f * 1000))]);
+/* merge newer gold / silver / city rates (from data/pulse.json or rates Pradeep approved in BB Admin) */
+function mergeRates(j) {
+  let changed = false;
+  ["gold", "silver"].forEach(k => {
+    const n = j && j[k]; if (!n || !n.d || !n.v || n.d < PULSE[k].d) return;
+    const P = PULSE[k], pts = (n.extra || []).concat([[n.d, n.v]]);
+    pts.forEach(([d, v]) => { if (d && v && !P.hist.some(p => p[0] === d)) P.hist.push([d, v]); });
+    P.hist.sort((a, b) => a[0].localeCompare(b[0]));
+    if (n.d > P.d) { P.prev = n.prev || { d: P.d, v: P.v }; } else if (n.prev) P.prev = n.prev;
+    P.d = n.d; P.v = n.v; if (n.pur) P.pur = n.pur; if (n.src) P.src = n.src; if (n.session) P.session = n.session;
+    changed = true;
+  });
+  if (j && j.cities && j.cities.d && (!PULSE.cities.d || j.cities.d >= PULSE.cities.d) && Array.isArray(j.cities.rows) && j.cities.rows.length) { PULSE.cities = { ...PULSE.cities, ...j.cities }; changed = true; }
+  if (j && j.rates && j.rates.d && (!PULSE.rates.d || j.rates.d >= PULSE.rates.d)) { PULSE.rates = { ...PULSE.rates, ...j.rates }; changed = true; }
+  return changed;
+}
+async function loadApprovedRates() {
+  try { const r = await fetch("/api/pub/rates", { cache: "no-store" }); if (!r.ok) return false; return mergeRates(await r.json()); } catch (e) { return false; }
+}
 async function loadPulse() {
   try {
     const r = await fetch("/data/pulse.json", { cache: "no-store" }); if (!r.ok) return; const j = await r.json(); let changed = false;
     if (j.brent && j.brent.length > 5) { const h = j.brent, old = PULSE.crude.hist; PULSE.crude.hist = [...old.filter(p => p[2] && p[0] < h[0][0]), ...h, ...old.filter(p => !p[2] && p[0] > h[h.length - 1][0])]; const last = h[h.length - 1], wk = h[Math.max(0, h.length - 6)]; if (last[0] >= PULSE.crude.d) { PULSE.crude.v = last[1]; PULSE.crude.d = last[0]; PULSE.crude.prev = { d: wk[0], v: wk[1] }; PULSE.crude.src = ["Brent spot (US EIA)", "ब्रेंट स्पॉट (US EIA)"]; } changed = true; }
     if (j.fx && j.fx.eur && j.fx.d >= PULSE.fx.d) { PULSE.fx = { ...PULSE.fx, ...j.fx }; changed = true;
       if (j.fx.usdinr && j.fx.usdinr.length) { const h = j.fx.usdinr, last = h[h.length - 1]; if (last[0] > PULSE.rupee.d) { PULSE.rupee.prev = { d: h[h.length - 2][0], v: h[h.length - 2][1] }; PULSE.rupee.v = last[1]; PULSE.rupee.d = last[0]; PULSE.rupee.src = ["ECB reference rates (cross rate)", "ECB संदर्भ दरें (क्रॉस रेट)"]; } PULSE.rupee.hist = [...PULSE.rupee.hist.filter(p => p[0] < h[0][0]), ...h]; } }
-    ["gold", "silver", "cities", "rates"].forEach(k => { if (j[k] && j[k].d && (!PULSE[k].d || j[k].d >= PULSE[k].d)) { PULSE[k] = { ...PULSE[k], ...j[k] }; changed = true; } });
+    if (mergeRates(j)) changed = true;
+    if (await loadApprovedRates()) changed = true;
     if (j.updated) PULSE.asof = j.updated;
     if (changed) { renderTicker(); const p = currentKey().split("?")[0]; if (PULSE_PAGES[p]) route(true); }
   } catch (e) { }
