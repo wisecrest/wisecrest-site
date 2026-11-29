@@ -1228,7 +1228,7 @@ function secPage(k) {
     <h1 class="pt"><span class="pic">${S.ic}</span> ${T(S.n)} <span class="live"><i></i>${T(["Updated", "अपडेट"])} ${data && data.d ? fmtDate(data.d) : PULSE.asof}</span></h1>
     <p class="lead">${T(S.tag)}</p>
     <div class="qgrid">${heroCards(k)}</div>
-    ${data && data.src ? `<p class="meta" style="margin-top:10px">${T(["Source", "स्रोत"])}: ${T(data.src)}</p>` : ""}
+    ${data && data.src ? `<p class="meta" style="margin-top:10px">${T(["Source", "स्रोत"])}: ${T(data.src)}</p>` : ""}<p class="meta byline" style="margin-top:4px">✍️ ${T(["By the Wisecrest editorial team · checked against official sources", "Wisecrest संपादकीय टीम · आधिकारिक स्रोतों से जाँचा गया"])} · <a href="#editorial">${T(["How we work", "हम कैसे काम करते हैं"])}</a></p>
   </div></section>
   ${past ? `<div class="reel-wrap"><div class="wrap"><div class="rh"><span class="pulse-dot"></span>${T(["What moved it – past events", "किसने हिलाया – पिछली घटनाएँ"])}</div></div>${reel(past)}</div>` : ""}
   <div class="wrap page" style="padding-top:20px">
@@ -1590,7 +1590,7 @@ function cityPage(slug) {
     <p style="margin-top:8px"><a href="#gold" style="color:var(--acc);font-weight:700">${T(["See today's national gold rate, trend and news →", "आज का राष्ट्रीय भाव, रुझान और ख़बरें देखें →"])}</a></p></div>
     <h2 class="st">${T(["Gold rate in other cities", "दूसरे शहरों में सोने का भाव"])}</h2>${cityLinks(slug)}
     ${faqBlock(GOLD_FAQ.slice(1, 5))}
-    <p class="meta" style="margin-top:20px">${u("notadvice")}</p>
+    <p class="meta" style="margin-top:20px">${u("notadvice")}</p><p class="meta byline">✍️ ${T(["By the Wisecrest editorial team · checked against official sources", "Wisecrest संपादकीय टीम · आधिकारिक स्रोतों से जाँचा गया"])} · <a href="#editorial">${T(["How we work", "हम कैसे काम करते हैं"])}</a></p>
   </div>`;
 }
 
@@ -1715,6 +1715,31 @@ function setMeta(key) {
   set('meta[property="og:description"]', "property", "og:description", desc);
   set('meta[property="og:url"]', "property", "og:url", url);
   set('meta[name="robots"]', "name", "robots", bad ? "noindex, follow" : "index, follow, max-image-preview:large");
+  if (!bad) setLD(key, title, desc, url); else { const s = document.getElementById("ld-page"); s && s.remove(); }
+}
+
+/* ================= structured data (JSON-LD) for each page ================= */
+const ORG = { "@type": "Organization", "@id": SITE + "/#org", name: "Wisecrest", url: SITE + "/", logo: SITE + "/icon-512.png" };
+const TEAM = { "@type": "Organization", name: "Wisecrest editorial team", url: SITE + "/how-we-work" };
+const isoDate = s => { const d = new Date(s); return isNaN(d) ? undefined : d.toISOString().slice(0, 10); };
+function setLD(key, title, desc, url) {
+  const k = key.split("?")[0], g = [];
+  const cr = [...app.querySelectorAll(".crumbs a, .crumbs")].length ? app.querySelector(".crumbs") : null;
+  if (cr) {
+    const items = [...cr.querySelectorAll("a")].map(a => [a.textContent.trim(), new URL(a.getAttribute("href"), SITE).href]);
+    const last = cr.textContent.split("›").pop().trim();
+    items.push([last, url]);
+    g.push({ "@type": "BreadcrumbList", itemListElement: items.map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: u })) });
+  }
+  if (k.startsWith("t-") && typeof TOOL !== "undefined" && TOOL[k.slice(2)])
+    g.push({ "@type": "WebApplication", name: T(TOOL[k.slice(2)].n), description: desc, url, applicationCategory: "FinanceApplication", operatingSystem: "Any", isAccessibleForFree: true, inLanguage: ["en-IN", "hi-IN"], offers: { "@type": "Offer", price: "0", priceCurrency: "INR" }, publisher: { "@id": ORG["@id"] } });
+  else if (k.startsWith("g-")) g.push({ "@type": "Article", headline: title.replace(/ \| Wisecrest$/, ""), description: desc, url, mainEntityOfPage: url, dateModified: isoDate(AS_OF), author: TEAM, publisher: { "@id": ORG["@id"] }, image: SITE + "/og.png" });
+  else g.push({ "@type": "WebPage", name: title, description: desc, url, isPartOf: { "@id": SITE + "/#site" }, publisher: { "@id": ORG["@id"] } });
+  const faq = [...app.querySelectorAll(".faq details")];
+  if (faq.length) g.push({ "@type": "FAQPage", mainEntity: faq.map(d => ({ "@type": "Question", name: d.querySelector("summary").textContent.trim(), acceptedAnswer: { "@type": "Answer", text: d.querySelector("p").textContent.trim() } })) });
+  let s = document.getElementById("ld-page");
+  if (!s) { s = document.createElement("script"); s.type = "application/ld+json"; s.id = "ld-page"; document.head.appendChild(s); }
+  s.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": g });
 }
 
 /* ================= UI strings ================= */
@@ -1932,7 +1957,7 @@ function toolPage(id, qs) {
   return `<div class="wrap page">${crumbs([["#calculate", U.m_calc], ["#calculate", CATS[t.cat].n], [null, t.n]])}
     <h1 class="pt">${t.ic} ${T(t.n)}</h1><p class="lead">${T(t.d)}</p>
     <div class="tp"><div class="card" id="form">${t.in.map(field).join("")}</div><div class="res" id="res"></div></div>
-    <div class="card howbox"><h3>${u("how")}</h3><p style="margin-top:8px">${T(t.how)}</p><p class="meta" style="margin-top:10px">${u("notadvice")}${AS_OF}.</p></div>
+    <div class="card howbox"><h3>${u("how")}</h3><p style="margin-top:8px">${T(t.how)}</p><p class="meta" style="margin-top:10px">${u("notadvice")}${AS_OF}.</p><p class="meta byline">✍️ ${T(["By the Wisecrest editorial team · checked against official sources", "Wisecrest संपादकीय टीम · आधिकारिक स्रोतों से जाँचा गया"])} · <a href="#editorial">${T(["How we work", "हम कैसे काम करते हैं"])}</a></p></div>
     ${toolExtra(id)}
     ${gs.length ? `<h2 class="st">${u("readmore")}</h2><div class="grid">${gs.map(guideCard).join("")}</div>` : ""}
     ${rel ? `<div class="rel"><h2 class="st">${u("also")}</h2><div class="grid">${rel}</div></div>` : ""}
@@ -1993,7 +2018,7 @@ PAGES.learn = () => `<div class="wrap page">${crumbs([[null, U.m_learn]])}<h1 cl
 function guidePage(id) {
   const g = GUIDE[id]; if (!g) return notFound();
   const more = GUIDES.filter(x => x.tp === g.tp && x.id !== id).slice(0, 3);
-  return `<div class="wrap page">${crumbs([["#learn", U.m_learn], ["#learn", TOPICS[g.tp].n], [null, g.t]])}<article class="prose"><h1 class="pt">${g.ic} ${T(g.t)}</h1><p class="lead">${T(g.s)}</p><p class="meta" style="margin-top:6px">${u("updated")}${AS_OF}</p>${T(g.b)}
+  return `<div class="wrap page">${crumbs([["#learn", U.m_learn], ["#learn", TOPICS[g.tp].n], [null, g.t]])}<article class="prose"><h1 class="pt">${g.ic} ${T(g.t)}</h1><p class="lead">${T(g.s)}</p><p class="meta" style="margin-top:6px">${u("updated")}${AS_OF}</p><p class="meta byline">✍️ ${T(["By the Wisecrest editorial team · checked against official sources", "Wisecrest संपादकीय टीम · आधिकारिक स्रोतों से जाँचा गया"])} · <a href="#editorial">${T(["How we work", "हम कैसे काम करते हैं"])}</a></p>${T(g.b)}
   <div class="src">${u("src")}${g.src}. ${u("notadvice")}${AS_OF}.</div></article>
   ${g.tools.length ? `<h2 class="st">${T(["Work it out", "हिसाब लगाएँ"])}</h2><div class="grid">${g.tools.map(t => toolCard(TOOL[t])).join("")}</div>` : ""}
   ${more.length ? `<h2 class="st">${u("readmore")}</h2><div class="grid">${more.map(guideCard).join("")}</div>` : ""}</div>`;
@@ -2052,7 +2077,7 @@ PAGES.more = () => `<div class="wrap page"><h1 class="pt">${u("more_h")}</h1><di
 
 /* ---------- legal & about (English with Hindi summary) ---------- */
 const LEGAL = {
- about: [["About Wisecrest", "हमारे बारे में"], `<p>Wisecrest is a free, independent website that helps people in India make sense of their money: tax, savings, loans, bank charges and their rights as customers.</p><p><b>What makes us different:</b> we don't sell loans, credit cards or insurance, we don't pass your details to anyone, and we never ask for your phone number. We earn from ordinary on-page advertising, which never decides what a calculator shows or the order of a rate table.</p><p>Every calculator runs in your browser. What you type is not sent to us.</p>`, ["Wisecrest मुफ़्त और स्वतंत्र वेबसाइट है। हम लोन, कार्ड या बीमा नहीं बेचते, आपकी जानकारी किसी को नहीं देते और कभी फ़ोन नंबर नहीं माँगते। आय सिर्फ़ विज्ञापन से, जो कभी तय नहीं करते कि कैलकुलेटर क्या दिखाए।"]],
+ about: [["About Wisecrest", "हमारे बारे में"], `<p>Wisecrest is a free, independent website that helps people in India make sense of their money: tax, savings, loans, bank charges and their rights as customers.</p><p><b>What makes us different:</b> we don't sell loans, credit cards or insurance, we don't pass your details to anyone, and we never ask for your phone number. The site is free and carries no ads right now. If ads are ever added, they will never decide what a calculator shows or the order of a rate table.</p><p><b>Who writes it:</b> the Wisecrest editorial team, a small independent team with backgrounds in finance and accounting. Every page names its sources and the date it was last checked, and a person reviews rate changes and new rules before they go live. Read <a href="#editorial" style="color:var(--teal);font-weight:700">how we work</a>.</p><p>Every calculator runs in your browser. What you type is not sent to us.</p>`, ["Wisecrest मुफ़्त और स्वतंत्र वेबसाइट है। हम लोन, कार्ड या बीमा नहीं बेचते, आपकी जानकारी किसी को नहीं देते और कभी फ़ोन नंबर नहीं माँगते। आय सिर्फ़ विज्ञापन से, जो कभी तय नहीं करते कि कैलकुलेटर क्या दिखाए।"]],
  editorial: [["How we work", "हम कैसे काम करते हैं"], `<ul><li><b>Sources first.</b> Every rule and rate comes from an official source: RBI, the Income Tax Department, the Ministry of Finance, PFRDA, IRDAI, SEBI, or the bank's own website. Sources are named on each page.</li><li><b>Dated.</b> Every guide and rate shows when it was last checked.</li><li><b>Human-checked.</b> Rate changes and new rules are checked by a person before they go live.</li><li><b>No recommendations of specific shares, funds or policies.</b> We explain how things work and show data neutrally.</li><li><b>Corrections.</b> Spot a mistake? Email info@wisecrest.in. We fix confirmed errors quickly and note the date.</li></ul>`, ["हर नियम और दर आधिकारिक स्रोत से, तारीख़ के साथ, इंसान द्वारा जाँची हुई। हम किसी ख़ास शेयर, फ़ंड या पॉलिसी की सिफ़ारिश नहीं करते। ग़लती दिखे तो info@wisecrest.in पर लिखें।"]],
  privacy: [["Privacy notice", "गोपनीयता नीति"], `<p><i>Last updated ${AS_OF}.</i> This notice explains what personal data Wisecrest handles, in line with India's Digital Personal Data Protection Act 2023 and Rules 2025.</p><h3>What we don't collect</h3><p>No accounts, no phone numbers. Calculator inputs stay in your browser and are never sent to us (the only exception is a question you choose to type into the Ask Wisecrest chat, see below).</p><h3>What we do collect</h3><ul><li><b>Newsletter and alerts:</b> your email address and which alerts you chose, only if you subscribe. Stored by our email provider Kit (ConvertKit LLC) as our processor. Unsubscribe any time with one click; we then delete your address.</li><li><b>Ask Wisecrest chat:</b> if you use the chat, the question you type is sent to our server and processed by Cloudflare Workers AI to pick the right calculator or guide. Before sending, your browser removes anything that looks like a PAN, Aadhaar, phone, email, card or account number. We do not store questions or answers, and they are not used to identify you or to train AI. Please don't type personal details into the chat.</li><li><b>Analytics:</b> privacy-friendly, cookie-free page counts (Cloudflare Web Analytics). No individual profiles.</li><li><b>Advertising:</b> Google AdSense may use cookies to show and measure ads, only with your consent where required. You can change your choice any time via "Cookie settings" in the footer.</li><li><b>Your device:</b> we store your language choice and recently used tools in your browser's local storage. Clearing your browser removes them.</li></ul><h3>Your rights</h3><p>You can ask to access, correct or erase your data, or withdraw consent, by emailing info@wisecrest.in. We reply within 30 days. If you're not satisfied, you may complain to the Data Protection Board of India.</p><h3>Contact</h3><p>info@wisecrest.in</p>`, ["हम फ़ोन नंबर या खाते नहीं लेते; कैलकुलेटर में लिखा आपके ब्राउज़र में रहता है; Ask Wisecrest चैट में लिखा सवाल जवाब के लिए Cloudflare Workers AI को भेजा जाता है, सेव नहीं होता। सब्सक्राइब करने पर ही ईमेल रखते हैं (Kit के ज़रिए), एक क्लिक में हटा सकते हैं। अपने डेटा के अधिकारों के लिए info@wisecrest.in पर लिखें।"]],
  terms: [["Terms of use", "उपयोग की शर्तें"], `<ul><li>Wisecrest is provided free, for information and education.</li><li>We work hard to keep everything accurate, but rules and rates change. Always confirm with the bank, insurer or official source before acting.</li><li>Calculator results are estimates based on the inputs and assumptions shown.</li><li>We aren't liable for decisions made using the site.</li><li>Content is © Wisecrest. You may link to any page and quote short extracts with credit.</li><li>These terms are governed by the laws of India.</li></ul>`, ["Wisecrest मुफ़्त है, जानकारी और शिक्षा के लिए। नियम और दरें बदलती हैं; कोई भी क़दम उठाने से पहले बैंक या आधिकारिक स्रोत से पुष्टि करें।"]],
