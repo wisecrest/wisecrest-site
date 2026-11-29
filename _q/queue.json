@@ -1,0 +1,12 @@
+{
+  "posts": [
+    {
+      "id": "test-1",
+      "type": "Test post",
+      "when": "Setup test",
+      "image": "/_q/img/test.png",
+      "parts": ["Test post from the Wisecrest admin. Tap Post on X to check the image and text reach the X app, then cancel in X. Don't publish this one."],
+      "note": "This is only a test. After checking, tap Skip."
+    }
+  ]
+}
