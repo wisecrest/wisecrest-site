@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#05080f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BB Admin">
+<title>Admin</title>
+<style>
+:root{--bg:#05080f;--card:#0c1322;--line:#1c2740;--ink:#e8eefc;--mute:#8a97b4;--gold:#f5c451;--up:#22c58b;--down:#ff5d6c;--blue:#4d9fff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+body{padding:calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 30px);min-height:100vh;
+ background:radial-gradient(900px 500px at 80% -10%,#16264a 0,transparent 60%),radial-gradient(700px 400px at -10% 110%,#2a1f05 0,transparent 60%),var(--bg)}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.logo{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--gold),#c98a12);display:grid;place-items:center;color:#1a1200;font-weight:800;font-size:20px}
+.top h1{font-size:18px;margin:0;flex:1}
+.top small{display:block;color:var(--mute);font-weight:400;font-size:12px}
+.screen{display:none}.screen.on{display:block}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px;margin-bottom:14px}
+.center{text-align:center}
+.face{font-size:56px;margin:6px 0 8px}
+h2{font-size:21px;margin:0 0 6px}
+p{color:var(--mute);margin:0 0 14px}
+button{font:inherit;border:0;border-radius:14px;padding:15px 16px;width:100%;font-weight:650;cursor:pointer}
+.primary{background:var(--gold);color:#1a1200}
+.x{background:#fff;color:#000}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.small{padding:10px 12px;font-size:14px;width:auto}
+.link{background:none;color:var(--blue);padding:10px;font-weight:500;font-size:15px}
+input,textarea{font:inherit;width:100%;background:#070c17;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:13px}
+textarea{min-height:150px;resize:vertical;line-height:1.45}
+.code{font:700 22px/1.3 ui-monospace,Menlo,monospace;letter-spacing:2px;color:var(--gold);background:#070c17;border:1px dashed var(--gold);border-radius:12px;padding:16px;margin:12px 0;user-select:all;-webkit-user-select:all}
+.err{color:var(--down);min-height:20px;font-size:14px;margin-top:10px}
+.row{display:flex;gap:8px;margin-top:10px}.row>*{flex:1}
+.tabs{display:flex;gap:6px;margin:0 0 14px;overflow-x:auto}
+.tabs button{width:auto;padding:8px 14px;border-radius:999px;background:var(--card);color:var(--mute);border:1px solid var(--line);font-size:14px;white-space:nowrap}
+.tabs button.on{color:#1a1200;background:var(--gold);border-color:var(--gold)}
+.post{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:16px}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}
+.tag{font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--gold)}
+.when{font-size:12px;color:var(--mute)}
+.post img{width:100%;border-radius:12px;display:block;margin-bottom:10px;border:1px solid var(--line)}
+.part{margin-bottom:10px}
+.part label{font-size:12px;color:var(--mute);display:flex;justify-content:space-between;margin-bottom:4px}
+.over{color:var(--down)!important;font-weight:700}
+.status{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.status.posted{color:var(--up);border-color:var(--up)}
+.status.skipped{color:var(--down);border-color:var(--down)}
+.empty{text-align:center;color:var(--mute);padding:40px 10px}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 20px);transform:translateX(-50%) translateY(120px);background:#fff;color:#000;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14px;transition:.25s;opacity:0;z-index:9;box-shadow:0 8px 30px #0008}
+.toast.on{transform:translateX(-50%) translateY(0);opacity:1}
+.steps{color:var(--mute);font-size:14px;padding-left:18px;margin:6px 0 0}
+.steps li{margin:4px 0}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+</style>
+</head>
+<body>
+<div class="top"><div class="logo">₹</div><h1>Bazaar Bhav Admin<small id="sub">wisecrest.in</small></h1><button id="logoutBtn" class="ghost small" style="display:none">Lock</button></div>
+
+<!-- loading -->
+<section id="s-load" class="screen on"><div class="box center"><p>Loading…</p></div></section>
+
+<!-- first-time setup -->
+<section id="s-setup" class="screen">
+  <div class="box center">
+    <div class="face">📱</div>
+    <h2>Register this iPhone</h2>
+    <p>This is a one-time step. After this, only this iPhone (with your Face ID) can open the admin page.</p>
+    <button class="primary" id="regBtn">Register with Face ID</button>
+    <div class="err" id="regErr"></div>
+  </div>
+</section>
+
+<!-- show recovery code once -->
+<section id="s-code" class="screen">
+  <div class="box center">
+    <div class="face">🔑</div>
+    <h2>Save your recovery code</h2>
+    <p>You will only see this once. Keep it in Notes or a password app. You need it only if you lose or change your iPhone.</p>
+    <div class="code" id="codeBox"></div>
+    <div class="row"><button class="ghost" id="copyCode">Copy code</button></div>
+    <button class="primary" id="codeDone" style="margin-top:12px">I've saved it</button>
+  </div>
+</section>
+
+<!-- login -->
+<section id="s-login" class="screen">
+  <div class="box center">
+    <div class="face">🔒</div>
+    <h2>Locked</h2>
+    <p>Unlock with Face ID on your registered iPhone.</p>
+    <button class="primary" id="loginBtn">Unlock with Face ID</button>
+    <div class="err" id="loginErr"></div>
+    <button class="link" id="toRecover">Lost or changed your iPhone?</button>
+  </div>
+</section>
+
+<!-- recovery -->
+<section id="s-recover" class="screen">
+  <div class="box">
+    <h2>Use recovery code</h2>
+    <p>Enter the code you saved when you first registered. This removes the old iPhone and lets you register this one.</p>
+    <input id="recInput" placeholder="XXXX-XXXX-XXXX-XXXX" autocapitalize="characters" autocomplete="off" spellcheck="false">
+    <button class="primary" id="recBtn" style="margin-top:12px">Continue</button>
+    <div class="err" id="recErr"></div>
+    <button class="link" id="recBack">Back</button>
+  </div>
+</section>
+
+<!-- dashboard -->
+<section id="s-dash" class="screen">
+  <div class="tabs" id="tabs">
+    <button data-f="pending" class="on">To post</button>
+    <button data-f="posted">Posted</button>
+    <button data-f="skipped">Skipped</button>
+    <button data-f="all">All</button>
+  </div>
+  <div id="list"></div>
+  <div class="box" style="margin-top:10px">
+    <h2 style="font-size:16px">How posting works</h2>
+    <ol class="steps">
+      <li>Check the text. Edit it if you want. Your edits are saved.</li>
+      <li>Tap <b>Post on X</b>. Pick <b>X</b> from the share sheet. The image and text go in.</li>
+      <li>In X, tap <b>Post</b>. Then come back and tap <b>Mark posted</b>.</li>
+      <li>For a thread: post part 1 first, then in X tap <b>+</b>, and paste each next part (use <b>Copy</b>).</li>
+    </ol>
+  </div>
+</section>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const API = "/api/admin/";
+let POSTS = [], FILTER = "pending", SETUP = null, TICKET = null;
+
+function show(id) {
+  document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("on", s.id === "s-" + id));
+  $("logoutBtn").style.display = id === "dash" ? "" : "none";
+}
+function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("on"), 2200); }
+async function api(path, body) {
+  const r = await fetch(API + path, body ? { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), credentials: "same-origin" } : { credentials: "same-origin" });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) { const e = new Error(d.error || "Something went wrong"); e.status = r.status; throw e; }
+  return d;
+}
+const b64u = {
+  enc(buf) { const b = new Uint8Array(buf); let s = ""; for (const x of b) s += String.fromCharCode(x); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); },
+  dec(str) { str = str.replace(/-/g, "+").replace(/_/g, "/"); while (str.length % 4) str += "="; return Uint8Array.from(atob(str), (c) => c.charCodeAt(0)); },
+};
+function nice(e) {
+  if (e && e.name === "NotAllowedError") return "Face ID was cancelled or timed out. Try again.";
+  if (e && e.name === "InvalidStateError") return "This iPhone is already registered.";
+  return (e && e.message) || "Something went wrong";
+}
+
+// ----- register (first time or after recovery) -----
+async function register() {
+  $("regErr").textContent = "";
+  try {
+    if (!window.PublicKeyCredential) throw new Error("This browser can't use Face ID passkeys. Open this page in Safari on your iPhone.");
+    const extra = SETUP ? { setup: SETUP } : { ticket: TICKET };
+    const o = await api("register/options", extra);
+    const cred = await navigator.credentials.create({ publicKey: {
+      challenge: b64u.dec(o.challenge), rp: o.rp,
+      user: { ...o.user, id: b64u.dec(o.user.id) },
+      pubKeyCredParams: o.pubKeyCredParams, authenticatorSelection: o.authenticatorSelection,
+      attestation: o.attestation, timeout: o.timeout,
+    }});
+    const res = await api("register/verify", { ...extra, challenge: o.challenge, id: cred.id,
+      clientDataJSON: b64u.enc(cred.response.clientDataJSON), attestationObject: b64u.enc(cred.response.attestationObject) });
+    history.replaceState(null, "", "/admin/");
+    SETUP = TICKET = null;
+    $("codeBox").textContent = res.recoveryCode;
+    show("code");
+  } catch (e) { $("regErr").textContent = nice(e); }
+}
+
+// ----- login -----
+async function login() {
+  $("loginErr").textContent = "";
+  try {
+    const o = await api("login/options", {});
+    const a = await navigator.credentials.get({ publicKey: {
+      challenge: b64u.dec(o.challenge), rpId: o.rpId, userVerification: o.userVerification, timeout: o.timeout,
+      allowCredentials: o.allowCredentials.map((c) => ({ ...c, id: b64u.dec(c.id) })),
+    }});
+    await api("login/verify", { challenge: o.challenge, id: a.id,
+      clientDataJSON: b64u.enc(a.response.clientDataJSON), authenticatorData: b64u.enc(a.response.authenticatorData), signature: b64u.enc(a.response.signature) });
+    await openDash();
+  } catch (e) { $("loginErr").textContent = nice(e); }
+}
+
+// ----- recovery -----
+async function recover() {
+  $("recErr").textContent = "";
+  try {
+    const r = await api("recover", { code: $("recInput").value });
+    TICKET = r.ticket; SETUP = null;
+    show("setup");
+  } catch (e) { $("recErr").textContent = nice(e); }
+}
+
+// ----- dashboard -----
+async function openDash() {
+  show("dash");
+  try { POSTS = (await api("posts")).posts || []; render(); }
+  catch (e) { if (e.status === 401) show("login"); else $("list").innerHTML = `<div class="empty">${esc(nice(e))}</div>`; }
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+// X counts every link as 23 characters and most emoji as 2
+function xLen(t) { return [...t.replace(/https?:\/\/\S+/g, "x".repeat(23))].reduce((n, ch) => n + (ch.codePointAt(0) > 0x2000 ? 2 : 1), 0); }
+function partsOf(p) { return p.parts || (p.text != null ? [p.text] : []); }
+
+function render() {
+  const list = POSTS.filter((p) => FILTER === "all" || (p.status || "pending") === FILTER)
+    .sort((a, b) => String(a.when || "").localeCompare(String(b.when || "")));
+  if (!list.length) { $("list").innerHTML = `<div class="empty">${FILTER === "pending" ? "Nothing waiting. New posts will appear here." : "Nothing here yet."}</div>`; return; }
+  $("list").innerHTML = list.map((p) => {
+    const parts = partsOf(p), st = p.status || "pending";
+    return `<div class="post" data-id="${esc(p.id)}">
+      <div class="meta"><span class="tag">${esc(p.type || "Post")}</span><span class="when">${esc(p.when || "")}</span><span class="status ${st}">${st === "pending" ? "To post" : st}</span></div>
+      ${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}
+      ${parts.map((t, i) => `<div class="part"><label><span>${parts.length > 1 ? "Part " + (i + 1) + " of " + parts.length : "Text"}</span><span class="cnt"></span></label>
+        <textarea data-i="${i}">${esc(t)}</textarea>
+        ${parts.length > 1 ? `<div class="row"><button class="ghost small" data-copy="${i}">Copy part ${i + 1}</button></div>` : ""}</div>`).join("")}
+      ${p.note ? `<div class="note">${esc(p.note)}</div>` : ""}
+      <div class="row"><button class="x" data-act="share">Post on X</button></div>
+      <div class="row"><button class="ghost small" data-act="copy">Copy text</button>${p.image ? `<button class="ghost small" data-act="save">Save image</button>` : ""}</div>
+      <div class="row"><button class="ghost small" data-act="posted">Mark posted</button><button class="ghost small" data-act="skipped">Skip</button>${st !== "pending" ? `<button class="ghost small" data-act="pending">Undo</button>` : ""}</div>
+    </div>`;
+  }).join("");
+  document.querySelectorAll(".post textarea").forEach(count);
+  list.forEach((p) => { if (p.image && !FILES[p.id]) imageFile(p).then((f) => (FILES[p.id] = f)).catch(() => {}); });
+}
+function count(ta) {
+  const n = xLen(ta.value), c = ta.parentElement.querySelector(".cnt");
+  c.textContent = n + " / 280"; c.classList.toggle("over", n > 280);
+}
+function current(card) {
+  const p = POSTS.find((x) => x.id === card.dataset.id);
+  const parts = [...card.querySelectorAll("textarea")].map((t) => t.value);
+  return { p, parts };
+}
+const saveTimers = {}, FILES = {};
+document.addEventListener("input", (e) => {
+  if (e.target.tagName !== "TEXTAREA" || !e.target.closest(".post")) return;
+  count(e.target);
+  const card = e.target.closest(".post"), { p, parts } = current(card);
+  p.parts = parts;
+  clearTimeout(saveTimers[p.id]);
+  saveTimers[p.id] = setTimeout(() => api("posts/update", { id: p.id, parts }).then(() => toast("Saved")).catch(() => toast("Couldn't save edit")), 900);
+});
+
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); toast("Copied"); return true; }
+  catch { toast("Copy failed — select the text and copy"); return false; }
+}
+async function imageFile(p) {
+  const r = await fetch(p.image, { credentials: "same-origin" });
+  const b = await r.blob();
+  return new File([b], (p.id || "post") + ".png", { type: b.type || "image/png" });
+}
+async function share(card) {
+  const { p, parts } = current(card);
+  const text = parts[0];
+  if (xLen(text) > 280) { toast("Part 1 is over 280 characters"); return; }
+  copy(text); // backup: text is on the clipboard if X drops it
+  try {
+    if (p.image && navigator.canShare) {
+      const f = FILES[p.id] || (await imageFile(p));
+      if (navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], text }); return; }
+    }
+    if (navigator.share) { await navigator.share({ text }); return; }
+  } catch (e) { if (e.name === "AbortError") return; }
+  location.href = "https://x.com/intent/post?text=" + encodeURIComponent(text);
+}
+async function saveImage(p) {
+  try {
+    const f = await imageFile(p);
+    if (navigator.canShare && navigator.canShare({ files: [f] })) await navigator.share({ files: [f] });
+    else window.open(p.image, "_blank");
+  } catch (e) { if (e.name !== "AbortError") window.open(p.image, "_blank"); }
+}
+async function setStatus(p, s) {
+  try { await api("posts/update", { id: p.id, status: s }); p.status = s; render(); toast(s === "posted" ? "Marked posted" : s === "skipped" ? "Skipped" : "Moved back"); }
+  catch (e) { toast(nice(e)); }
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  const card = b.closest(".post");
+  if (b.dataset.f) { FILTER = b.dataset.f; document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("on", x === b)); render(); return; }
+  if (!card) return;
+  const { p, parts } = current(card);
+  if (b.dataset.copy != null) return copy(parts[+b.dataset.copy]);
+  const act = b.dataset.act;
+  if (act === "share") share(card);
+  else if (act === "copy") copy(parts.join("\n\n"));
+  else if (act === "save") saveImage(p);
+  else if (act) setStatus(p, act);
+});
+
+$("regBtn").onclick = register;
+$("loginBtn").onclick = login;
+$("toRecover").onclick = () => { $("recErr").textContent = ""; show("recover"); };
+$("recBack").onclick = () => show("login");
+$("recBtn").onclick = recover;
+$("copyCode").onclick = () => copy($("codeBox").textContent);
+$("codeDone").onclick = openDash;
+$("logoutBtn").onclick = async () => { await api("logout", {}).catch(() => {}); show("login"); };
+
+(async function start() {
+  const m = location.hash.match(/setup=([^&]+)/);
+  if (m) SETUP = decodeURIComponent(m[1]);
+  try {
+    const s = await api("status");
+    if (s.loggedIn) return openDash();
+    if (!s.registered) return show(SETUP ? "setup" : "login");
+    show("login");
+  } catch (e) {
+    $("s-load").innerHTML = `<div class="box center"><p>${esc(nice(e))}</p></div>`;
+  }
+})();
+</script>
+</body>
+</html>
