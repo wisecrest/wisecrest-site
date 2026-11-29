@@ -421,6 +421,53 @@ h1.pt .live{font-size:11px;margin-left:8px;transform:translateY(-4px)}
 
 .pcard,.tline li,.b-r,.ev,.w-i{color:var(--ink)}
 .pcard.up>b,.pcard.dn>b,.pcard.fl>b{color:var(--ink)}
+
+/* ================= smooth flow between sections ================= */
+#app{view-transition-name:page}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-old(page){animation:vtOut .26s cubic-bezier(.4,0,1,1) both}
+::view-transition-new(page){animation:vtIn .55s cubic-bezier(.2,.7,.2,1) .06s both}
+::view-transition-group(mkt-hero){animation-duration:.6s;animation-timing-function:cubic-bezier(.2,.8,.2,1);z-index:5}
+::view-transition-old(mkt-hero),::view-transition-new(mkt-hero){height:100%;object-fit:cover;border-radius:18px}
+@keyframes vtOut{to{opacity:0;transform:translateY(-10px) scale(.99);filter:blur(4px)}}
+@keyframes vtIn{from{opacity:0;transform:translateY(16px);filter:blur(6px)}}
+.flow .phero .wrap>*,.flow .nhero .wrap>*,.flow>.wrap.page>*,.flow>.reel-wrap,.flow .qgrid>*,.flow .tiles>*{animation:rise .62s cubic-bezier(.2,.7,.2,1) both}
+.flow .phero .wrap>*:nth-child(2),.flow .qgrid>*:nth-child(1),.flow .tiles>*:nth-child(1){animation-delay:.05s}
+.flow .phero .wrap>*:nth-child(3),.flow .qgrid>*:nth-child(2),.flow .tiles>*:nth-child(2){animation-delay:.1s}
+.flow .phero .wrap>*:nth-child(4),.flow .qgrid>*:nth-child(3),.flow .tiles>*:nth-child(3){animation-delay:.15s}
+.flow .qgrid>*:nth-child(4),.flow .tiles>*:nth-child(4),.flow>.reel-wrap{animation-delay:.2s}
+.flow .qgrid>*:nth-child(5),.flow .tiles>*:nth-child(5),.flow>.wrap.page>*{animation-delay:.26s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.sweep{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:0;animation:sweep 1.2s cubic-bezier(.2,.7,.2,1) forwards;
+  background:radial-gradient(circle at var(--x) var(--y),var(--sw) 0,color-mix(in srgb,var(--sw) 40%,transparent) 18%,transparent 60%)}
+.sw-gold{--sw:#fbbf24}.sw-silver{--sw:#e2e8f0}.sw-crude{--sw:#fb923c}.sw-rupee{--sw:#22c55e}.sw-blue{--sw:#60a5fa}.sw-violet{--sw:#c084fc}.sw-neo{--sw:#22d3ee}
+@keyframes sweep{0%{opacity:.0;clip-path:circle(0 at var(--x) var(--y))}25%{opacity:.38}100%{opacity:0;clip-path:circle(150% at var(--x) var(--y))}}
+/* gold section: warm shimmer on the main price */
+body[data-theme="gold"] .qgrid>*:first-child{position:relative;overflow:hidden}
+body[data-theme="gold"] .qgrid>*:first-child::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,215,120,.16) 45%,transparent 60%);transform:translateX(-100%);animation:shimmer 3.2s ease-in-out 1s infinite}
+body[data-theme="silver"] .qgrid>*:first-child::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(230,240,255,.14) 45%,transparent 60%);transform:translateX(-100%);animation:shimmer 3.6s ease-in-out 1s infinite}
+body[data-theme="silver"] .qgrid>*:first-child{position:relative;overflow:hidden}
+@keyframes shimmer{60%,100%{transform:translateX(100%)}}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.sweep,.flow *{animation:none!important}body[data-theme] .qgrid>*:first-child::after{display:none}}
+
+/* ================= Updates feed ================= */
+body[data-theme="govt"]{--a1:#ff9933;--a2:#22c55e}
+.sw-govt{--sw:#ff9933}
+.tagc.govt{background:rgba(255,153,51,.15);color:#fdba74}.tagc.market,.tagc.neo{background:rgba(34,211,238,.13);color:#67e8f9}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.pcard2{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--glass);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(10px);transition:transform .2s,border-color .2s;color:var(--ink)}
+.pcard2:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--a1) 50%,transparent)}
+.pcard2 img{width:100%;aspect-ratio:4/5;max-height:220px;object-fit:cover;object-position:top;display:block;border-bottom:1px solid rgba(255,255,255,.06)}
+.pcard2 .pc-b{padding:14px 16px 16px}.pcard2 b{display:block;font-size:16.5px;line-height:1.35;margin:6px 0}.pcard2 p{margin:0;color:var(--muted,#94a3b8);font-size:14px;line-height:1.5}
+.pc-m{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#94a3b8}
+.pcard2.big{grid-column:1/-1;flex-direction:row}.pcard2.big img{width:44%;max-height:none;aspect-ratio:auto;border-bottom:0;border-right:1px solid rgba(255,255,255,.06)}.pcard2.big b{font-size:22px}
+@media(max-width:700px){.pcard2.big{flex-direction:column}.pcard2.big img{width:100%;max-height:260px;border-right:0}}
+.pub-skel{height:120px;border-radius:18px;background:linear-gradient(90deg,rgba(255,255,255,.03),rgba(255,255,255,.07),rgba(255,255,255,.03));background-size:200% 100%;animation:skel 1.4s linear infinite}.pub-skel.tall{height:420px}
+@keyframes skel{to{background-position:-200% 0}}
+.pub-empty{padding:14px 0}
+.upd{max-width:760px}.upd .upd-img{width:100%;max-width:520px;border-radius:18px;margin:8px 0 20px;display:block;border:1px solid rgba(255,255,255,.08)}
+.upd h2{margin-top:28px}.upd .srcs{margin-top:26px;padding:14px 16px;border-radius:14px;background:var(--glass);border:1px solid rgba(255,255,255,.08);font-size:14px}.upd .srcs ul{margin:6px 0 0;padding-left:18px}.upd .srcs a{color:var(--acc)}
+.catblock.samjho h2 small{font-size:14px;font-weight:500;color:#94a3b8;margin-left:8px}
 </style>
 </head>
 <body>
@@ -1676,6 +1723,8 @@ function secPage(k) {
   </div></section>
   ${past ? `<div class="reel-wrap"><div class="wrap"><div class="rh"><span class="pulse-dot"></span>${T(["What moved it – past events", "किसने हिलाया – पिछली घटनाएँ"])}</div></div>${reel(past)}</div>` : ""}
   <div class="wrap page" style="padding-top:20px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><h2 class="st" style="margin-top:6px">📰 ${T(["Latest", "ताज़ा"])} ${T(S.n)} ${T(["updates", "अपडेट"])}</h2><a href="#updates" class="more-l">${T(["All updates", "सभी अपडेट"])} →</a></div>
+    ${pubSlot("topic=" + (k === "interest" ? "rates" : k) + "&limit=3", ["No new updates on this yet.", "इस पर अभी कोई नया अपडेट नहीं।"])}
     ${data && data.hist ? `<h2 class="st">📈 ${T(["Past prices", "पिछले भाव"])}</h2><div class="two"><div class="card glass">${chartBox("ch-" + k, data.hist, fmt, { note: notes[k] })}</div><div class="card glass"><h3>${T(["Recent readings", "हाल के भाव"])}</h3>${histTable(k)}</div></div>` : ""}
     ${k === "gold" || k === "silver" ? `<div style="margin-top:22px">${cityTable()}</div>` : ""}
     ${k === "rupee" ? `<h2 class="st">💱 ${T(["Other currencies in rupees", "दूसरी मुद्राएँ रुपये में"])}</h2>${boardTable(boardRows().filter(r => /INR$/.test(r[0])))}<p class="meta" style="margin-top:8px">${T(PULSE.fx.src)}, ${fmtDate(PULSE.fx.d)}. ${T(["Bank and money-changer rates add a margin.", "बैंक और मनी-चेंजर अपना मार्जिन जोड़ते हैं।"])}</p>` : ""}
@@ -1698,6 +1747,7 @@ PULSE_PAGES.calendar = () => {
   const byM = {}; list.forEach(e => { const m = new Date(e[0] + "T00:00:00").toLocaleDateString(LANG === "hi" ? "hi-IN" : "en-IN", { month: "long", year: "numeric" }); (byM[m] = byM[m] || []).push(e); });
   return `<section class="phero"><div class="wrap">${crumbs([[null, ["Money calendar", "पैसे का कैलेंडर"]]])}<h1 class="pt"><span class="pic">🗓️</span> ${T(["Money calendar", "पैसे का कैलेंडर"])}</h1><p class="lead">${T(["Upcoming events that can move gold, oil, the rupee, interest rates and your taxes – with what to watch for each.", "आने वाली घटनाएँ जो सोना, तेल, रुपया, ब्याज दरें और आपका टैक्स हिला सकती हैं – हर एक में क्या देखें।"])}</p>
   <div class="chips" id="calchips">${[["all", ["All", "सब"]], ...Object.entries(AREA)].map(([k, l]) => `<button class="chip ${calFilter === k ? "on" : ""}" data-k="${k}">${T(l)}</button>`).join("")}</div></div></section>
+  <div class="wrap" style="margin-top:18px"><h2 class="st" style="margin-top:0">📌 ${T(["This week's key dates (our Monday post)", "इस हफ़्ते की ज़रूरी तारीख़ें (हमारी सोमवार पोस्ट)"])}</h2>${pubSlot("kind=calendar&limit=1", ["Our Monday 'this week' post appears here.", "हमारी सोमवार की 'इस हफ़्ते' पोस्ट यहाँ दिखेगी।"])}</div>
   <div class="wrap page" style="padding-top:16px">${Object.entries(byM).map(([m, es]) => `<h2 class="st">${m}</h2><div class="evs">${es.map(eventRow).join("")}</div>`).join("") || `<p class="lead">${T(["Nothing scheduled in this area right now.", "इस श्रेणी में अभी कुछ तय नहीं।"])}</p>`}
   <p class="meta" style="margin-top:24px">${T(["●●● = big impact. Dates marked 'not yet confirmed' follow the usual pattern and may change. Times are India time.", "●●● = बड़ा असर। 'अभी पक्की नहीं' वाली तारीख़ें सामान्य पैटर्न पर हैं और बदल सकती हैं। समय भारतीय समय है।"])}</p></div>`;
 };
@@ -1720,6 +1770,9 @@ PULSE_PAGES.home = () => {
       <div class="card glass term-board"><div class="th"><h3>📊 ${T(["Market board", "मार्केट बोर्ड"])}</h3><span class="meta">${T(["Tap a row for the full story", "पूरी कहानी के लिए पंक्ति पर टैप करें"])}</span></div>${boardTable(boardRows(), "compact")}<p class="meta" style="margin-top:10px">${T(["Benchmark and reference rates with their dates – not live trading quotes. Change = since the previous reading we have.", "तारीख़ वाले बेंचमार्क और संदर्भ भाव – लाइव ट्रेडिंग भाव नहीं। बदलाव = पिछली उपलब्ध रीडिंग से।"])}</p></div>
       <div class="card glass term-wire"><div class="th"><h3><span class="pulse-dot"></span> ${T(["News wire", "न्यूज़ वायर"])}</h3></div><div class="wire"><div class="wire-track">${wire}${wire}</div></div></div>
     </div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:38px;gap:10px"><h2 class="st" style="margin:0">📰 ${T(["Latest updates", "ताज़ा अपडेट"])}</h2><a href="#updates" class="more-l">${T(["All updates", "सभी अपडेट"])} →</a></div>
+    ${pubSlot("kind=news,weekly,calendar&limit=6")}
+    <h2 class="st">📊 ${T(["Latest market close", "ताज़ा मार्केट क्लोज़"])}</h2>${pubSlot("kind=market&limit=1", ["The daily market close appears here after 5 pm India time.", "रोज़ का मार्केट क्लोज़ भारत समय शाम 5 बजे के बाद यहाँ दिखेगा।"])}
     <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:38px;gap:10px"><h2 class="st" style="margin:0">⏭️ ${T(["Coming up", "आगे क्या है"])}</h2><a href="#calendar" class="more-l">${T(["Full calendar", "पूरा कैलेंडर"])} →</a></div>
     <div class="evs">${upcoming(null, 4).map(eventRow).join("")}</div>
     <h2 class="st">🔗 ${T(["How oil reaches your EMI", "तेल आपकी EMI तक कैसे पहुँचता है"])}</h2>${chainBlock(SEC.crude.chain)}
@@ -1761,6 +1814,91 @@ async function loadPulse() {
   } catch (e) { }
 }
 
+/* ================= Updates: posts Pradeep approved in BB Admin ================= */
+const TOPIC_NAME = { gold: ["Gold", "सोना"], silver: ["Silver", "चाँदी"], crude: ["Oil", "तेल"], rupee: ["Rupee", "रुपया"], rates: ["Rates & RBI", "दरें और RBI"], govt: ["Govt", "सरकार"], tax: ["Tax", "टैक्स"], market: ["Markets", "बाज़ार"], neo: ["Money", "पैसा"] };
+const TOPIC_THEME = { gold: "gold", silver: "silver", crude: "crude", rupee: "rupee", rates: "blue", govt: "govt", tax: "violet", market: "neo", neo: "neo" };
+const KIND_NAME = { news: ["News", "ख़बर"], market: ["Market close", "मार्केट क्लोज़"], weekly: ["Weekly wrap", "साप्ताहिक"], samjho: ["Money Samjho", "मनी समझो"], calendar: ["This week", "इस हफ़्ते"] };
+const escH = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const pubDate = d => { try { return fmtDate(String(d).slice(0, 10)); } catch (e) { return d; } };
+const PUBC = {};
+async function pubFetch(q) {
+  const k = "list?" + q; if (PUBC[k] && Date.now() - PUBC[k].t < 60e3) return PUBC[k].v;
+  try { const r = await fetch("/api/pub/" + k); const v = r.ok ? (await r.json()).items || [] : []; PUBC[k] = { t: Date.now(), v }; return v; } catch (e) { return []; }
+}
+// Small markdown: "## heading", "- bullet", "| table |", **bold**, blank line = new paragraph
+function mdLite(src) {
+  const inl = t => escH(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  const out = []; let list = null, table = null;
+  const flush = () => { if (list) { out.push("<ul>" + list.map(l => "<li>" + inl(l) + "</li>").join("") + "</ul>"); list = null; } if (table) { const rows = table.filter(r => !/^\s*\|?\s*-{2,}/.test(r)).map(r => r.replace(/^\s*\||\|\s*$/g, "").split("|").map(c => c.trim())); out.push('<div class="tw"><table class="t"><thead><tr>' + rows[0].map(c => "<th>" + inl(c) + "</th>").join("") + "</tr></thead><tbody>" + rows.slice(1).map(r => "<tr>" + r.map((c, i) => `<td${i ? ' class="n"' : ""}>` + inl(c) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>"); table = null; } };
+  for (const line of String(src || "").split("\n")) {
+    if (/^\s*\|/.test(line)) { if (list) flush(); (table = table || []).push(line); continue; }
+    if (/^\s*[-•]\s+/.test(line)) { if (table) flush(); (list = list || []).push(line.replace(/^\s*[-•]\s+/, "")); continue; }
+    flush();
+    if (/^###\s+/.test(line)) out.push("<h3>" + inl(line.slice(4)) + "</h3>");
+    else if (/^##\s+/.test(line)) out.push("<h2>" + inl(line.replace(/^##\s+/, "")) + "</h2>");
+    else if (line.trim()) out.push("<p>" + inl(line) + "</p>");
+  }
+  flush(); return out.join("");
+}
+function pubCard(i, big) {
+  const tp = i.topic || "neo", n = i.samjho && i.samjho.n;
+  return `<a class="pcard2 ${big ? "big" : ""} tp-${escH(tp)}" href="#u-${escH(i.id)}">
+    ${i.image ? `<img loading="lazy" src="/api/pub/img/${encodeURIComponent(i.id)}" alt="">` : ""}
+    <div class="pc-b"><div class="pc-m"><span class="tagc ${escH(tp)}">${n ? "Money Samjho #" + n : T(KIND_NAME[i.kind] && i.kind !== "news" ? KIND_NAME[i.kind] : TOPIC_NAME[tp] || TOPIC_NAME.neo)}</span><time>${pubDate(i.date)}</time></div>
+    <b>${escH(i.title)}</b>${i.summary ? `<p>${escH(i.summary)}</p>` : ""}</div></a>`;
+}
+// A slot is a placeholder filled after the page renders: <div data-pub="kind=news&limit=6" data-empty="...">
+const pubSlot = (q, empty, cls) => `<div class="pubslot ${cls || ""}" data-pub="${escH(q)}" data-empty="${escH(T(empty || ["New updates will appear here.", "नए अपडेट यहाँ दिखेंगे।"]))}"><div class="pub-skel"></div></div>`;
+async function fillPubSlots() {
+  for (const el of document.querySelectorAll(".pubslot[data-pub]")) {
+    const q = el.dataset.pub; el.removeAttribute("data-pub");
+    const items = await pubFetch(q);
+    if (!items.length) { el.innerHTML = `<p class="meta pub-empty">${escH(el.dataset.empty)}</p>`; continue; }
+    el.innerHTML = `<div class="pgrid">${items.map((it, ix) => pubCard(it, el.classList.contains("lead1") && ix === 0)).join("")}</div>`;
+  }
+}
+
+let updFilter = "";
+const UPD_PAGES = {};
+UPD_PAGES.updates = () => {
+  const chips = [["", ["All", "सभी"]], ["kind=news&topic=gold", TOPIC_NAME.gold], ["kind=news&topic=silver", TOPIC_NAME.silver], ["kind=news&topic=crude", TOPIC_NAME.crude], ["kind=news&topic=rupee", TOPIC_NAME.rupee], ["kind=news&topic=rates", TOPIC_NAME.rates], ["kind=news&topic=govt,tax", ["Govt & tax", "सरकार और टैक्स"]], ["kind=market,weekly", ["Market close", "मार्केट क्लोज़"]], ["kind=samjho", KIND_NAME.samjho]];
+  return `<section class="phero"><div class="wrap">${crumbs([[null, ["Updates", "अपडेट"]]])}
+    <h1 class="pt"><span class="pic">📰</span> ${T(["Updates", "अपडेट"])} <span class="live"><i></i>${T(["Checked through the day", "दिन भर जाँचा गया"])}</span></h1>
+    <p class="lead">${T(["What changed in India's money today – RBI, banks, government, gold, oil and the rupee – and what it means for you. Every update names its source.", "आज भारत के पैसे में क्या बदला – RBI, बैंक, सरकार, सोना, तेल और रुपया – और आपके लिए इसका मतलब। हर अपडेट में स्रोत लिखा है।"])}</p>
+    <div class="chips" id="updchips">${chips.map(([q, l]) => `<button class="chip ${q === updFilter ? "on" : ""}" data-q="${q}">${T(l)}</button>`).join("")}</div>
+  </div></section>
+  <div class="wrap page" style="padding-top:20px">${pubSlot((updFilter ? updFilter + "&" : "") + "limit=60", ["No updates here yet. New ones are added through the day.", "यहाँ अभी कोई अपडेट नहीं। दिन भर नए जुड़ते हैं।"], "lead1")}</div>`;
+};
+UPD_PAGES.updates.after = () => document.querySelectorAll("#updchips .chip").forEach(b => b.onclick = () => { updFilter = b.dataset.q; route(true); });
+
+function updatePage(id) {
+  return `<div class="wrap page"><div id="upd" data-id="${escH(id)}"><div class="pub-skel tall"></div></div></div>`;
+}
+async function updateAfter() {
+  const el = $("#upd"); if (!el) return; const id = el.dataset.id;
+  let it = null; try { const r = await fetch("/api/pub/item/" + encodeURIComponent(id)); if (r.ok) it = await r.json(); } catch (e) {}
+  if (!it || it.error) { el.innerHTML = `<h1 class="pt">${T(["Update not found", "अपडेट नहीं मिला"])}</h1><p class="lead"><a href="#updates" style="color:var(--acc)">← ${T(["All updates", "सभी अपडेट"])}</a></p>`; return; }
+  const th = TOPIC_THEME[it.topic] || "neo"; if (document.body.dataset.theme !== th) { document.body.dataset.theme = th; FX.theme(th); }
+  const isS = it.kind === "samjho", n = it.samjho && it.samjho.n;
+  const back = isS ? [["#learn", U.m_learn], [null, ["Money Samjho #" + n, "मनी समझो #" + n]]] : [["#updates", ["Updates", "अपडेट"]], [null, TOPIC_NAME[it.topic] || TOPIC_NAME.neo]];
+  const ev = it.events && it.events.length ? `<div class="evs">${it.events.map(e => `<div class="ev"><time>${pubDate(e[0])}</time><b>${escH(e[1])}</b>${e[2] ? `<p>${escH(e[2])}</p>` : ""}</div>`).join("")}</div>` : "";
+  el.innerHTML = `${crumbs(back)}<article class="prose upd">
+    <div class="pc-m"><span class="tagc ${escH(it.topic)}">${n ? "Money Samjho #" + n : T(KIND_NAME[it.kind] && it.kind !== "news" ? KIND_NAME[it.kind] : TOPIC_NAME[it.topic] || TOPIC_NAME.neo)}</span><time>${pubDate(it.date)}</time></div>
+    <h1 class="pt">${escH(it.title)}</h1>${it.summary ? `<p class="lead">${escH(it.summary)}</p>` : ""}
+    ${it.image ? `<img class="upd-img" src="/api/pub/img/${encodeURIComponent(it.id)}" alt="">` : ""}
+    ${mdLite(it.body)}${ev}
+    ${it.sources && it.sources.length ? `<div class="srcs"><b>${T(["Sources", "स्रोत"])}</b><ul>${it.sources.map(s => `<li>${s.url ? `<a href="${escH(s.url)}" target="_blank" rel="noopener nofollow">${escH(s.name || s.url)}</a>` : escH(s.name)}</li>`).join("")}</ul></div>` : ""}
+    <p class="meta">${T(["Information only, not financial advice. Always check with your bank or the official source before acting.", "सिर्फ़ जानकारी, वित्तीय सलाह नहीं। कोई क़दम उठाने से पहले अपने बैंक या आधिकारिक स्रोत से पुष्टि करें।"])}</p>
+  </article>
+  <h2 class="st">${isS ? "📘 " + T(["More Money Samjho", "और मनी समझो"]) : "📰 " + T(["More updates", "और अपडेट"])}</h2>${pubSlot(isS ? "kind=samjho&limit=7" : "limit=7")}`;
+  document.title = it.title + " | Wisecrest";
+  el.querySelectorAll(".pubslot").forEach(s => { s.dataset.pub = s.dataset.pub; });
+  await fillPubSlots();
+  el.querySelectorAll(`.pcard2[href="#u-${CSS.escape(id)}"]`).forEach(a => a.remove());
+}
+
+UPD_PAGES.subscribed = () => `<div class="wrap page"><div class="card glass" style="max-width:620px;margin:30px auto;text-align:center;padding:34px 22px"><div style="font-size:52px">🎉</div><h1 class="pt">${T(["You're subscribed!", "आपकी सदस्यता पक्की हो गई!"])}</h1><p class="lead">${T(["Thanks for confirming. You'll get our email when rates move or rules change. Unsubscribe any time with one click.", "पुष्टि के लिए धन्यवाद। दरें बदलने या नियम बदलने पर आपको हमारा ईमेल मिलेगा। एक क्लिक में कभी भी सदस्यता छोड़ सकते हैं।"])}</p><p style="margin-top:18px"><a class="btn" href="#updates">${T(["See today's updates", "आज के अपडेट देखें"])} →</a></p></div></div>`;
+
 /* ================= UI strings ================= */
 const U = {
   sample: ["Every price and rate shows its source and date. Rates change – always confirm before you buy, borrow or invest.", "हर भाव और दर के साथ उसका स्रोत और तारीख़ दी गई है। दरें बदलती हैं – ख़रीदने, उधार लेने या निवेश से पहले पुष्टि करें।"],
@@ -1775,7 +1913,8 @@ const U = {
   whatchanged: ["What changed", "क्या बदला"], allnews: ["All news →", "सभी ख़बरें →"], dates: ["Dates to remember", "याद रखने वाली तारीख़ें"], learn: ["Learn the basics", "बुनियादी बातें सीखें"],
   nl_h: ["One email a week. Rates that moved, rules that changed.", "हफ़्ते में एक ईमेल। कौन सी दर बदली, कौन सा नियम।"], nl_p: ["Free. Unsubscribe with one click. We never share your email.", "मुफ़्त। एक क्लिक में बंद। ईमेल किसी से साझा नहीं।"],
   nl_btn: ["Subscribe", "सब्सक्राइब"], nl_small: ["By subscribing you agree to our privacy notice. Emails are sent through Kit.", "सब्सक्राइब करके आप हमारी गोपनीयता नीति से सहमत हैं। ईमेल Kit से भेजे जाते हैं।"],
-  nl_ok: ["Thanks! (Preview: the newsletter connects at launch.)", "धन्यवाद! (प्रीव्यू: न्यूज़लेटर लॉन्च पर जुड़ेगा।)"],
+  nl_ok: ["Almost done! Check your inbox and tap the link to confirm.", "बस एक क़दम! अपना इनबॉक्स देखें और पुष्टि के लिए लिंक पर टैप करें।"],
+  nl_err: ["Sorry, that didn't work. Please try again in a minute.", "माफ़ करें, नहीं हो पाया। एक मिनट बाद फिर कोशिश करें।"],
   all_tools: ["All calculators", "सभी कैलकुलेटर"], all_tools_lead: ["Every tool is free, works on your phone, and keeps nothing you type.", "हर टूल मुफ़्त है, फ़ोन पर चलता है, और आपका लिखा कुछ सेव नहीं करता."],
   allcats: ["All", "सभी"], how: ["How it's worked out", "हिसाब कैसे होता है"], also: ["People also use", "लोग ये भी इस्तेमाल करते हैं"], readmore: ["Read more", "और पढ़ें"],
   copylink: ["🔗 Copy link", "🔗 लिंक कॉपी"], pdf: ["🖨️ Save as PDF", "🖨️ PDF सेव करें"], copytext: ["📋 Copy text", "📋 टेक्स्ट कॉपी"], copied: ["Copied", "कॉपी हो गया"],
@@ -1819,9 +1958,9 @@ function renderShell() {
   const route = location.hash.slice(1).split("?")[0] || "home";
   const on = r => route === r || route.startsWith(r) ? "on" : "";
   const mi = (h, l, x) => `<a href="#${h}" class="${on(h) || (x && route.startsWith(x) ? "on" : "")}">${T(l)}</a>`;
-  $("#menu").innerHTML = mi("gold", ["Gold", "सोना"]) + mi("silver", ["Silver", "चाँदी"]) + mi("crude", ["Oil", "तेल"]) + mi("rupee", ["₹ / $", "₹ / $"]) + mi("interest", ["Rates", "दरें"]) + mi("calendar", ["Calendar", "कैलेंडर"]) + mi("calculate", U.m_calc, "t-") + mi("learn", U.m_learn, "g-");
+  $("#menu").innerHTML = mi("gold", ["Gold", "सोना"]) + mi("silver", ["Silver", "चाँदी"]) + mi("crude", ["Oil", "तेल"]) + mi("rupee", ["₹ / $", "₹ / $"]) + mi("updates", ["Updates", "अपडेट"], "u-") + mi("interest", ["Rates", "दरें"]) + mi("calendar", ["Calendar", "कैलेंडर"]) + mi("calculate", U.m_calc, "t-") + mi("learn", U.m_learn, "g-");
   $("#alertBtn").textContent = u("alerts");
-  $("#tabbar").innerHTML = [["home", "📊", U.home], ["gold", "🪙", ["Gold", "सोना"]], ["calendar", "🗓️", ["Calendar", "कैलेंडर"]], ["calculate", "🧮", U.m_calc], ["more", "☰", U.menu]].map(([h, i, k]) => `<a href="#${h}" class="${route === h ? "on" : ""}"><i>${i}</i>${T(k)}</a>`).join("");
+  $("#tabbar").innerHTML = [["home", "📊", U.home], ["gold", "🪙", ["Gold", "सोना"]], ["updates", "📰", ["Updates", "अपडेट"]], ["calculate", "🧮", U.m_calc], ["more", "☰", U.menu]].map(([h, i, k]) => `<a href="#${h}" class="${route === h ? "on" : ""}"><i>${i}</i>${T(k)}</a>`).join("");
   $("#oq").placeholder = u("sph");
   const F = (h, k) => `<a href="#${h}">${T(k)}</a>`;
   $("#foot").innerHTML = `<div class="cols">
@@ -1900,7 +2039,20 @@ const toolCard = t => `<a class="tool" href="#t-${t.id}"><div class="ic">${t.ic}
 const guideCard = g => `<a class="nw" href="#g-${g.id}"><div class="tag">${TOPICS[g.tp].ic} ${T(TOPICS[g.tp].n)}</div><b>${T(g.t)}</b><p>${T(g.s)}</p></a>`;
 const newsCard = n => `<a class="nw" href="${n.g ? "#g-" + n.g : "#t-" + n.tool}"><div class="tag">${T(n.tag)}</div><b>${T(n.t)}</b><p>${T(n.p)}</p><div class="dt">${fmtDate(n.d)}</div></a>`;
 const crumbs = arr => `<div class="crumbs"><a href="#home">${u("home")}</a>${arr.map(([h, l]) => " › " + (h ? `<a href="${h}">${T(l)}</a>` : T(l))).join("")}</div>`;
-const nlBlock = () => `<div class="nl"><div><h3>${u("nl_h")}</h3><p>${u("nl_p")}</p></div><form onsubmit="event.preventDefault();toast(u('nl_ok'));this.reset()"><input type="email" required placeholder="you@email.com" aria-label="Email"><button class="btn" style="background:var(--saffron)">${u("nl_btn")}</button><small>${u("nl_small")} <a href="#privacy" style="text-decoration:underline">${T(["Privacy", "गोपनीयता"])}</a></small></form></div>`;
+async function subscribe(e, f) {
+  e.preventDefault();
+  const em = f.querySelector('input[type=email]'), b = f.querySelector('button');
+  if (!em || !em.value) return false;
+  b && (b.disabled = true);
+  try {
+    const r = await fetch("/api/subscribe", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: em.value.trim() }) });
+    const d = await r.json().catch(() => ({}));
+    if (r.ok && d.ok) { toast(u("nl_ok")); f.reset(); } else toast(u("nl_err"));
+  } catch (err) { toast(u("nl_err")); }
+  b && (b.disabled = false);
+  return false;
+}
+const nlBlock = () => `<div class="nl"><div><h3>${u("nl_h")}</h3><p>${u("nl_p")}</p></div><form onsubmit="return subscribe(event,this)"><input type="email" required placeholder="you@email.com" aria-label="Email"><button class="btn" style="background:var(--saffron)">${u("nl_btn")}</button><small>${u("nl_small")} <a href="#privacy" style="text-decoration:underline">${T(["Privacy", "गोपनीयता"])}</a></small></form></div>`;
 function datesList(n = 99) { return DATES.filter(d => daysTo(d[0]) >= 0).slice(0, n).map(([d, l, t]) => `<a class="nw" href="#t-${t}" style="display:flex;justify-content:space-between;gap:12px;align-items:center"><span><b style="margin:0">${T(l)}</b><span class="dt" style="display:block">${fmtDate(d)}</span></span><span class="badge ok" style="white-space:nowrap">${daysTo(d) === 0 ? u("today") : daysTo(d) + " " + u("days")}</span></a>`).join(""); }
 const sorted = (ten, who, type) => BANKS.filter(b => (!type || type === "all" || b.t === type) && b.r[ten] != null).map(b => ({ ...b, v: who === "s" ? b.sr[ten] : b.r[ten] })).sort((a, b) => b.v - a.v);
 
@@ -2016,6 +2168,7 @@ PAGES.rates.after = () => document.querySelectorAll(".seg[data-k] button").forEa
 
 /* ---------- learn ---------- */
 PAGES.learn = () => `<div class="wrap page">${crumbs([[null, U.m_learn]])}<h1 class="pt">${u("learn_h")}</h1><p class="lead">${u("learn_lead")}</p>
+  <div class="catblock samjho"><h2>📘 Money Samjho <small>${T(["one money topic a day, in plain words", "रोज़ एक पैसे का विषय, आसान भाषा में"])}</small></h2>${pubSlot("kind=samjho&limit=30", ["The first Money Samjho explainers arrive soon.", "पहले मनी समझो जल्द आ रहे हैं।"])}</div>
   ${Object.entries(TOPICS).map(([k, tp]) => { const gs = GUIDES.filter(g => g.tp === k); return gs.length ? `<div class="catblock"><h2>${tp.ic} ${T(tp.n)}</h2><div class="grid">${gs.map(guideCard).join("")}</div></div>` : ""; }).join("")}
   <div class="catblock"><h2>🏛️ ${T(["Government schemes", "सरकारी योजनाएँ"])}</h2><div class="grid"><a class="nw" href="#schemes"><b>${u("schemes_h")}</b><p>${u("schemes_lead")}</p></a><a class="nw" href="#glossary"><b>${u("gl_h")}</b><p>${u("gl_lead")}</p></a></div></div></div>`;
 function guidePage(id) {
@@ -2070,12 +2223,12 @@ PAGES.glossary = () => `<div class="wrap page">${crumbs([["#learn", U.m_learn], 
 PAGES.az = () => { const items = [...TOOLS.map(t => [T(t.n), "#t-" + t.id]), ...GUIDES.map(g => [T(g.t), "#g-" + g.id])].sort((a, b) => a[0].localeCompare(b[0], LANG === "hi" ? "hi" : "en"));
   return `<div class="wrap page">${crumbs([[null, U.az_h]])}<h1 class="pt">${u("az_h")}</h1><div class="az">${items.map(([l, h]) => `<a href="${h}">${l}</a>`).join("")}</div></div>`; };
 PAGES.alerts = () => `<div class="wrap page">${crumbs([[null, U.alerts_h]])}<h1 class="pt">🔔 ${u("alerts_h")}</h1><p class="lead">${u("alerts_lead")}</p>
-  <div class="card" style="margin-top:20px;max-width:640px"><form onsubmit="event.preventDefault();toast(u('nl_ok'));this.reset()">
+  <div class="card" style="margin-top:20px;max-width:640px"><form onsubmit="return subscribe(event,this)">
   ${[["fd8", ["A 1-year FD goes above a rate I choose", "1-साल FD मेरी चुनी दर से ऊपर जाए"]], ["repo", ["RBI changes the repo rate", "RBI रेपो रेट बदले"]], ["small", ["Small-savings rates change (PPF, SSY, SCSS)", "छोटी बचत दरें बदलें (PPF, SSY, SCSS)"]], ["tax", ["Tax deadlines (a week before)", "टैक्स की तारीख़ें (एक हफ़्ता पहले)"]], ["week", ["The weekly email", "साप्ताहिक ईमेल"]]].map(([k, l], i) => `<label style="display:flex;gap:10px;align-items:center;margin-top:${i ? 12 : 0}px;font-weight:600"><input type="checkbox" ${i > 0 ? "checked" : ""} style="width:18px;height:18px;accent-color:var(--teal)"> ${T(l)}</label>`).join("")}
   <div class="field" style="margin-top:16px"><label>${T(["Alert me when a 1-year FD is above (%)", "जब 1-साल FD इससे ऊपर हो (%)"])}</label><input type="number" step="0.05" value="8"></div>
   <div class="field"><label>Email</label><input type="email" required placeholder="you@email.com"></div>
   <button class="btn" style="margin-top:16px">${u("nl_btn")}</button><p class="meta" style="margin-top:10px">${u("nl_small")}</p></form></div></div>`;
-PAGES.more = () => `<div class="wrap page"><h1 class="pt">${u("more_h")}</h1><div class="grid">${[["gold", "🪙", ["Gold", "सोना"]], ["silver", "🥈", ["Silver", "चाँदी"]], ["crude", "🛢️", ["Crude oil", "कच्चा तेल"]], ["rupee", "💱", ["Rupee vs dollar", "रुपया बनाम डॉलर"]], ["interest", "🏦", ["Interest rates & RBI", "ब्याज दरें और RBI"]], ["calendar", "🗓️", ["Money calendar", "पैसे का कैलेंडर"]], ["calculate", "🧮", U.m_calc], ["rates", "📈", U.m_rates], ["learn", "📚", U.m_learn], ["help", "🤝", U.m_help], ["news", "📰", U.m_news], ["schemes", "🏛️", ["Government schemes", "सरकारी योजनाएँ"]], ["alerts", "🔔", U.alerts_h], ["glossary", "📖", U.gl_h], ["az", "🔤", ["A–Z index", "A–Z सूची"]], ["about", "ℹ️", ["About", "हमारे बारे में"]], ["privacy", "🔒", ["Privacy", "गोपनीयता"]], ["contact", "✉️", ["Contact", "संपर्क"]]].map(([h, i, l]) => `<a class="tool" href="#${h}"><div class="ic">${i}</div><b>${T(l)}</b></a>`).join("")}</div>
+PAGES.more = () => `<div class="wrap page"><h1 class="pt">${u("more_h")}</h1><div class="grid">${[["gold", "🪙", ["Gold", "सोना"]], ["silver", "🥈", ["Silver", "चाँदी"]], ["crude", "🛢️", ["Crude oil", "कच्चा तेल"]], ["rupee", "💱", ["Rupee vs dollar", "रुपया बनाम डॉलर"]], ["updates", "📰", ["Updates", "अपडेट"]], ["interest", "🏦", ["Interest rates & RBI", "ब्याज दरें और RBI"]], ["calendar", "🗓️", ["Money calendar", "पैसे का कैलेंडर"]], ["calculate", "🧮", U.m_calc], ["rates", "📈", U.m_rates], ["learn", "📚", U.m_learn], ["help", "🤝", U.m_help], ["news", "📰", U.m_news], ["schemes", "🏛️", ["Government schemes", "सरकारी योजनाएँ"]], ["alerts", "🔔", U.alerts_h], ["glossary", "📖", U.gl_h], ["az", "🔤", ["A–Z index", "A–Z सूची"]], ["about", "ℹ️", ["About", "हमारे बारे में"]], ["privacy", "🔒", ["Privacy", "गोपनीयता"]], ["contact", "✉️", ["Contact", "संपर्क"]]].map(([h, i, l]) => `<a class="tool" href="#${h}"><div class="ic">${i}</div><b>${T(l)}</b></a>`).join("")}</div>
   <h2 class="st">${u("iam")}</h2><div class="chips">${Object.entries(PERSONAS).map(([k, p]) => `<a class="chip" href="#for-${k}">${p.ic} ${T(p.n)}</a>`).join("")}</div></div>`;
 
 /* ---------- legal & about (English with Hindi summary) ---------- */
@@ -2090,7 +2243,7 @@ const LEGAL = {
 function legalPage(k) { const [t, b, h] = LEGAL[k]; return `<div class="wrap page">${crumbs([[null, t]])}<article class="prose"><h1 class="pt">${T(t)}</h1>${LANG === "hi" ? `<div class="callout">${h[0]}</div><p class="meta" style="margin-top:10px">पूरा पाठ अंग्रेज़ी में:</p>` : ""}${b}</article></div>`; }
 function notFound() { return `<div class="wrap page"><h1 class="pt">${u("notfound")}</h1><p class="lead"><a href="#home" style="color:var(--teal)">← ${u("home")}</a></p></div>`; }
 
-Object.assign(PAGES, PULSE_PAGES);
+Object.assign(PAGES, PULSE_PAGES, UPD_PAGES);
 
 /* ================= router ================= */
 function route(keepScroll) {
@@ -2101,12 +2254,50 @@ function route(keepScroll) {
   if (path.startsWith("t-")) { html = toolPage(path.slice(2), qs); after = () => toolAfter(path.slice(2)); }
   else if (path.startsWith("g-")) html = guidePage(path.slice(2));
   else if (path.startsWith("for-")) html = personaPage(path.slice(4));
+  else if (path.startsWith("u-")) { html = updatePage(path.slice(2)); after = updateAfter; }
   else if (LEGAL[path]) html = legalPage(path);
   else if (PAGES[path]) { html = PAGES[path](); after = PAGES[path].after; }
   else html = notFound();
-  app.innerHTML = html; setTheme(path); after && after();
-  const title = app.querySelector("h1"); document.title = (path === "home" ? "Wisecrest: " + T(["India's money questions, answered simply", "पैसे का हर सवाल, आसान जवाब"]) : (title ? title.textContent.trim() + " | Wisecrest" : "Wisecrest"));
-  if (!keepScroll) window.scrollTo(0, 0);
+  const prev = LAST_PATH; LAST_PATH = path;
+  const swap = () => {
+    app.innerHTML = html; setTheme(path); after && after(); fillPubSlots();
+    const title = app.querySelector("h1"); document.title = (path === "home" ? "Wisecrest: " + T(["India's money, decoded", "भारत का पैसा, आसान भाषा में"]) : (title ? title.textContent.trim() + " | Wisecrest" : "Wisecrest"));
+    if (!keepScroll) window.scrollTo(0, 0);
+    flowIn(path, prev);
+  };
+  smoothSwap(swap, path, prev, keepScroll);
+}
+/* ---------- smooth flow between sections ---------- */
+let LAST_PATH = null, LAST_TAP = null;
+const MKT = ["gold", "silver", "crude", "rupee", "interest"];
+const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.addEventListener("pointerdown", e => { LAST_TAP = [e.clientX, e.clientY]; }, true);
+function heroEl(k) { return app.querySelector(".qgrid > *"); }
+function smoothSwap(swap, path, prev, keepScroll) {
+  if (!document.startViewTransition || calm() || prev === null || prev === path || keepScroll) { swap(); return; }
+  // the tile you tap grows into the page's main price card (and back again)
+  if (prev === "home" && MKT.includes(path)) { const t = app.querySelector(".tile.t-" + path); if (t) t.style.viewTransitionName = "mkt-hero"; }
+  if (MKT.includes(prev) && path === "home") { const h = heroEl(prev); if (h) h.style.viewTransitionName = "mkt-hero"; }
+  sweep(path);
+  const vt = document.startViewTransition(() => {
+    swap();
+    if (prev === "home" && MKT.includes(path)) { const h = heroEl(path); if (h) h.style.viewTransitionName = "mkt-hero"; }
+    if (MKT.includes(prev) && path === "home") { const t = app.querySelector(".tile.t-" + prev); if (t) t.style.viewTransitionName = "mkt-hero"; }
+  });
+  vt.finished.finally(() => app.querySelectorAll("[style*='view-transition-name']").forEach(e => e.style.viewTransitionName = ""));
+}
+function sweep(path) {
+  const t = THEME_OF[path] || "neo";
+  if (calm() || document.body.dataset.theme === t) return;
+  const d = document.createElement("div"); d.className = "sweep sw-" + t;
+  const [x, y] = LAST_TAP || [innerWidth / 2, 120];
+  d.style.setProperty("--x", x + "px"); d.style.setProperty("--y", y + "px");
+  document.body.appendChild(d); setTimeout(() => d.remove(), 1300);
+}
+function flowIn() {
+  if (calm()) return;
+  app.classList.remove("flow"); void app.offsetWidth; app.classList.add("flow");
+  clearTimeout(flowIn.t); flowIn.t = setTimeout(() => app.classList.remove("flow"), 1400);
 }
 function setLang(l) { LANG = l; document.body.classList.toggle("hi", l === "hi"); document.documentElement.lang = l; document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === l)); store.set("lang", l); buildIndex(); renderTicker(); route(true); cookieBar(); }
 
