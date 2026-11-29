@@ -192,6 +192,50 @@ async function loadQueue(env, url) {
   return posts.map((p) => ({ ...p, ...(state[p.id] || {}) }));
 }
 
+// ---------- Web Push (notifications to the iPhone Home Screen app) ----------
+// Pushes carry no content: the phone wakes up and shows "N new posts ready".
+async function vapidKeys(env) {
+  let raw = await env.ADMIN.get("vapid");
+  if (!raw) {
+    const kp = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+    const priv = await crypto.subtle.exportKey("jwk", kp.privateKey);
+    const pub = b64u.enc(await crypto.subtle.exportKey("raw", kp.publicKey));
+    raw = JSON.stringify({ priv, pub });
+    await env.ADMIN.put("vapid", raw);
+  }
+  return JSON.parse(raw);
+}
+async function vapidHeader(env, endpoint) {
+  const { priv, pub } = await vapidKeys(env);
+  const key = await crypto.subtle.importKey("jwk", priv, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
+  const head = b64u.enc(enc.encode(JSON.stringify({ typ: "JWT", alg: "ES256" })));
+  const claims = b64u.enc(enc.encode(JSON.stringify({ aud: new URL(endpoint).origin, exp: Math.floor(Date.now() / 1000) + 12 * 3600, sub: "https://wisecrest.in" })));
+  const sig = b64u.enc(await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, key, enc.encode(head + "." + claims)));
+  return "vapid t=" + head + "." + claims + "." + sig + ", k=" + pub;
+}
+async function pushAll(env) {
+  const subs = JSON.parse((await env.ADMIN.get("push-subs")) || "[]");
+  const keep = [];
+  let sent = 0;
+  for (const s of subs) {
+    try {
+      const r = await fetch(s.endpoint, {
+        method: "POST",
+        headers: { TTL: "86400", Urgency: "high", Authorization: await vapidHeader(env, s.endpoint), "Content-Length": "0" },
+      });
+      if (r.status === 404 || r.status === 410) continue; // phone unsubscribed: forget it
+      if (r.ok) sent++;
+      s.last = r.status;
+    } catch (e) { s.last = "error"; }
+    keep.push(s);
+  }
+  await env.ADMIN.put("push-subs", JSON.stringify(keep));
+  return { sent, total: keep.length };
+}
+async function pendingCount(env, url) {
+  return (await loadQueue(env, url)).filter((p) => (p.status || "pending") === "pending").length;
+}
+
 // ---------- router ----------
 export async function onRequest({ request, env, params }) {
   if (!env.ADMIN) return json({ error: "Admin storage (KV binding ADMIN) is not set up yet." }, 500);
@@ -291,6 +335,28 @@ export async function onRequest({ request, env, params }) {
       return json({ ok: true, ticket: t });
     }
 
+    // --- notifications: public parts (they reveal nothing about the posts) ---
+    if (path === "push/key" && method === "GET") {
+      return json({ key: (await vapidKeys(env)).pub });
+    }
+    if (path === "push/summary" && method === "GET") {
+      return json({ pending: await pendingCount(env, url) });
+    }
+    // Called by GitHub after new drafts are published. Only sends when the draft list really changed.
+    if (path === "notify" && method === "POST") {
+      const r = await env.ASSETS.fetch(new URL("/_q/queue.json", url));
+      if (!r.ok) return json({ status: "no-queue" });
+      const hash = b64u.enc(await sha256(new Uint8Array(await r.arrayBuffer())));
+      if (hash === (await env.ADMIN.get("q-hash"))) return json({ status: "same" });
+      const last = Number((await env.ADMIN.get("notify-at")) || 0);
+      if (Date.now() - last < 60e3) return json({ status: "too-soon" });
+      await env.ADMIN.put("q-hash", hash);
+      await env.ADMIN.put("notify-at", String(Date.now()));
+      const n = await pendingCount(env, url);
+      if (!n) return json({ status: "nothing-pending" });
+      return json({ status: "sent", pending: n, ...(await pushAll(env)) });
+    }
+
     if (path === "logout" && method === "POST") {
       return json({ ok: true }, 200, { "set-cookie": cookie("x", 0) });
     }
@@ -311,6 +377,18 @@ export async function onRequest({ request, env, params }) {
       state[id] = cur;
       await env.ADMIN.put("post-state", JSON.stringify(state));
       return json({ ok: true });
+    }
+    // --- notifications: logged-in parts ---
+    if (path === "push/subscribe" && method === "POST") {
+      const s = body.subscription;
+      if (!s || typeof s.endpoint !== "string" || !/^https:\/\//.test(s.endpoint)) return json({ error: "bad subscription" }, 400);
+      const subs = JSON.parse((await env.ADMIN.get("push-subs")) || "[]").filter((x) => x.endpoint !== s.endpoint);
+      subs.push({ endpoint: s.endpoint, at: new Date().toISOString() });
+      await env.ADMIN.put("push-subs", JSON.stringify(subs.slice(-5)));
+      return json({ ok: true });
+    }
+    if (path === "push/test" && method === "POST") {
+      return json({ ok: true, ...(await pushAll(env)) });
     }
     if (path === "device" && method === "GET") {
       return json({ created: cred && cred.created, lastLogin: cred && cred.lastLogin, device: cred && cred.device, hasRecovery: !!(await env.ADMIN.get("recovery")) });

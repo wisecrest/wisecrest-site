@@ -1,0 +1,31 @@
+name: Notify BB Admin of new drafts
+
+# When new draft posts are pushed, wait for Cloudflare to publish them,
+# then ask the site to send a notification to the registered iPhone.
+on:
+  push:
+    branches: [main]
+    paths: ["_q/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: notify-admin
+  cancel-in-progress: true
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Wait for deploy, then notify
+        run: |
+          for i in $(seq 1 20); do
+            sleep 30
+            out=$(curl -s -m 20 -X POST https://wisecrest.in/api/admin/notify || true)
+            echo "try $i: $out"
+            case "$out" in
+              *'"same"'*|*'"no-queue"'*|*'"too-soon"'*|"") continue ;;
+              *) exit 0 ;;
+            esac
+          done
+          echo "Drafts did not change on the live site within 10 minutes."

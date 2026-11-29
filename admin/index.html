@@ -8,7 +8,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="BB Admin">
-<title>Admin</title>
+<title>BB Admin</title>
+<link rel="manifest" href="/admin/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/admin/apple-touch-icon.png">
 <style>
 :root{--bg:#05080f;--card:#0c1322;--line:#1c2740;--ink:#e8eefc;--mute:#8a97b4;--gold:#f5c451;--up:#22c58b;--down:#ff5d6c;--blue:#4d9fff}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -56,6 +58,9 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
 .steps{color:var(--mute);font-size:14px;padding-left:18px;margin:6px 0 0}
 .steps li{margin:4px 0}
 .note{font-size:13px;color:var(--mute);margin-top:8px}
+.notif{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.notif .t{flex:1;font-size:14px;color:var(--mute)}.notif .t b{color:var(--ink);display:block;font-size:15px}
+.notif.on{border-color:var(--up)}
 </style>
 </head>
 <body>
@@ -119,6 +124,7 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
     <button data-f="skipped">Skipped</button>
     <button data-f="all">All</button>
   </div>
+  <div class="notif" id="notif"><div class="t" id="notifText"><b>Notifications</b>Checking…</div><button class="primary small" id="notifBtn" style="display:none"></button></div>
   <div id="list"></div>
   <div class="box" style="margin-top:10px">
     <h2 style="font-size:16px">How posting works</h2>
@@ -206,9 +212,62 @@ async function recover() {
   } catch (e) { $("recErr").textContent = nice(e); }
 }
 
+// ----- notifications -----
+const standalone = () => window.navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+async function swReg() {
+  if (!("serviceWorker" in navigator)) return null;
+  return navigator.serviceWorker.register("/admin/sw.js", { scope: "/admin/" });
+}
+async function notifState() {
+  const box = $("notif"), txt = $("notifText"), btn = $("notifBtn");
+  box.classList.remove("on"); btn.style.display = "none";
+  if (!standalone()) {
+    txt.innerHTML = "<b>Notifications</b>To get alerts, open Safari's Share menu → Add to Home Screen, then open BB Admin from that icon.";
+    return;
+  }
+  if (!("PushManager" in window) || !("Notification" in window)) {
+    txt.innerHTML = "<b>Notifications</b>This iPhone can't do web notifications. Update to iOS 16.4 or newer.";
+    return;
+  }
+  const reg = await swReg();
+  const sub = reg && (await reg.pushManager.getSubscription());
+  if (Notification.permission === "granted" && sub) {
+    box.classList.add("on");
+    txt.innerHTML = "<b>Notifications on ✓</b>You'll get an alert when new posts are ready.";
+    btn.textContent = "Test"; btn.className = "ghost small"; btn.style.display = ""; btn.onclick = testPush;
+    return;
+  }
+  if (Notification.permission === "denied") {
+    txt.innerHTML = "<b>Notifications blocked</b>Turn them on in iPhone Settings → Notifications → BB Admin.";
+    return;
+  }
+  txt.innerHTML = "<b>Notifications off</b>Get an alert on this iPhone when new posts are ready.";
+  btn.textContent = "Turn on"; btn.className = "primary small"; btn.style.display = ""; btn.onclick = enablePush;
+}
+async function enablePush() {
+  try {
+    const perm = await Notification.requestPermission();
+    if (perm !== "granted") return notifState();
+    const reg = await swReg(); await navigator.serviceWorker.ready;
+    const { key } = await api("push/key");
+    let sub = await reg.pushManager.getSubscription();
+    if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64u.dec(key) });
+    await api("push/subscribe", { subscription: sub.toJSON() });
+    toast("Notifications on");
+  } catch (e) { toast(nice(e)); }
+  notifState();
+}
+async function testPush() {
+  try { const r = await api("push/test", {}); toast(r.sent ? "Test sent. Lock your phone to see it." : "Couldn't send. Tap Turn on again."); }
+  catch (e) { toast(nice(e)); }
+}
+if ("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message", (e) => { if (e.data === "refresh") openDash(); });
+
 // ----- dashboard -----
 async function openDash() {
   show("dash");
+  notifState().catch(() => {});
+  try { if (navigator.clearAppBadge) navigator.clearAppBadge(); } catch (e) {}
   try { POSTS = (await api("posts")).posts || []; render(); }
   catch (e) { if (e.status === 401) show("login"); else $("list").innerHTML = `<div class="empty">${esc(nice(e))}</div>`; }
 }
