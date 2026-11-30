@@ -137,9 +137,9 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
     <h2 style="font-size:16px">How posting works</h2>
     <ol class="steps">
       <li>Check the text. Edit it if you want. Your edits are saved.</li>
-      <li>Tap <b>Post on X</b>. Pick <b>X</b> from the share sheet. The image and text go in.</li>
+      <li>Tap <b>Post on X</b>. The text is copied for you. Pick <b>X</b> from the share sheet (the picture goes in), then long-press the text box in X and tap <b>Paste</b>.</li>
       <li>In X, tap <b>Post</b>. Then come back and tap <b>Mark posted</b>.</li>
-      <li>For a thread: post part 1 first, then in X tap <b>+</b>, and paste each next part (use <b>Copy</b>). If a part has its own picture, tap <b>Save image</b> first, then attach it from Photos.</li>
+      <li>For a thread: post part 1 first. For each next part, tap <b>Copy part N</b> and <b>Save image N</b> here, then in X open your post, tap <b>Reply</b> (or <b>+</b> before posting), paste the text and add the picture from Photos.</li>
     </ol>
   </div>
 </section>
@@ -317,12 +317,12 @@ function render() {
       ${parts.map((t, i) => `<div class="part"><label><span>${parts.length > 1 ? "Part " + (i + 1) + " of " + parts.length : "Text"}</span><span class="cnt"></span></label>
         ${p.images && p.images[i] && i > 0 ? `<img src="${esc(p.images[i])}" alt="" style="margin:4px 0 8px">` : ""}
         <textarea data-i="${i}">${esc(t)}</textarea>
-        ${parts.length > 1 ? `<div class="row"><button class="ghost small" data-copy="${i}">Copy part ${i + 1}</button>${p.images && p.images[i] ? `<button class="ghost small" data-saveimg="${i}">Save image ${i + 1}</button>` : ""}</div>` : ""}</div>`).join("")}
+        ${parts.length > 1 ? `<div class="row">${i ? `<button class="ghost small" data-sharepart="${i}">Post part ${i + 1} on X</button>` : ""}<button class="ghost small" data-copy="${i}">Copy part ${i + 1}</button>${p.images && p.images[i] ? `<button class="ghost small" data-saveimg="${i}">Save image ${i + 1}</button>` : ""}</div>` : ""}</div>`).join("")}
       ${p.poll ? `<div class="web"><b style="font-size:13px;color:var(--gold)">📊 X poll options (add them in X: tap the poll icon)</b>${p.poll.map((o, i) => `<div class="row" style="align-items:center"><span style="flex:3">${i + 1}. ${esc(o)}</span><button class="ghost small" data-copyopt="${i}">Copy</button></div>`).join("")}</div>` : ""}
       ${p.note ? `<div class="note">${esc(p.note)}</div>` : ""}
       ${p.web ? `<details class="web"><summary>🌐 Website version · ${esc(where(p.web))}</summary><h4>${esc(p.web.title || "")}</h4><p>${esc(p.web.summary || "")}</p><div class="wb">${esc(p.web.body || "")}</div></details>
       <label class="sw"><input type="checkbox" data-web ${p.showOnWeb === false ? "" : "checked"}> Also show on wisecrest.in when marked posted</label>` : ""}
-      <div class="row"><button class="x" data-act="share">Post on X</button></div>
+      <div class="row"><button class="x" data-act="share">${parts.length > 1 ? "Post part 1 on X" : "Post on X"}</button></div>
       <div class="row"><button class="ghost small" data-act="copy">Copy text</button>${p.image ? `<button class="ghost small" data-act="save">Save image</button>` : ""}</div>
       <div class="row"><button class="ghost small" data-act="posted">Mark posted</button><button class="ghost small" data-act="skipped">Skip</button>${st !== "pending" ? `<button class="ghost small" data-act="pending">Undo</button>` : ""}</div>
     </div>`;
@@ -358,19 +358,26 @@ async function imageFile(p, url) {
   const b = await r.blob();
   return new File([b], (p.id || "post") + ".png", { type: b.type || "image/png" });
 }
-async function share(card) {
+// Post one part on X: the text goes to the clipboard (paste it in X), the part's image goes through the share sheet.
+// No text in web links: the X app shows link text as %20 / %0A instead of spaces and new lines.
+async function share(card, i = 0) {
   const { p, parts } = current(card);
-  const text = parts[0];
-  if (xLen(text) > 280) { toast("Part 1 is over 280 characters"); return; }
-  copy(text); // backup: text is on the clipboard if X drops it
+  const text = parts[i] || "";
+  if (xLen(text) > 280) { toast(`Part ${i + 1} is over 280 characters`); return; }
+  copy(text);
+  const img = (p.images && p.images[i]) || (i === 0 ? p.image : null);
   try {
-    if (p.image && navigator.canShare) {
-      const f = FILES[p.id] || (await imageFile(p));
-      if (navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], text }); return; }
+    if (img && navigator.canShare) {
+      const f = i === 0 && FILES[p.id] ? FILES[p.id] : await imageFile(p, img);
+      if (navigator.canShare({ files: [f] })) {
+        toast(`Part ${i + 1} text copied – choose X, then paste the text`);
+        await navigator.share({ files: [f] });
+        return;
+      }
     }
-    if (navigator.share) { await navigator.share({ text }); return; }
   } catch (e) { if (e.name === "AbortError") return; }
-  location.href = "https://x.com/intent/post?text=" + encodeURIComponent(text);
+  toast(`Part ${i + 1} text copied – paste it in X`);
+  setTimeout(() => { location.href = "https://x.com/compose/post"; }, 700);
 }
 async function saveImage(p, url) {
   try {
@@ -399,6 +406,7 @@ document.addEventListener("click", (e) => {
   if (b.dataset.copy != null) return copy(parts[+b.dataset.copy]);
   if (b.dataset.copyopt != null) return copy(p.poll[+b.dataset.copyopt]);
   if (b.dataset.saveimg != null) return saveImage(p, p.images[+b.dataset.saveimg]);
+  if (b.dataset.sharepart != null) return share(card, +b.dataset.sharepart);
   const act = b.dataset.act;
   if (act === "share") share(card);
   else if (act === "copy") copy(parts.join("\n\n"));
