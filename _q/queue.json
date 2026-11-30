@@ -278,6 +278,35 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-11-30-iip",
+   "type": "Breaking news",
+   "when": "Mon 30 Nov, 4:00 pm IST data",
+   "image": "/_q/img/2026-11-30-iip.png",
+   "parts": [
+    "🏭 India's factory output jumped 13.2% in October (vs October 2025), up from 6.3% in September (revised).\n\nManufacturing ▲14.3%\nElectricity & gas ▲21%\nCapital goods ▲22.5%\nConsumer durables ▲21.4%\nMining ▼0.6%\n\nSource: National Statistics Office",
+    "What it means for you:\n• Busy factories usually mean more orders and jobs\n• Part of the jump is because October 2025 was a weak, holiday-heavy month\n• Strong growth with inflation above 6% is what RBI weighs at its rate decision on Fri 4 Dec"
+   ],
+   "note": "Written by hand after Pradeep flagged CNBC-TV18's post. Figures from the NSO release as reported by PTI (ThePrint, 30 Nov): IIP Oct 13.2%, manufacturing 14.3%, electricity & gas 21%, mining −0.6%, capital goods 22.5%, consumer durables 21.4% (NewsBytes). September revised to 6.3% (PTI); CNBC's 6.7% is the earlier quick estimate. Index 126.3 vs 111.6 (Swarajya). Weak base: Oct 2025 IIP growth was only 0.4% due to festive holidays (MoSPI, Dec 2025).",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-11-30",
+    "title": "Factory output grows 13.2% in October as manufacturing and electricity surge",
+    "summary": "India's Index of Industrial Production rose 13.2% in October 2026 from a year earlier, led by manufacturing (+14.3%) and electricity & gas (+21%). September's growth was revised to 6.3%.",
+    "body": "## What happened\nIndia's industrial output, measured by the Index of Industrial Production (IIP), grew **13.2%** in October 2026 compared with October 2025, the National Statistics Office said on Monday, 30 November. September's growth was revised to 6.3%.\n\n| Sector | Growth (Oct 2026 vs Oct 2025) |\n| --- | --- |\n| Overall IIP | 13.2% |\n| Manufacturing | 14.3% |\n| Electricity & gas supply | 21.0% |\n| Mining | −0.6% |\n| Capital goods | 22.5% |\n| Consumer durables | 21.4% |\n\n## Why the number is so high\n- **Factories were busy.** Manufacturing, about three-quarters of the index, grew 14.3%. Electrical equipment, motor vehicles and machinery grew fastest.\n- **A weak base.** In October 2025 industrial growth was only 0.4% because of festive holidays, so this October is being compared with a low month.\n\n## What it means for you\n- **Jobs and business:** busy factories usually mean more orders, shifts and hiring.\n- **Shopping:** consumer durables (TVs, fridges, phones, two-wheelers) output rose 21.4%, a sign of strong demand.\n- **Loans and FDs:** strong growth while inflation is above 6% is one of the things RBI weighs at its rate decision on Friday, 4 December. Use the repo rate EMI calculator to see what a change would mean for your loan.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "PTI via ThePrint: Industrial production rises 13.2 pc in October",
+      "url": "https://theprint.in/economy/industrial-production-rises-13-2-pc-in-october-govt-data/3113202/"
+     },
+     {
+      "name": "MoSPI – IIP releases",
+      "url": "https://mospi.gov.in/iip"
+     }
+    ]
+   }
   }
  ]
 }
