@@ -317,7 +317,7 @@ function render() {
       ${parts.map((t, i) => `<div class="part"><label><span>${parts.length > 1 ? "Part " + (i + 1) + " of " + parts.length : "Text"}</span><span class="cnt"></span></label>
         ${p.images && p.images[i] && i > 0 ? `<img src="${esc(p.images[i])}" alt="" style="margin:4px 0 8px">` : ""}
         <textarea data-i="${i}">${esc(t)}</textarea>
-        ${parts.length > 1 ? `<div class="row">${i ? `<button class="ghost small" data-sharepart="${i}">Post part ${i + 1} on X</button>` : ""}<button class="ghost small" data-copy="${i}">Copy part ${i + 1}</button>${p.images && p.images[i] ? `<button class="ghost small" data-saveimg="${i}">Save image ${i + 1}</button>` : ""}</div>` : ""}</div>`).join("")}
+        ${parts.length > 1 ? `<div class="row"><button class="ghost small" data-copy="${i}">Copy part ${i + 1}</button>${p.images && p.images[i] ? `<button class="ghost small" data-saveimg="${i}">Save image ${i + 1}</button>` : ""}</div>` : ""}</div>`).join("")}
       ${p.poll ? `<div class="web"><b style="font-size:13px;color:var(--gold)">📊 X poll options (add them in X: tap the poll icon)</b>${p.poll.map((o, i) => `<div class="row" style="align-items:center"><span style="flex:3">${i + 1}. ${esc(o)}</span><button class="ghost small" data-copyopt="${i}">Copy</button></div>`).join("")}</div>` : ""}
       ${p.note ? `<div class="note">${esc(p.note)}</div>` : ""}
       ${p.web ? `<details class="web"><summary>🌐 Website version · ${esc(where(p.web))}</summary><h4>${esc(p.web.title || "")}</h4><p>${esc(p.web.summary || "")}</p><div class="wb">${esc(p.web.body || "")}</div></details>
