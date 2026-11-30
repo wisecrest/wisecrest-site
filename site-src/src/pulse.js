@@ -274,7 +274,7 @@ function cdParts(d, now = Date.now()) {
   return dd ? [`${dd}${U2[0]} ${hh}${U2[1]}`, `${p(mm)}${U2[2]} ${p(ss)}${U2[3]}`, "live"] : hh ? [`${hh}${U2[1]} ${p(mm)}${U2[2]}`, `${p(ss)}${U2[3]}`, "live"] : [`${mm}${U2[2]} ${p(ss)}${U2[3]}`, T(["to go", "बाक़ी"]), "live"];
 }
 const cdInner = d => { const [b, s, st] = cdParts(d); return `<b class="${st === "now" || st === "done" ? "now" : ""}">${b}</b><span>${s}</span>`; };
-const cdInline = d => { const [b, s, st] = cdParts(d); return st === "live" ? `${b} ${s}` : st === "far" ? `${T(["in", ""])} ${b} ${s}`.trim() : `${b} ${s}`; };
+const cdInline = d => { const [b, s, st] = cdParts(d); return st === "live" ? `${b} ${s}` : `${b} ${s}`; };
 function tickCountdowns() { document.querySelectorAll("[data-cd]").forEach(el => { const d = el.dataset.cd, html = el.dataset.mode === "inline" ? cdInline(d) : cdInner(d); if (el.innerHTML !== html) el.innerHTML = html; }); }
 if (typeof window !== "undefined" && !BOT) setInterval(tickCountdowns, 1000);
 const upcoming = (filter, n = 99) => EVENTS.filter(e => evEnd(e[0]) >= Date.now() && (!filter || filter.includes(e[2]))).slice(0, n);
