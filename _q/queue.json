@@ -76,53 +76,6 @@
    }
   },
   {
-   "id": "2026-11-30-samjho-2",
-   "type": "Money Samjho #2",
-   "when": "Mon 30 Nov · post around 8:45 pm India time (3:15 pm Irish)",
-   "image": "/_q/img/2026-11-30-samjho-2-p1.png",
-   "images": [
-    "/_q/img/2026-11-30-samjho-2-p1.png",
-    "/_q/img/2026-11-30-samjho-2-p2.png",
-    "/_q/img/2026-11-30-samjho-2-p3.png",
-    null,
-    "/_q/img/2026-11-30-samjho-2-p5.png",
-    "/_q/img/2026-11-30-samjho-2-p6.png",
-    "/_q/img/2026-11-30-samjho-2-p7.png"
-   ],
-   "parts": [
-    "Money Samjho #2 📘\nEvery day, one money topic in plain words.\n\nToday: Prices keep rising. Why does RBI answer by making loans costlier? And what happens to your FD and bonds? 🧵\n\n#MoneySamjho",
-    "First, inflation.\n\nGroceries that cost ₹100 in October last year cost about ₹106 now. That 6.09% jump is India's retail inflation.\n\nFood rose even faster, up 8.94%. That's why your vegetable bill feels heavier.",
-    "Think of the economy as a car.\n\nWhen prices rise too fast, the car is going too fast. RBI's brake is the repo rate: the interest it charges banks.\n\nPress the brake (raise repo) → loans cost more → people spend a little less → prices slow down.",
-    "\"But the problem is onions, not loans!\"\n\nTrue. RBI can't grow onions. But if everyone starts expecting high prices, shops raise prices and workers ask for more pay, and it sticks.\n\nA hike tells everyone: RBI won't let prices run away.",
-    "Bonds work like a seesaw.\n\nYou own a ₹1,000 bond paying 7% (₹70 a year). New bonds now pay 7.5%.\n\nNobody pays full price for your 7% bond any more, so its price drops, to about ₹966 for a 10-year bond.\n\nRates up ↔ bond prices down.",
-    "FDs: good news for savers.\n\nAfter a hike, banks usually raise FD rates.\n₹1 lakh for 1 year at 7% → ₹7,000 interest\nAt 7.25% → ₹7,250\n\nYour old FD keeps its old rate. Only new FDs get the higher one.",
-    "Your home loan: a 0.25% hike adds about ₹794 a month to a ₹50 lakh, 20-year loan (Money Samjho #1).\n\nRBI decides this Friday, 4 Dec.\n\nFull guide: wisecrest.in/#learn"
-   ],
-   "note": "Thread of 7 with 6 pictures. Post part 1 with its image, then in X tap + for each next part: paste the text and attach that part's image (Save image first). Part 4 has no image. Numbers: CPI Oct 2026 6.09%, food 8.94% (MoSPI); repo 5.50% (RBI); bond, FD and EMI examples calculated.",
-   "web": {
-    "kind": "samjho",
-    "topic": "rates",
-    "date": "2026-11-30",
-    "samjho": {
-     "n": 2,
-     "slug": "inflation-repo-rate-bonds-fds"
-    },
-    "title": "Money Samjho #2: How inflation and the repo rate are connected — and what it means for bonds and FDs",
-    "summary": "Prices rising too fast? RBI presses the brake by raising the repo rate. Here's how that works, explained simply, and what it does to bonds, FDs and your EMI.",
-    "body": "## The short answer\nWhen prices rise too fast, RBI raises the **repo rate** — the interest it charges banks. Loans become a little costlier, people and businesses spend a little less, and prices slowly cool down. The same move also changes what **bonds** are worth and what new **fixed deposits** pay.\n\nThink of the economy as a **car**. Inflation is the car going too fast. The repo rate is RBI's **brake**.\n\n## Step 1: What is inflation?\nInflation means things cost more than they did a year ago.\n\nImagine a basket of groceries that cost **₹100 in October 2025**. In October 2026 the same basket costs about **₹106**. That rise — **6.09%** — is India's retail inflation for October 2026. Food rose even faster: **8.94%**.\n\nRBI's job is to keep inflation close to **4%**, and inside a band of 2% to 6%. October's 6.09% is just above the top of that band.\n\n## Step 2: Why does RBI press the brake?\nThe repo rate is the interest RBI charges banks when they borrow money for a short time. Today it is **5.50%**.\n\nWhen RBI raises it:\n- Banks pay more to borrow\n- Banks charge more on home, car and personal loans\n- People and businesses borrow and spend a little less\n- With less buying, prices rise more slowly\n\nA repo hike mainly changes the **price** of money (how expensive it is to borrow). RBI has other tools, like the cash reserve ratio (CRR) and buying or selling government bonds, that change the **amount** of money in the system.\n\n## Step 3: \"But the problem is onions, not loans!\"\nFair point. Much of today's inflation comes from food — onion prices more than doubled in a year. A higher interest rate cannot grow more onions.\n\nSo why act? Because if everyone starts **expecting** prices to keep rising, shops raise prices in advance and workers ask for higher pay — and high inflation becomes stuck. A rate hike sends a clear signal that RBI won't let that happen. A higher rate can also make India more attractive to foreign investors, which supports the rupee and makes imports like oil a little cheaper.\n\n## Step 4: What happens to bonds? (the seesaw)\nA bond is a loan you give to the government or a company. It pays you fixed interest.\n\nSay you own a **₹1,000 bond paying 7%** — ₹70 a year for 10 years. Now interest rates rise and new bonds pay **7.5%**. Nobody will pay you the full ₹1,000 for your 7% bond when they can get 7.5% elsewhere. So its market price falls — to about **₹966**.\n\n| | Pays | Price today |\n|---|---|---|\n| Your old bond | 7% | about ₹966 |\n| New bond | 7.5% | ₹1,000 |\n\n**Rates up ↔ bond prices down.** It's a seesaw. (If you hold your bond to the end, you still get your full ₹1,000 back.)\n\n## Step 5: What happens to FDs?\nGood news for savers: after a hike, banks usually raise FD rates within a few weeks.\n\n| ₹1 lakh for 1 year | Interest |\n|---|---|\n| Old FD at 7% | ₹7,000 |\n| New FD at 7.25% | ₹7,250 |\n\nYour **existing** FD keeps its old rate until it matures. Only **new** FDs get the higher rate.\n\n## Step 6: And your EMI\nFor a ₹50 lakh, 20-year home loan at 8.5%, a 0.25% hike adds about **₹794 a month** (₹43,391 → ₹44,186). Many banks keep the EMI the same and add months to the loan instead. See **Money Samjho #1** for the full example.\n\n## What to watch\nRBI announces its decision on **Friday, 4 December 2026**. Most economists expect the repo rate to rise from 5.50% to 5.75%.\n\nTry our EMI and FD calculators to see your own numbers.",
-    "sources": [
-     {
-      "name": "MoSPI – CPI press release, October 2026",
-      "url": "https://www.mospi.gov.in/"
-     },
-     {
-      "name": "RBI – Monetary Policy Statement, 7 Oct 2026",
-      "url": "https://www.rbi.org.in/"
-     }
-    ]
-   }
-  },
-  {
    "id": "2026-11-30-morning",
    "type": "Morning news",
    "when": "Mon 30 Nov, 7:00",
@@ -242,6 +195,53 @@
      {
       "name": "The Week: Friday closing levels and FII flows (30 Nov 2026)",
       "url": "https://theweek.in/news/biz-tech/2026/11/30/sensex-and-nifty-open-higher-monday.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-samjho-2b",
+   "type": "Money Samjho #2",
+   "when": "Mon 30 Nov · post around 8:45 pm India time (3:15 pm Irish)",
+   "image": "/_q/img/2026-11-30-samjho-2b-p1.png",
+   "images": [
+    "/_q/img/2026-11-30-samjho-2b-p1.png",
+    "/_q/img/2026-11-30-samjho-2b-p2.png",
+    "/_q/img/2026-11-30-samjho-2b-p3.png",
+    "/_q/img/2026-11-30-samjho-2b-p4.png",
+    "/_q/img/2026-11-30-samjho-2b-p5.png",
+    "/_q/img/2026-11-30-samjho-2b-p6.png",
+    "/_q/img/2026-11-30-samjho-2b-p7.png"
+   ],
+   "parts": [
+    "Money Samjho #2 📘\nEvery day, one money topic in plain words.\n\nToday: Prices keep rising. Why does RBI answer by making loans costlier? And what happens to your FD and bonds? 🧵\n\n#MoneySamjho",
+    "First, inflation.\n\nGroceries that cost ₹100 in October last year cost about ₹106 now. That 6.09% jump is India's retail inflation.\n\nFood rose even faster, up 8.94%. That's why your vegetable bill feels heavier.",
+    "Think of the economy as a car.\n\nWhen prices rise too fast, the car is going too fast. RBI's brake is the repo rate: the interest it charges banks.\n\nPress the brake (raise repo) → loans cost more → people spend a little less → prices slow down.",
+    "\"But the problem is onions, not loans!\"\n\nTrue. RBI can't grow onions. But if everyone starts expecting high prices, shops raise prices and workers ask for more pay, and it sticks.\n\nA hike tells everyone: RBI won't let prices run away.",
+    "Bonds work like a seesaw.\n\nYou own a ₹1,000 bond paying 7% (₹70 a year). New bonds now pay 7.5%.\n\nNobody pays full price for your 7% bond any more, so its price drops, to about ₹966 for a 10-year bond.\n\nRates up ↔ bond prices down.",
+    "FDs: good news for savers.\n\nAfter a hike, banks usually raise FD rates.\n₹1 lakh for 1 year at 7% → ₹7,000 interest\nAt 7.25% → ₹7,250\n\nYour old FD keeps its old rate. Only new FDs get the higher one.",
+    "Your home loan: a 0.25% hike adds about ₹794 a month to a ₹50 lakh, 20-year loan (Money Samjho #1).\n\nRBI decides this Friday, 4 Dec.\n\nFull guide: wisecrest.in/learn"
+   ],
+   "note": "Thread of 7 with 6 pictures. Post part 1 with its image, then in X tap + for each next part: paste the text and attach that part's image (Save image first). Part 4 has no image. Numbers: CPI Oct 2026 6.09%, food 8.94% (MoSPI); repo 5.50% (RBI); bond, FD and EMI examples calculated. · Re-posted 30 Nov: added image for part 4, link updated to wisecrest.in/learn.",
+   "web": {
+    "kind": "samjho",
+    "topic": "rates",
+    "date": "2026-11-30",
+    "samjho": {
+     "n": 2,
+     "slug": "inflation-repo-rate-bonds-fds"
+    },
+    "title": "Money Samjho #2: How inflation and the repo rate are connected — and what it means for bonds and FDs",
+    "summary": "Prices rising too fast? RBI presses the brake by raising the repo rate. Here's how that works, explained simply, and what it does to bonds, FDs and your EMI.",
+    "body": "## The short answer\nWhen prices rise too fast, RBI raises the **repo rate** — the interest it charges banks. Loans become a little costlier, people and businesses spend a little less, and prices slowly cool down. The same move also changes what **bonds** are worth and what new **fixed deposits** pay.\n\nThink of the economy as a **car**. Inflation is the car going too fast. The repo rate is RBI's **brake**.\n\n## Step 1: What is inflation?\nInflation means things cost more than they did a year ago.\n\nImagine a basket of groceries that cost **₹100 in October 2025**. In October 2026 the same basket costs about **₹106**. That rise — **6.09%** — is India's retail inflation for October 2026. Food rose even faster: **8.94%**.\n\nRBI's job is to keep inflation close to **4%**, and inside a band of 2% to 6%. October's 6.09% is just above the top of that band.\n\n## Step 2: Why does RBI press the brake?\nThe repo rate is the interest RBI charges banks when they borrow money for a short time. Today it is **5.50%**.\n\nWhen RBI raises it:\n- Banks pay more to borrow\n- Banks charge more on home, car and personal loans\n- People and businesses borrow and spend a little less\n- With less buying, prices rise more slowly\n\nA repo hike mainly changes the **price** of money (how expensive it is to borrow). RBI has other tools, like the cash reserve ratio (CRR) and buying or selling government bonds, that change the **amount** of money in the system.\n\n## Step 3: \"But the problem is onions, not loans!\"\nFair point. Much of today's inflation comes from food — onion prices more than doubled in a year. A higher interest rate cannot grow more onions.\n\nSo why act? Because if everyone starts **expecting** prices to keep rising, shops raise prices in advance and workers ask for higher pay — and high inflation becomes stuck. A rate hike sends a clear signal that RBI won't let that happen. A higher rate can also make India more attractive to foreign investors, which supports the rupee and makes imports like oil a little cheaper.\n\n## Step 4: What happens to bonds? (the seesaw)\nA bond is a loan you give to the government or a company. It pays you fixed interest.\n\nSay you own a **₹1,000 bond paying 7%** — ₹70 a year for 10 years. Now interest rates rise and new bonds pay **7.5%**. Nobody will pay you the full ₹1,000 for your 7% bond when they can get 7.5% elsewhere. So its market price falls — to about **₹966**.\n\n| | Pays | Price today |\n|---|---|---|\n| Your old bond | 7% | about ₹966 |\n| New bond | 7.5% | ₹1,000 |\n\n**Rates up ↔ bond prices down.** It's a seesaw. (If you hold your bond to the end, you still get your full ₹1,000 back.)\n\n## Step 5: What happens to FDs?\nGood news for savers: after a hike, banks usually raise FD rates within a few weeks.\n\n| ₹1 lakh for 1 year | Interest |\n|---|---|\n| Old FD at 7% | ₹7,000 |\n| New FD at 7.25% | ₹7,250 |\n\nYour **existing** FD keeps its old rate until it matures. Only **new** FDs get the higher rate.\n\n## Step 6: And your EMI\nFor a ₹50 lakh, 20-year home loan at 8.5%, a 0.25% hike adds about **₹794 a month** (₹43,391 → ₹44,186). Many banks keep the EMI the same and add months to the loan instead. See **Money Samjho #1** for the full example.\n\n## What to watch\nRBI announces its decision on **Friday, 4 December 2026**. Most economists expect the repo rate to rise from 5.50% to 5.75%.\n\nTry our EMI and FD calculators to see your own numbers.",
+    "sources": [
+     {
+      "name": "MoSPI – CPI press release, October 2026",
+      "url": "https://www.mospi.gov.in/"
+     },
+     {
+      "name": "RBI – Monetary Policy Statement, 7 Oct 2026",
+      "url": "https://www.rbi.org.in/"
      }
     ]
    }
