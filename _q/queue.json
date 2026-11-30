@@ -339,6 +339,39 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-11-30-fiscal",
+   "type": "Breaking news",
+   "when": "Mon 30 Nov, 4:00 pm IST data",
+   "image": "/_q/img/2026-11-30-fiscal.png",
+   "parts": [
+    "🏛️ The government's fiscal deficit (the gap between what it spends and what it earns, filled by borrowing) was ₹9.54 lakh crore in April–October.\n\nThat's 56.3% of the full-year target of ₹16.96 lakh crore. A year ago it was 52.6%.\n\nSource: CGA data via PTI, IANS",
+    "Apr–Oct numbers:\nSpent ₹29.05 lakh crore (54.3% of plan)\nEarned ₹19.51 lakh crore (53.4%)\nNet tax 47.3% of target (44.9% a year ago)\n\nWhat it means for you:\n• Tax collection is ahead of last year's pace\n• The more the govt borrows, the more it competes with you for loans"
+   ],
+   "note": "CGA monthly accounts up to Oct 2026 (release listed on cga.nic.in; text not readable). Figures from PTI via Business Standard (₹9,54,370 cr, 56.3% of BE vs 52.6% yr ago, target ₹16.96 lakh cr / 4.3% GDP, net tax 47.3% vs 44.9%, exp 54.3%) and IANS via NationPress/OMMCOM (receipts ₹19.51 lakh cr 53.4% vs 51.5%, exp ₹29.05 lakh cr, rev receipts ₹18.68 lakh cr, non-tax 76.7% vs 83.9%). Capex figure (₹7 lakh cr vs ₹6.2) only in aggregators – left out. ₹7.42 lakh cr remaining = 16.96 − 9.54.",
+   "web": {
+    "kind": "news",
+    "topic": "govt",
+    "date": "2026-11-30",
+    "title": "Fiscal deficit reaches 56.3% of the year's target by October",
+    "summary": "The Centre's fiscal deficit for April–October 2026 was ₹9.54 lakh crore, 56.3% of the full-year target of ₹16.96 lakh crore, compared with 52.6% at the same point last year. Tax collection is running ahead of last year's pace.",
+    "body": "## What happened\nThe Centre's fiscal deficit for April–October 2026 was **₹9.54 lakh crore** (₹9,54,370 crore), according to Controller General of Accounts (CGA) data released on Monday, 30 November. That is **56.3%** of the full-year Budget target of ₹16.96 lakh crore (4.3% of GDP) for 2026-27. At the same point last year, the deficit had reached 52.6% of that year's target.\n\nThe fiscal deficit is the gap between what the government spends and what it earns (taxes and other income). It fills that gap by borrowing.\n\n| April–October 2026 | Amount | Share of full-year Budget estimate |\n| --- | --- | --- |\n| Fiscal deficit | ₹9.54 lakh crore | 56.3% (52.6% a year ago) |\n| Total receipts | ₹19.51 lakh crore | 53.4% (51.5% a year ago) |\n| Revenue receipts | ₹18.68 lakh crore | 52.9% |\n| Net tax revenue | – | 47.3% (44.9% a year ago) |\n| Non-tax revenue | – | 76.7% (83.9% a year ago) |\n| Total expenditure | ₹29.05 lakh crore | 54.3% |\n| Revenue expenditure | ₹22 lakh crore | 53.3% |\n\n## Reading the numbers\n- **Seven of twelve months are over (58%)**, and the deficit has used 56.3% of the yearly target, so the government is roughly on track but has less room than at this time last year.\n- **Tax income is ahead of last year's pace** (47.3% of target collected vs 44.9%).\n- **Non-tax income** (such as dividends from RBI and public companies) is a smaller share than last year: 76.7% vs 83.9%.\n- About **₹7.42 lakh crore** of the yearly target is left for November–March.\n\n## What it means for you\n- **Loans:** the government borrows to cover the deficit. Heavy borrowing competes with businesses and households for money, which can keep interest rates higher. Use the EMI calculator to see how rate changes affect your loan.\n- **Taxes and spending:** steady tax collection means the government can keep paying for roads, subsidies and schemes without extra borrowing.\n- **RBI's decision on Friday, 4 December** will look at growth, inflation and government finances together.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "PTI via Business Standard: April-October fiscal deficit at 56.3% of 2026/27 target",
+      "url": "https://www.business-standard.com/economy/news/india-s-april-october-fiscal-deficit-at-56-3-of-2026-27-target-govt-data-126113000773_1.html"
+     },
+     {
+      "name": "IANS via NationPress: Fiscal deficit hits ₹9.54 lakh crore",
+      "url": "https://www.nationpress.com/business/fiscal-deficit-at-indian-rupee954-lakh-crore-in-7-months"
+     },
+     {
+      "name": "Controller General of Accounts – Union Government Accounts",
+      "url": "https://cga.nic.in/"
+     }
+    ]
+   }
   }
  ]
 }
