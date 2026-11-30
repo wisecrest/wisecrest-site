@@ -212,6 +212,39 @@
      ]
     ]
    }
+  },
+  {
+   "id": "2026-11-30-news",
+   "type": "Breaking news",
+   "when": "Mon 30 Nov, 16:00 IST",
+   "image": "/_q/img/2026-11-30-news.png",
+   "parts": [
+    "Sensex and Nifty both rose more than 2% today.\n\nSensex closed at 85,021, up 1,682 points (2.02%).\nNifty 50 closed at 26,151, up 543 points (2.12%).\n\nBank shares led the rise. Foreign investors put a record ₹1.54 lakh crore into Indian shares in November.",
+    "What it means for you:\n• Most equity mutual fund and SIP values will show a rise in today's NAV\n• Bank shares rose the most: Nifty Bank ▲2.7%\n• Next big date: RBI's rate decision on Fri 4 Dec\n\nMarkets move both ways; this is one day's change."
+   ],
+   "note": "Big move (≥1.5%). Closing figures from Business Standard (updated 3:42 PM IST): Sensex 85,021.02 +1,681.76 (2.02%), Nifty 26,150.55 +543.35 (2.12%), Nifty Bank +2.7%, record Nov FPI inflow ₹1.54 trn. Business Remedies confirms Sensex +1,682, Nifty ~26,150. Prev closes match Friday figures (83,339.26 / 25,607.20, The Week). The close job today should not repeat this as a separate big-move post.",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-11-30",
+    "title": "Sensex and Nifty jump over 2% as bank shares and record foreign buying lift markets",
+    "summary": "Sensex closed at 85,021 (+2.02%) and Nifty 50 at 26,151 (+2.12%) on 30 November, led by bank shares after a record month of foreign investment.",
+    "body": "## What happened\nIndian shares had a strong day on Monday, 30 November 2026. Both main indices closed at their highest level of the day.\n\n| Index | Close | Change |\n| --- | --- | --- |\n| Sensex | 85,021.02 | +1,681.76 (+2.02%) |\n| Nifty 50 | 26,150.55 | +543.35 (+2.12%) |\n| Nifty Bank | – | +2.7% |\n\n## Why markets rose\n- **Bank shares led the gains.** ICICI Bank rose about 5.8% and SBI about 3.6%, according to Business Standard.\n- **Record foreign buying.** Foreign portfolio investors put about ₹1.54 lakh crore into Indian shares in November, the highest for any month. This followed selling in September and October.\n- **Company results and global cues.** Analysts also pointed to strong September-quarter company earnings and gains in other Asian markets.\n\n## What it means for you\n- Most **equity mutual funds and SIPs** will show a higher NAV for today. Funds with more bank shares will have gained more.\n- One day's move does not tell you where markets go next. Prices can fall as quickly as they rise.\n- Two big events this week: India's **GDP data** for July–September (due today) and **RBI's rate decision on Friday, 4 December**.\n- To see how regular investing adds up over time, try our **SIP calculator**.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "Business Standard: Sensex zooms 1680 pts as bank stocks, record FII flows drive gains (30 Nov 2026)",
+      "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
+     },
+     {
+      "name": "Business Remedies: closing bell (30 Nov 2026)",
+      "url": "https://www.businessremedies.com/sensex-surges-1682-points-nifty-at-26150-stock-market-closing-bell/"
+     },
+     {
+      "name": "The Week: Friday closing levels and FII flows (30 Nov 2026)",
+      "url": "https://theweek.in/news/biz-tech/2026/11/30/sensex-and-nifty-open-higher-monday.html"
+     }
+    ]
+   }
   }
  ]
 }
