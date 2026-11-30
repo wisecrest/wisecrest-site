@@ -468,3 +468,15 @@ body[data-theme="govt"]{--a1:#ff9933;--a2:#22c55e}
 .faq details p{margin-top:10px;line-height:1.6}
 .seo-x p{margin-top:8px;line-height:1.65}
 .byline{margin-top:6px}.byline a{color:var(--acc,var(--teal));font-weight:700}
+
+/* repo rate box + event countdowns (30 Nov 2026) */
+.repo-box{margin-top:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.nhero .repo-box{margin-top:18px}
+.repo-v{font-size:30px;font-weight:800}
+.repo-t{flex:1;min-width:220px;line-height:1.55}
+.repo-l{color:var(--teal);font-weight:700;white-space:nowrap}
+.repo-cd{margin:6px 0 2px;font-size:14px}.repo-cd b{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:17px;color:var(--a1,var(--teal));letter-spacing:.3px}
+.ev-when{font-size:13px;color:var(--muted);margin-top:3px}.ev-local{white-space:nowrap}
+.ev-cd b{white-space:nowrap}.ev-cd span{display:block}
+@media(min-width:601px){.ev{grid-template-columns:64px 1fr 96px}.ev-cd b{font-size:19px}}
+@media(max-width:600px){.ev-cd span{display:inline}}
