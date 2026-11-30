@@ -67,6 +67,7 @@ One X poll draft (no image): a neutral question about money habits or opinions (
 ### `news` — every hour, 3:25 am–5:25 pm Irish time
 Check for **important new** stories since the last run (look at `_q/covered.json`):
 RBI announcements, government decisions (duty, tax, GST, small savings, fuel), new bank rules or charges, big scam alerts, gold/silver/oil/rupee moves with a clear cause, Nifty/Sensex moving ≥1.5% intraday.
+**Official economic data releases always count** (cover them within the hour, from the official source – MoSPI, RBI, Commerce/Finance Ministry, CGA, GSTN – or two reliable outlets quoting it): GDP, retail inflation (CPI), wholesale inflation (WPI), industrial production (IIP), core sector, trade deficit/exports, GST collections, fiscal deficit, forex reserves, PMI. Give the headline number vs the previous one and the 2–4 sub-numbers that matter, then "What it means for you" in plain words (jobs, prices, EMIs/RBI rate outlook – no predictions, no advice). Topic for the image/website: `market` (or `rates` for CPI/WPI).
 - If something qualifies and is confirmed by an official source or two reliable outlets: write one `news` post (with "What it means for you") + image + website version.
 - If nothing qualifies: **change nothing and do not commit** (so no notification is sent).
 - Never cover a story already in `covered.json`. Don't duplicate what the `morning` post already covered unless there is genuinely new information.
