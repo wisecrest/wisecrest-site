@@ -59,7 +59,7 @@ const AS_OF = "19 Nov 2026";
 const SMALL = { // Govt small savings, Oct–Dec 2026 (Q3 FY 2026-27) – unchanged
   ppf: 7.1, ssy: 8.2, scss: 8.2, nsc: 7.7, kvp: 7.5, mis: 7.4, sb: 4.0, rd: 6.7, td1: 6.9, td2: 7.0, td3: 7.1, td5: 7.5, epf: 8.25
 };
-const REPO = { rate: 5.50, chg: +0.25, date: ["7 Oct 2026", "7 अक्टूबर 2026"], next: "2026-12-04", nextL: ["2–4 Dec 2026", "2–4 दिसंबर 2026"] };
+const REPO = { rate: 5.50, chg: +0.25, date: ["7 Oct 2026", "7 अक्टूबर 2026"], next: "2026-12-04", at: "2026-12-04T10:00", nextL: ["2–4 Dec 2026", "2–4 दिसंबर 2026"] };
 /* Bank FD rates for deposits below ₹3 crore, read from each bank's own website on 19 Nov 2026.
    r = general, sr = senior citizen, for a deposit of exactly 1, 2, 3 and 5 years (the bank's bucket that contains that term).
    null = not published clearly on the page we checked, so not shown. */

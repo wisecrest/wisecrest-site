@@ -1,17 +1,52 @@
 [
-  {
-    "date": "2026-11-27",
-    "key": "weekly-wrap-2026-11-27",
-    "title": "Week in markets 23–27 Nov"
-  },
-  {
-    "date": "2026-11-29",
-    "key": "samjho-1-repo",
-    "title": "Money Samjho #1 repo rate"
-  },
-  {
-    "date": "2026-11-30",
-    "key": "samjho-2-inflation-repo",
-    "title": "Money Samjho #2 inflation and repo"
-  }
+ {
+  "date": "2026-11-27",
+  "key": "weekly-wrap-2026-11-27",
+  "title": "Week in markets 23–27 Nov"
+ },
+ {
+  "date": "2026-11-29",
+  "key": "samjho-1-repo",
+  "title": "Money Samjho #1 repo rate"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "samjho-2-inflation-repo",
+  "title": "Money Samjho #2 inflation and repo"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "rbi-money-mule-debit-hold",
+  "title": "RBI money mule debit-hold directions (27 Nov)"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "calendar-2026-11-30",
+  "title": "This week 30 Nov–6 Dec"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "market-big-move-2026-11-30",
+  "title": "Sensex +2.02%, Nifty +2.12% on 30 Nov (banks, record FPI inflows)"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "gdp-q2-fy27",
+  "title": "India GDP Jul–Sep 2026 grows 7.9% (MoSPI, 30 Nov)"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "iip-oct-2026",
+  "title": "IIP October 2026 13.2%"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "close-2026-11-30",
+  "title": "Market close 30 Nov (values only)"
+ },
+ {
+  "date": "2026-11-30",
+  "key": "fiscal-deficit-apr-oct-fy27",
+  "title": "Fiscal deficit Apr–Oct 2026 ₹9.54 lakh cr, 56.3% of target (CGA, 30 Nov)"
+ }
 ]

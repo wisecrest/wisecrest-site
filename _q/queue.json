@@ -1,126 +1,377 @@
 {
-  "posts": [
-    {
-      "id": "2026-11-29-weekly",
-      "type": "Weekly wrap",
-      "when": "Sun 29 Nov",
-      "image": "/_q/img/week-2026-11-27.png",
-      "parts": [
-        "Week in markets | 23–27 Nov\n\nNifty 50: 25,607 ▼0.75%\nSensex: 83,339 ▼0.69%\nBank Nifty: 63,041 ▼2.47%\nGold 24K (10g): ₹1,26,299 ▲1.94%\nSilver (1kg): ₹1,54,300 ▲1.16%\nBrent: $95.44 ▲3.1%\n₹/$: 92.98 (₹ weaker)\n\nFull board with €, £ and AED in the image."
-      ],
-      "note": "Values only. Sources: NSE, BSE, IBJA 999 PM rate, ICE Brent settle, rupee close (PTI), ECB reference rates.",
-      "web": {
-        "kind": "weekly",
-        "topic": "market",
-        "date": "2026-11-27",
-        "title": "Week in markets (23–27 Nov): stocks snap a 4-week run, gold and oil rise",
-        "summary": "Nifty fell 0.75% and Bank Nifty 2.47% in a four-day week, while gold gained 1.9%, Brent rose 3.1% and the rupee weakened to 92.98 per dollar.",
-        "body": "## The numbers\nFriday 27 Nov close compared with Friday 20 Nov. The market was shut on 24 Nov, so this was a four-day week.\n\n| Market | 27 Nov | Change | % |\n|---|---|---|---|\n| Nifty 50 | 25,607.20 | −193.40 | −0.75% |\n| Sensex | 83,339.26 | −580.45 | −0.69% |\n| Bank Nifty | 63,040.90 | −1,594.30 | −2.47% |\n| Gold 24K (₹/10 g) | ₹1,26,299 | +₹2,406 | +1.94% |\n| Silver (₹/kg) | ₹1,54,300 | +₹1,772 | +1.16% |\n| Brent crude ($/barrel) | $95.44 | +$2.87 | +3.10% |\n| ₹ per US$ | 92.98 | +0.31 | ₹ weaker |\n| ₹ per € | 101.90 | +0.05 | ₹ weaker |\n| ₹ per £ | 122.03 | +0.40 | ₹ weaker |\n| ₹ per UAE dirham | 25.32 | +0.08 | ₹ weaker |\n\n## What stood out\n- **Stocks paused after four weeks of gains.** Banks and financial shares fell the most; IT shares rose.\n- **Oil rose for the first time in November** after attacks on tankers near the Strait of Hormuz and on Saudi energy sites raised supply worries.\n- **The rupee gave back some gains** on Friday as oil rose and stocks fell, but it is still well above its record low of 96.88 from 8 October.\n- **Gold and silver recovered** part of the previous week's sharp fall.\n\n## Coming up\nRBI announces its interest rate decision on **Friday, 4 December**. Most economists expect the repo rate to rise from 5.50% to 5.75%.",
-        "sources": [
-          {
-            "name": "NSE / BSE closing data"
-          },
-          {
-            "name": "IBJA (999, PM rates)",
-            "url": "https://www.ibjarates.com/"
-          },
-          {
-            "name": "ICE Brent settlement (Reuters)"
-          },
-          {
-            "name": "Rupee close (PTI)"
-          },
-          {
-            "name": "ECB euro reference rates",
-            "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
-          }
-        ]
-      }
+ "posts": [
+  {
+   "id": "2026-11-29-weekly",
+   "type": "Weekly wrap",
+   "when": "Sun 29 Nov",
+   "image": "/_q/img/week-2026-11-27.png",
+   "parts": [
+    "Week in markets | 23–27 Nov\n\nNifty 50: 25,607 ▼0.75%\nSensex: 83,339 ▼0.69%\nBank Nifty: 63,041 ▼2.47%\nGold 24K (10g): ₹1,26,299 ▲1.94%\nSilver (1kg): ₹1,54,300 ▲1.16%\nBrent: $95.44 ▲3.1%\n₹/$: 92.98 (₹ weaker)\n\nFull board with €, £ and AED in the image."
+   ],
+   "note": "Values only. Sources: NSE, BSE, IBJA 999 PM rate, ICE Brent settle, rupee close (PTI), ECB reference rates.",
+   "web": {
+    "kind": "weekly",
+    "topic": "market",
+    "date": "2026-11-27",
+    "title": "Week in markets (23–27 Nov): stocks snap a 4-week run, gold and oil rise",
+    "summary": "Nifty fell 0.75% and Bank Nifty 2.47% in a four-day week, while gold gained 1.9%, Brent rose 3.1% and the rupee weakened to 92.98 per dollar.",
+    "body": "## The numbers\nFriday 27 Nov close compared with Friday 20 Nov. The market was shut on 24 Nov, so this was a four-day week.\n\n| Market | 27 Nov | Change | % |\n|---|---|---|---|\n| Nifty 50 | 25,607.20 | −193.40 | −0.75% |\n| Sensex | 83,339.26 | −580.45 | −0.69% |\n| Bank Nifty | 63,040.90 | −1,594.30 | −2.47% |\n| Gold 24K (₹/10 g) | ₹1,26,299 | +₹2,406 | +1.94% |\n| Silver (₹/kg) | ₹1,54,300 | +₹1,772 | +1.16% |\n| Brent crude ($/barrel) | $95.44 | +$2.87 | +3.10% |\n| ₹ per US$ | 92.98 | +0.31 | ₹ weaker |\n| ₹ per € | 101.90 | +0.05 | ₹ weaker |\n| ₹ per £ | 122.03 | +0.40 | ₹ weaker |\n| ₹ per UAE dirham | 25.32 | +0.08 | ₹ weaker |\n\n## What stood out\n- **Stocks paused after four weeks of gains.** Banks and financial shares fell the most; IT shares rose.\n- **Oil rose for the first time in November** after attacks on tankers near the Strait of Hormuz and on Saudi energy sites raised supply worries.\n- **The rupee gave back some gains** on Friday as oil rose and stocks fell, but it is still well above its record low of 96.88 from 8 October.\n- **Gold and silver recovered** part of the previous week's sharp fall.\n\n## Coming up\nRBI announces its interest rate decision on **Friday, 4 December**. Most economists expect the repo rate to rise from 5.50% to 5.75%.",
+    "sources": [
+     {
+      "name": "NSE / BSE closing data"
+     },
+     {
+      "name": "IBJA (999, PM rates)",
+      "url": "https://www.ibjarates.com/"
+     },
+     {
+      "name": "ICE Brent settlement (Reuters)"
+     },
+     {
+      "name": "Rupee close (PTI)"
+     },
+     {
+      "name": "ECB euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-29-explainer-repo",
+   "type": "Money Samjho #1",
+   "when": "Sun 29 Nov",
+   "image": "/_q/img/explainer-repo-rate.png",
+   "parts": [
+    "Money Samjho #1 📘\nEvery day, one money topic in plain words.\n\nToday: What is the repo rate, and why does it change your EMI?\n\nRBI announces its decision this Friday, 4 Dec. Most economists expect a hike. 🧵\n\n#MoneySamjho",
+    "Repo rate = the interest rate at which RBI lends money to banks for short periods.\n\nRight now it is 5.50%. RBI raised it from 5.25% on 7 October, the first hike since 2023.\n\nWhen banks' borrowing gets costlier, they pass that cost on to you.",
+    "Who decides it?\n\nRBI's Monetary Policy Committee: 6 members. 3 from RBI, 3 outside experts appointed by the government. They meet every two months and vote. If it's a tie, the RBI Governor's vote decides.\n\nTheir main job: keep inflation close to 4%.",
+    "Why a hike may come now:\n\nRetail inflation hit 6.09% in October, above RBI's 2–6% comfort band. Food prices are up 8.94% from a year ago.\n\nA higher repo rate makes loans dearer, so people and businesses borrow and spend a little less. That slowly cools prices.",
+    "What it means for an EMI, with real numbers:\n\n₹50 lakh home loan, 20 years\nAt 8.50%: ₹43,391 a month\nAt 8.75%: ₹44,186 a month\n\nThat's about ₹794 more a month, or around ₹1.9 lakh over 20 years.\n\nMany banks keep the EMI the same and add about a year to the loan instead.",
+    "Who feels it:\n\n• Floating-rate loans (home, car, personal): cost more\n• Fixed-rate loans: no change\n• FD savers and senior citizens: banks usually raise FD rates after a hike\n\nBanks often take a few weeks to a few months to pass changes on.",
+    "3 things worth checking this week:\n\n1. Is your loan floating or fixed?\n2. How often does your bank reset the rate? (Often every 3 months)\n3. If your EMI rises, can you afford it, or would you rather extend the tenure?\n\nWe'll post RBI's decision on Friday."
+   ],
+   "note": "Thread of 7. Post part 1 with the image, then add each part with + in X. EMI figures checked with the standard loan formula.",
+   "web": {
+    "kind": "samjho",
+    "topic": "rates",
+    "date": "2026-11-29",
+    "samjho": {
+     "n": 1,
+     "slug": "repo-rate"
     },
-    {
-      "id": "2026-11-29-explainer-repo",
-      "type": "Money Samjho #1",
-      "when": "Sun 29 Nov",
-      "image": "/_q/img/explainer-repo-rate.png",
-      "parts": [
-        "Money Samjho #1 📘\nEvery day, one money topic in plain words.\n\nToday: What is the repo rate, and why does it change your EMI?\n\nRBI announces its decision this Friday, 4 Dec. Most economists expect a hike. 🧵\n\n#MoneySamjho",
-        "Repo rate = the interest rate at which RBI lends money to banks for short periods.\n\nRight now it is 5.50%. RBI raised it from 5.25% on 7 October, the first hike since 2023.\n\nWhen banks' borrowing gets costlier, they pass that cost on to you.",
-        "Who decides it?\n\nRBI's Monetary Policy Committee: 6 members. 3 from RBI, 3 outside experts appointed by the government. They meet every two months and vote. If it's a tie, the RBI Governor's vote decides.\n\nTheir main job: keep inflation close to 4%.",
-        "Why a hike may come now:\n\nRetail inflation hit 6.09% in October, above RBI's 2–6% comfort band. Food prices are up 8.94% from a year ago.\n\nA higher repo rate makes loans dearer, so people and businesses borrow and spend a little less. That slowly cools prices.",
-        "What it means for an EMI, with real numbers:\n\n₹50 lakh home loan, 20 years\nAt 8.50%: ₹43,391 a month\nAt 8.75%: ₹44,186 a month\n\nThat's about ₹794 more a month, or around ₹1.9 lakh over 20 years.\n\nMany banks keep the EMI the same and add about a year to the loan instead.",
-        "Who feels it:\n\n• Floating-rate loans (home, car, personal): cost more\n• Fixed-rate loans: no change\n• FD savers and senior citizens: banks usually raise FD rates after a hike\n\nBanks often take a few weeks to a few months to pass changes on.",
-        "3 things worth checking this week:\n\n1. Is your loan floating or fixed?\n2. How often does your bank reset the rate? (Often every 3 months)\n3. If your EMI rises, can you afford it, or would you rather extend the tenure?\n\nWe'll post RBI's decision on Friday."
-      ],
-      "note": "Thread of 7. Post part 1 with the image, then add each part with + in X. EMI figures checked with the standard loan formula.",
-      "web": {
-        "kind": "samjho",
-        "topic": "rates",
-        "date": "2026-11-29",
-        "samjho": {
-          "n": 1,
-          "slug": "repo-rate"
-        },
-        "title": "Money Samjho #1: What is the repo rate, and why does it change your EMI?",
-        "summary": "The repo rate is what RBI charges banks to borrow. When it moves, your floating-rate loan EMI and your FD rates usually follow. Here is how, with real numbers.",
-        "body": "## The short answer\nThe **repo rate** is the interest rate at which the Reserve Bank of India (RBI) lends money to banks for short periods. Right now it is **5.50%**. RBI raised it from 5.25% on 7 October 2026 – its first increase since 2023.\n\nWhen banks have to pay more to borrow, they charge you more on loans. When it falls, loans get cheaper.\n\n## How it reaches your pocket\n- RBI changes the repo rate\n- Banks' cost of money changes\n- Most new home loans are linked to the repo rate (an \"external benchmark\"), so their interest rate moves with it\n- Your floating-rate EMI goes up or down – usually at the next reset, often every 3 months\n\n## Who decides it?\nRBI's **Monetary Policy Committee (MPC)** has 6 members: 3 from RBI and 3 outside experts appointed by the government. It meets about every two months and votes. If there is a tie, the RBI Governor's vote decides.\n\nThe committee's main job is to keep retail inflation close to **4%**, within a band of 2% to 6%.\n\n## Why a hike may come now\nRetail inflation rose to **6.09% in October 2026**, above the top of RBI's 2–6% band, and food prices were up 8.94% from a year earlier. A higher repo rate makes borrowing dearer, so people and businesses spend a little less – which slowly cools prices.\n\nThe next decision comes on **Friday, 4 December 2026**. Most economists expect a 0.25% increase to 5.75%.\n\n## What it means for an EMI: a worked example\nHome loan of ₹50 lakh for 20 years:\n\n| Interest rate | Monthly EMI |\n|---|---|\n| 8.50% | ₹43,391 |\n| 8.75% (+0.25%) | ₹44,186 |\n| 9.00% (+0.50%) | ₹44,986 |\n\nA 0.25% rise adds about **₹794 a month**, or roughly **₹1.9 lakh** over 20 years. Many banks keep your EMI the same and add months to the loan instead – here, about 12 extra months.\n\n## Who feels it\n- **Floating-rate loans** (home, car, personal): cost more after a hike\n- **Fixed-rate loans:** no change during the fixed period\n- **FD savers and senior citizens:** banks usually raise FD rates after a hike\n- Banks often take a few weeks to a few months to pass changes on\n\n## 3 things worth checking\n- Is your loan floating or fixed?\n- How often does your bank reset the rate?\n- If your EMI rises, is that comfortable – or would you rather extend the tenure?\n\nTry our EMI calculator to see your own numbers.",
-        "sources": [
-          {
-            "name": "RBI – Monetary Policy Statement, 7 Oct 2026",
-            "url": "https://www.rbi.org.in/"
-          },
-          {
-            "name": "MoSPI – CPI press release, October 2026",
-            "url": "https://www.mospi.gov.in/"
-          }
-        ]
-      }
+    "title": "Money Samjho #1: What is the repo rate, and why does it change your EMI?",
+    "summary": "The repo rate is what RBI charges banks to borrow. When it moves, your floating-rate loan EMI and your FD rates usually follow. Here is how, with real numbers.",
+    "body": "## The short answer\nThe **repo rate** is the interest rate at which the Reserve Bank of India (RBI) lends money to banks for short periods. Right now it is **5.50%**. RBI raised it from 5.25% on 7 October 2026 – its first increase since 2023.\n\nWhen banks have to pay more to borrow, they charge you more on loans. When it falls, loans get cheaper.\n\n## How it reaches your pocket\n- RBI changes the repo rate\n- Banks' cost of money changes\n- Most new home loans are linked to the repo rate (an \"external benchmark\"), so their interest rate moves with it\n- Your floating-rate EMI goes up or down – usually at the next reset, often every 3 months\n\n## Who decides it?\nRBI's **Monetary Policy Committee (MPC)** has 6 members: 3 from RBI and 3 outside experts appointed by the government. It meets about every two months and votes. If there is a tie, the RBI Governor's vote decides.\n\nThe committee's main job is to keep retail inflation close to **4%**, within a band of 2% to 6%.\n\n## Why a hike may come now\nRetail inflation rose to **6.09% in October 2026**, above the top of RBI's 2–6% band, and food prices were up 8.94% from a year earlier. A higher repo rate makes borrowing dearer, so people and businesses spend a little less – which slowly cools prices.\n\nThe next decision comes on **Friday, 4 December 2026**. Most economists expect a 0.25% increase to 5.75%.\n\n## What it means for an EMI: a worked example\nHome loan of ₹50 lakh for 20 years:\n\n| Interest rate | Monthly EMI |\n|---|---|\n| 8.50% | ₹43,391 |\n| 8.75% (+0.25%) | ₹44,186 |\n| 9.00% (+0.50%) | ₹44,986 |\n\nA 0.25% rise adds about **₹794 a month**, or roughly **₹1.9 lakh** over 20 years. Many banks keep your EMI the same and add months to the loan instead – here, about 12 extra months.\n\n## Who feels it\n- **Floating-rate loans** (home, car, personal): cost more after a hike\n- **Fixed-rate loans:** no change during the fixed period\n- **FD savers and senior citizens:** banks usually raise FD rates after a hike\n- Banks often take a few weeks to a few months to pass changes on\n\n## 3 things worth checking\n- Is your loan floating or fixed?\n- How often does your bank reset the rate?\n- If your EMI rises, is that comfortable – or would you rather extend the tenure?\n\nTry our EMI calculator to see your own numbers.",
+    "sources": [
+     {
+      "name": "RBI – Monetary Policy Statement, 7 Oct 2026",
+      "url": "https://www.rbi.org.in/"
+     },
+     {
+      "name": "MoSPI – CPI press release, October 2026",
+      "url": "https://www.mospi.gov.in/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-morning",
+   "type": "Morning news",
+   "when": "Mon 30 Nov, 7:00",
+   "image": "/_q/img/2026-11-30-morning.png",
+   "parts": [
+    "RBI has new rules for \"money mule\" accounts – bank accounts used to pass on scam money.\n\nIf a bank is highly suspicious, it can block withdrawals on an account or an amount. It must tell you why, and you get 7 days to explain with documents.",
+    "What it means for you:\n• Keep your mobile and email updated with your bank\n• Never let anyone use your account or UPI for a \"commission\"\n• If you get a hold notice, reply within 7 days\n\nBanks must follow this from 1 July 2027 at the latest; they can start sooner."
+   ],
+   "note": "Sources opened: RBI press release listing (prid=64062, 'Amendment Directions on Suspected Money Mule Accounts', 27 Nov 2026); full notification text RBI/2026-27/311 reproduced on TaxGuru (29 Nov); ETBFSI/Elets (28 Nov). Commencement: 1 Jul 2027 or earlier if a bank chooses. Other news checked and skipped: gold +0.2% this morning (no clear cause), Q2 GDP due today (in This week post).",
+   "web": {
+    "kind": "news",
+    "topic": "rates",
+    "date": "2026-11-30",
+    "title": "RBI's new money-mule rules: banks can put a 'debit hold' on suspicious accounts",
+    "summary": "RBI directions dated 27 November let banks block debits on highly suspicious accounts or amounts used to move fraud money, with notice to the customer, a 7-day window to explain and a 30-day limit on police references. Banks must follow them by 1 July 2027.",
+    "body": "## What happened\nOn 27 November 2026 the Reserve Bank of India issued amendment directions on **suspected money mule accounts**. A money mule account is a bank account that criminals use to receive and pass on money stolen in scams, often an account rented from or opened in the name of someone else.\n\nThe new rules let a bank put a **debit hold** on an account or on a specific amount. A debit hold means money cannot be taken out, though the account still exists.\n\n## How it works\n- A hold needs a **high degree of suspicion**, approval from a senior level in the bank, and objective checks. RBI says banks must not apply holds mechanically or wrongly flag genuine customers.\n- The bank must **tell you promptly**: digitally if it has your mobile number or email, otherwise by the end of the next working day. The notice must give the reason, how to get the hold removed and an officer to contact.\n- You get **7 calendar days** to explain, with documents.\n- The bank must decide within **7 calendar days** of your reply: lift the hold, or keep it and report the account to the police.\n- If you do not reply in 7 days, the hold stays and the bank reports it to the police.\n- If the police or a court give no direction within **30 days** of the bank's report, the bank lifts the hold on the 31st day, if it is satisfied with its own detailed checks.\n- Banks must name nodal officers for complaints and resolve them within 30 days.\n\n## When it starts\nBanks must follow the rules from **1 July 2027**, or earlier if a bank decides to start sooner.\n\n## What it means for you\n- **Keep your mobile number and email updated** with your bank, so a notice reaches you quickly.\n- **Never let anyone use your bank account or UPI ID**, even for a \"commission\" or a \"part-time job\". Mule accounts are what these rules target.\n- If you get a hold notice, **reply within 7 days** with documents that explain the money, such as salary slips, invoices or sale agreements.",
+    "sources": [
+     {
+      "name": "RBI press release: Amendment Directions on Suspected Money Mule Accounts (27 Nov 2026)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062"
+     },
+     {
+      "name": "RBI notification RBI/2026-27/311 (text via TaxGuru)",
+      "url": "https://taxguru.in/rbi/rbi-commercial-banks-customer-amendment-directions-2026.html"
+     },
+     {
+      "name": "ETBFSI / Elets: debit-hold timelines",
+      "url": "https://bfsi.eletsonline.com/rbi-money-mule-debit-hold/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-calendar",
+   "type": "This week",
+   "when": "Mon 30 Nov, 7:05",
+   "image": "/_q/img/2026-11-30-calendar.png",
+   "parts": [
+    "This week 🗓️\n\nMon: India's GDP for Jul–Sep\nWed–Fri: RBI rate meeting, decision expected Fri 4 Dec (repo now 5.50%). This affects loan EMIs and FD rates.\nFri: US jobs report, 7 pm India time. It can move the dollar, gold and the rupee.\n\nNo stock market holidays this week."
+   ],
+   "note": "Sources opened: RBI MPC schedule 2026-27 (press release 23 Mar 2026, meetings 2-4 Dec); repo 5.50% since 7 Oct (two secondary sources agree); MoSPI advance release calendar (30 Nov GDP Q2) + Business Today/Business Standard confirming today; BLS Dec schedule (Employment Situation Fri 4 Dec 8:30 ET = 19:00 IST); NSE holiday list via Kotak Neo and ClearTax (none 30 Nov-6 Dec). Decision date: RBI gives meeting days only, so 'expected'. Left out: LPG/1 Dec changes (not confirmed), Fed meeting (date not verified from official source).",
+   "web": {
+    "kind": "calendar",
+    "topic": "market",
+    "date": "2026-11-30",
+    "title": "This week (30 Nov – 6 Dec): GDP data, RBI rate decision and US jobs report",
+    "summary": "India's July–September GDP comes out on Monday, the RBI's rate-setting committee meets Wednesday to Friday, and the US jobs report lands on Friday evening India time.",
+    "body": "## Key dates\n| Day | Event | Why it matters |\n|---|---|---|\n| Mon 30 Nov | India GDP for July–September (MoSPI) | Shows how fast the economy grew. The previous quarter grew 7.8%. |\n| Wed 2 – Fri 4 Dec | RBI Monetary Policy Committee meeting | The repo rate is now 5.50%. A change moves home and car loan EMIs and FD rates. |\n| Fri 4 Dec | RBI decision expected (last day of the meeting) | Watch the repo rate and RBI's view on inflation, which was 6.09% in October. |\n| Fri 4 Dec, 7 pm IST | US jobs report for November | Affects US interest rate expectations, which can move the dollar, gold and the rupee. |\n\nThere are no NSE or BSE trading holidays this week.\n\n## What it means for you\nIf you have a floating-rate home loan, the RBI decision on Friday is the one to watch. Try the EMI calculator on wisecrest.in to see how a 0.25% change would affect your EMI.",
+    "sources": [
+     {
+      "name": "RBI: MPC meeting schedule 2026-27",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62422"
+     },
+     {
+      "name": "MoSPI advance release calendar 2026-27",
+      "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1779709510470-ADVANCE%20RELEASE%20CALENDAR%202026-27%20Updated%2025.05.2026.pdf"
+     },
+     {
+      "name": "Business Standard: Finance Ministry Monthly Economic Review (28 Nov)",
+      "url": "https://www.business-standard.com/amp/economy/news/finance-ministry-monthly-economic-review-november-2026-q3-growth-inflation-risks-126112800506_1.html"
+     },
+     {
+      "name": "US BLS release schedule, December 2026",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+     }
+    ],
+    "events": [
+     [
+      "2026-11-30",
+      "India GDP for July–September",
+      "How fast the economy grew"
+     ],
+     [
+      "2026-12-02",
+      "RBI rate meeting begins",
+      "Three-day MPC meeting; repo now 5.50%"
+     ],
+     [
+      "2026-12-04",
+      "RBI rate decision expected",
+      "Moves loan EMIs and FD rates"
+     ],
+     [
+      "2026-12-04",
+      "US jobs report (7 pm IST)",
+      "Can move the dollar, gold and the rupee"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-news",
+   "type": "Breaking news",
+   "when": "Mon 30 Nov, 16:00 IST",
+   "image": "/_q/img/2026-11-30-news.png",
+   "parts": [
+    "Sensex and Nifty both rose more than 2% today.\n\nSensex closed at 85,021, up 1,682 points (2.02%).\nNifty 50 closed at 26,151, up 543 points (2.12%).\n\nBank shares led the rise. Foreign investors put a record ₹1.54 lakh crore into Indian shares in November.",
+    "What it means for you:\n• Most equity mutual fund and SIP values will show a rise in today's NAV\n• Bank shares rose the most: Nifty Bank ▲2.7%\n• Next big date: RBI's rate decision on Fri 4 Dec\n\nMarkets move both ways; this is one day's change."
+   ],
+   "note": "Big move (≥1.5%). Closing figures from Business Standard (updated 3:42 PM IST): Sensex 85,021.02 +1,681.76 (2.02%), Nifty 26,150.55 +543.35 (2.12%), Nifty Bank +2.7%, record Nov FPI inflow ₹1.54 trn. Business Remedies confirms Sensex +1,682, Nifty ~26,150. Prev closes match Friday figures (83,339.26 / 25,607.20, The Week). The close job today should not repeat this as a separate big-move post.",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-11-30",
+    "title": "Sensex and Nifty jump over 2% as bank shares and record foreign buying lift markets",
+    "summary": "Sensex closed at 85,021 (+2.02%) and Nifty 50 at 26,151 (+2.12%) on 30 November, led by bank shares after a record month of foreign investment.",
+    "body": "## What happened\nIndian shares had a strong day on Monday, 30 November 2026. Both main indices closed at their highest level of the day.\n\n| Index | Close | Change |\n| --- | --- | --- |\n| Sensex | 85,021.02 | +1,681.76 (+2.02%) |\n| Nifty 50 | 26,150.55 | +543.35 (+2.12%) |\n| Nifty Bank | – | +2.7% |\n\n## Why markets rose\n- **Bank shares led the gains.** ICICI Bank rose about 5.8% and SBI about 3.6%, according to Business Standard.\n- **Record foreign buying.** Foreign portfolio investors put about ₹1.54 lakh crore into Indian shares in November, the highest for any month. This followed selling in September and October.\n- **Company results and global cues.** Analysts also pointed to strong September-quarter company earnings and gains in other Asian markets.\n\n## What it means for you\n- Most **equity mutual funds and SIPs** will show a higher NAV for today. Funds with more bank shares will have gained more.\n- One day's move does not tell you where markets go next. Prices can fall as quickly as they rise.\n- Two big events this week: India's **GDP data** for July–September (due today) and **RBI's rate decision on Friday, 4 December**.\n- To see how regular investing adds up over time, try our **SIP calculator**.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "Business Standard: Sensex zooms 1680 pts as bank stocks, record FII flows drive gains (30 Nov 2026)",
+      "url": "https://www.business-standard.com/markets/news/sensex-zooms-900pts-intraday-as-bank-stocks-record-fii-inflows-drive-gains-126113000227_1.html"
+     },
+     {
+      "name": "Business Remedies: closing bell (30 Nov 2026)",
+      "url": "https://www.businessremedies.com/sensex-surges-1682-points-nifty-at-26150-stock-market-closing-bell/"
+     },
+     {
+      "name": "The Week: Friday closing levels and FII flows (30 Nov 2026)",
+      "url": "https://theweek.in/news/biz-tech/2026/11/30/sensex-and-nifty-open-higher-monday.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-samjho-2b",
+   "type": "Money Samjho #2",
+   "when": "Mon 30 Nov · post around 8:45 pm India time (3:15 pm Irish)",
+   "image": "/_q/img/2026-11-30-samjho-2b-p1.png",
+   "images": [
+    "/_q/img/2026-11-30-samjho-2b-p1.png",
+    "/_q/img/2026-11-30-samjho-2b-p2.png",
+    "/_q/img/2026-11-30-samjho-2b-p3.png",
+    "/_q/img/2026-11-30-samjho-2b-p4.png",
+    "/_q/img/2026-11-30-samjho-2b-p5.png",
+    "/_q/img/2026-11-30-samjho-2b-p6.png",
+    "/_q/img/2026-11-30-samjho-2b-p7.png"
+   ],
+   "parts": [
+    "Money Samjho #2 📘\nEvery day, one money topic in plain words.\n\nToday: Prices keep rising. Why does RBI answer by making loans costlier? And what happens to your FD and bonds? 🧵\n\n#MoneySamjho",
+    "First, inflation.\n\nGroceries that cost ₹100 in October last year cost about ₹106 now. That 6.09% jump is India's retail inflation.\n\nFood rose even faster, up 8.94%. That's why your vegetable bill feels heavier.",
+    "Think of the economy as a car.\n\nWhen prices rise too fast, the car is going too fast. RBI's brake is the repo rate: the interest it charges banks.\n\nPress the brake (raise repo) → loans cost more → people spend a little less → prices slow down.",
+    "\"But the problem is onions, not loans!\"\n\nTrue. RBI can't grow onions. But if everyone starts expecting high prices, shops raise prices and workers ask for more pay, and it sticks.\n\nA hike tells everyone: RBI won't let prices run away.",
+    "Bonds work like a seesaw.\n\nYou own a ₹1,000 bond paying 7% (₹70 a year). New bonds now pay 7.5%.\n\nNobody pays full price for your 7% bond any more, so its price drops, to about ₹966 for a 10-year bond.\n\nRates up ↔ bond prices down.",
+    "FDs: good news for savers.\n\nAfter a hike, banks usually raise FD rates.\n₹1 lakh for 1 year at 7% → ₹7,000 interest\nAt 7.25% → ₹7,250\n\nYour old FD keeps its old rate. Only new FDs get the higher one.",
+    "Your home loan: a 0.25% hike adds about ₹794 a month to a ₹50 lakh, 20-year loan (Money Samjho #1).\n\nRBI decides this Friday, 4 Dec.\n\nFull guide: wisecrest.in/learn"
+   ],
+   "note": "Thread of 7 with 6 pictures. Post part 1 with its image, then in X tap + for each next part: paste the text and attach that part's image (Save image first). Part 4 has no image. Numbers: CPI Oct 2026 6.09%, food 8.94% (MoSPI); repo 5.50% (RBI); bond, FD and EMI examples calculated. · Re-posted 30 Nov: added image for part 4, link updated to wisecrest.in/learn.",
+   "web": {
+    "kind": "samjho",
+    "topic": "rates",
+    "date": "2026-11-30",
+    "samjho": {
+     "n": 2,
+     "slug": "inflation-repo-rate-bonds-fds"
     },
-    {
-      "id": "2026-11-30-samjho-2",
-      "type": "Money Samjho #2",
-      "when": "Mon 30 Nov · post around 8:45 pm India time (3:15 pm Irish)",
-      "image": "/_q/img/2026-11-30-samjho-2-p1.png",
-      "images": [
-        "/_q/img/2026-11-30-samjho-2-p1.png",
-        "/_q/img/2026-11-30-samjho-2-p2.png",
-        "/_q/img/2026-11-30-samjho-2-p3.png",
-        null,
-        "/_q/img/2026-11-30-samjho-2-p5.png",
-        "/_q/img/2026-11-30-samjho-2-p6.png",
-        "/_q/img/2026-11-30-samjho-2-p7.png"
-      ],
-      "parts": [
-        "Money Samjho #2 📘\nEvery day, one money topic in plain words.\n\nToday: Prices keep rising. Why does RBI answer by making loans costlier? And what happens to your FD and bonds? 🧵\n\n#MoneySamjho",
-        "First, inflation.\n\nGroceries that cost ₹100 in October last year cost about ₹106 now. That 6.09% jump is India's retail inflation.\n\nFood rose even faster, up 8.94%. That's why your vegetable bill feels heavier.",
-        "Think of the economy as a car.\n\nWhen prices rise too fast, the car is going too fast. RBI's brake is the repo rate: the interest it charges banks.\n\nPress the brake (raise repo) → loans cost more → people spend a little less → prices slow down.",
-        "\"But the problem is onions, not loans!\"\n\nTrue. RBI can't grow onions. But if everyone starts expecting high prices, shops raise prices and workers ask for more pay, and it sticks.\n\nA hike tells everyone: RBI won't let prices run away.",
-        "Bonds work like a seesaw.\n\nYou own a ₹1,000 bond paying 7% (₹70 a year). New bonds now pay 7.5%.\n\nNobody pays full price for your 7% bond any more, so its price drops, to about ₹966 for a 10-year bond.\n\nRates up ↔ bond prices down.",
-        "FDs: good news for savers.\n\nAfter a hike, banks usually raise FD rates.\n₹1 lakh for 1 year at 7% → ₹7,000 interest\nAt 7.25% → ₹7,250\n\nYour old FD keeps its old rate. Only new FDs get the higher one.",
-        "Your home loan: a 0.25% hike adds about ₹794 a month to a ₹50 lakh, 20-year loan (Money Samjho #1).\n\nRBI decides this Friday, 4 Dec.\n\nFull guide: wisecrest.in/#learn"
-      ],
-      "note": "Thread of 7 with 6 pictures. Post part 1 with its image, then in X tap + for each next part: paste the text and attach that part's image (Save image first). Part 4 has no image. Numbers: CPI Oct 2026 6.09%, food 8.94% (MoSPI); repo 5.50% (RBI); bond, FD and EMI examples calculated.",
-      "web": {
-        "kind": "samjho",
-        "topic": "rates",
-        "date": "2026-11-30",
-        "samjho": {
-          "n": 2,
-          "slug": "inflation-repo-rate-bonds-fds"
-        },
-        "title": "Money Samjho #2: How inflation and the repo rate are connected — and what it means for bonds and FDs",
-        "summary": "Prices rising too fast? RBI presses the brake by raising the repo rate. Here's how that works, explained simply, and what it does to bonds, FDs and your EMI.",
-        "body": "## The short answer\nWhen prices rise too fast, RBI raises the **repo rate** — the interest it charges banks. Loans become a little costlier, people and businesses spend a little less, and prices slowly cool down. The same move also changes what **bonds** are worth and what new **fixed deposits** pay.\n\nThink of the economy as a **car**. Inflation is the car going too fast. The repo rate is RBI's **brake**.\n\n## Step 1: What is inflation?\nInflation means things cost more than they did a year ago.\n\nImagine a basket of groceries that cost **₹100 in October 2025**. In October 2026 the same basket costs about **₹106**. That rise — **6.09%** — is India's retail inflation for October 2026. Food rose even faster: **8.94%**.\n\nRBI's job is to keep inflation close to **4%**, and inside a band of 2% to 6%. October's 6.09% is just above the top of that band.\n\n## Step 2: Why does RBI press the brake?\nThe repo rate is the interest RBI charges banks when they borrow money for a short time. Today it is **5.50%**.\n\nWhen RBI raises it:\n- Banks pay more to borrow\n- Banks charge more on home, car and personal loans\n- People and businesses borrow and spend a little less\n- With less buying, prices rise more slowly\n\nA repo hike mainly changes the **price** of money (how expensive it is to borrow). RBI has other tools, like the cash reserve ratio (CRR) and buying or selling government bonds, that change the **amount** of money in the system.\n\n## Step 3: \"But the problem is onions, not loans!\"\nFair point. Much of today's inflation comes from food — onion prices more than doubled in a year. A higher interest rate cannot grow more onions.\n\nSo why act? Because if everyone starts **expecting** prices to keep rising, shops raise prices in advance and workers ask for higher pay — and high inflation becomes stuck. A rate hike sends a clear signal that RBI won't let that happen. A higher rate can also make India more attractive to foreign investors, which supports the rupee and makes imports like oil a little cheaper.\n\n## Step 4: What happens to bonds? (the seesaw)\nA bond is a loan you give to the government or a company. It pays you fixed interest.\n\nSay you own a **₹1,000 bond paying 7%** — ₹70 a year for 10 years. Now interest rates rise and new bonds pay **7.5%**. Nobody will pay you the full ₹1,000 for your 7% bond when they can get 7.5% elsewhere. So its market price falls — to about **₹966**.\n\n| | Pays | Price today |\n|---|---|---|\n| Your old bond | 7% | about ₹966 |\n| New bond | 7.5% | ₹1,000 |\n\n**Rates up ↔ bond prices down.** It's a seesaw. (If you hold your bond to the end, you still get your full ₹1,000 back.)\n\n## Step 5: What happens to FDs?\nGood news for savers: after a hike, banks usually raise FD rates within a few weeks.\n\n| ₹1 lakh for 1 year | Interest |\n|---|---|\n| Old FD at 7% | ₹7,000 |\n| New FD at 7.25% | ₹7,250 |\n\nYour **existing** FD keeps its old rate until it matures. Only **new** FDs get the higher rate.\n\n## Step 6: And your EMI\nFor a ₹50 lakh, 20-year home loan at 8.5%, a 0.25% hike adds about **₹794 a month** (₹43,391 → ₹44,186). Many banks keep the EMI the same and add months to the loan instead. See **Money Samjho #1** for the full example.\n\n## What to watch\nRBI announces its decision on **Friday, 4 December 2026**. Most economists expect the repo rate to rise from 5.50% to 5.75%.\n\nTry our EMI and FD calculators to see your own numbers.",
-        "sources": [
-          {
-            "name": "MoSPI – CPI press release, October 2026",
-            "url": "https://www.mospi.gov.in/"
-          },
-          {
-            "name": "RBI – Monetary Policy Statement, 7 Oct 2026",
-            "url": "https://www.rbi.org.in/"
-          }
-        ]
-      }
-    }
-  ]
+    "title": "Money Samjho #2: How inflation and the repo rate are connected — and what it means for bonds and FDs",
+    "summary": "Prices rising too fast? RBI presses the brake by raising the repo rate. Here's how that works, explained simply, and what it does to bonds, FDs and your EMI.",
+    "body": "## The short answer\nWhen prices rise too fast, RBI raises the **repo rate** — the interest it charges banks. Loans become a little costlier, people and businesses spend a little less, and prices slowly cool down. The same move also changes what **bonds** are worth and what new **fixed deposits** pay.\n\nThink of the economy as a **car**. Inflation is the car going too fast. The repo rate is RBI's **brake**.\n\n## Step 1: What is inflation?\nInflation means things cost more than they did a year ago.\n\nImagine a basket of groceries that cost **₹100 in October 2025**. In October 2026 the same basket costs about **₹106**. That rise — **6.09%** — is India's retail inflation for October 2026. Food rose even faster: **8.94%**.\n\nRBI's job is to keep inflation close to **4%**, and inside a band of 2% to 6%. October's 6.09% is just above the top of that band.\n\n## Step 2: Why does RBI press the brake?\nThe repo rate is the interest RBI charges banks when they borrow money for a short time. Today it is **5.50%**.\n\nWhen RBI raises it:\n- Banks pay more to borrow\n- Banks charge more on home, car and personal loans\n- People and businesses borrow and spend a little less\n- With less buying, prices rise more slowly\n\nA repo hike mainly changes the **price** of money (how expensive it is to borrow). RBI has other tools, like the cash reserve ratio (CRR) and buying or selling government bonds, that change the **amount** of money in the system.\n\n## Step 3: \"But the problem is onions, not loans!\"\nFair point. Much of today's inflation comes from food — onion prices more than doubled in a year. A higher interest rate cannot grow more onions.\n\nSo why act? Because if everyone starts **expecting** prices to keep rising, shops raise prices in advance and workers ask for higher pay — and high inflation becomes stuck. A rate hike sends a clear signal that RBI won't let that happen. A higher rate can also make India more attractive to foreign investors, which supports the rupee and makes imports like oil a little cheaper.\n\n## Step 4: What happens to bonds? (the seesaw)\nA bond is a loan you give to the government or a company. It pays you fixed interest.\n\nSay you own a **₹1,000 bond paying 7%** — ₹70 a year for 10 years. Now interest rates rise and new bonds pay **7.5%**. Nobody will pay you the full ₹1,000 for your 7% bond when they can get 7.5% elsewhere. So its market price falls — to about **₹966**.\n\n| | Pays | Price today |\n|---|---|---|\n| Your old bond | 7% | about ₹966 |\n| New bond | 7.5% | ₹1,000 |\n\n**Rates up ↔ bond prices down.** It's a seesaw. (If you hold your bond to the end, you still get your full ₹1,000 back.)\n\n## Step 5: What happens to FDs?\nGood news for savers: after a hike, banks usually raise FD rates within a few weeks.\n\n| ₹1 lakh for 1 year | Interest |\n|---|---|\n| Old FD at 7% | ₹7,000 |\n| New FD at 7.25% | ₹7,250 |\n\nYour **existing** FD keeps its old rate until it matures. Only **new** FDs get the higher rate.\n\n## Step 6: And your EMI\nFor a ₹50 lakh, 20-year home loan at 8.5%, a 0.25% hike adds about **₹794 a month** (₹43,391 → ₹44,186). Many banks keep the EMI the same and add months to the loan instead. See **Money Samjho #1** for the full example.\n\n## What to watch\nRBI announces its decision on **Friday, 4 December 2026**. Most economists expect the repo rate to rise from 5.50% to 5.75%.\n\nTry our EMI and FD calculators to see your own numbers.",
+    "sources": [
+     {
+      "name": "MoSPI – CPI press release, October 2026",
+      "url": "https://www.mospi.gov.in/"
+     },
+     {
+      "name": "RBI – Monetary Policy Statement, 7 Oct 2026",
+      "url": "https://www.rbi.org.in/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-news-2",
+   "type": "Breaking news",
+   "when": "Mon 30 Nov, 17:00 IST",
+   "image": "/_q/img/2026-11-30-news-2.png",
+   "parts": [
+    "India's economy grew 7.9% in July–September, faster than the 7.6% economists expected (Reuters poll). It was 7.8% in April–June.\n\nFactories (9.3%), construction (9.8%) and services (8.8%) grew fast. Farming grew only 2.1%.",
+    "What it means for you:\n• Household spending rose 7.1%, steady demand\n• Fast growth usually supports jobs and company earnings\n• RBI announces its rate decision on Fri 4 Dec. It weighs growth along with inflation when it sets loan rates"
+   ],
+   "note": "GDP Q2 FY27 (MoSPI, released 30 Nov). 7.9%, poll 7.6%, previous quarter 7.8%: Reuters via Investing.com. Sector, PFCE, GFCF, H1 and nominal figures: ANI (Punjab Kesari & Tribune copies) and Investing.com, all citing MoSPI and agreeing. Year-ago Q2 figure (8.1% in some reports, new 2022-23 base) left out. Could not open MoSPI/PIB release itself.",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-11-30",
+    "title": "India's economy grows 7.9% in July–September, beating forecasts",
+    "summary": "MoSPI data show real GDP grew 7.9% in Q2 2026-27, above the 7.6% economists expected, led by manufacturing, construction and services; farm growth slowed to 2.1%.",
+    "body": "## What happened\nIndia's economy grew **7.9%** in July–September 2026 (the second quarter of 2026-27), compared with the same quarter a year earlier. The Ministry of Statistics (MoSPI) released the figures on Monday, 30 November 2026.\n\nEconomists polled by Reuters had expected 7.6%. Growth in the previous quarter (April–June) was 7.8%.\n\n## Where the growth came from\n| Part of the economy | Growth (Jul–Sep 2026) |\n| --- | --- |\n| Whole economy (real GDP) | 7.9% |\n| Manufacturing | 9.3% |\n| Construction | 9.8% |\n| Services | 8.8% |\n| Agriculture and allied | 2.1% |\n| Mining and quarrying | -5.2% |\n| Household spending (private consumption) | 7.1% |\n| Investment (fixed capital formation) | 10.4% |\n\nFor the first half of the year (April–September), the economy grew 7.9%, up from 7.5% a year earlier. Before adjusting for price rises (nominal GDP), the economy grew 12.5% in the quarter.\n\n## What it means for you\n- **Jobs and incomes:** faster growth in factories, construction and services usually supports hiring and company earnings. Farming grew slowly, which matters for rural incomes.\n- **Household spending** rose 7.1%, which points to steady demand.\n- **Loans and FDs:** RBI announces its rate decision on **Friday, 4 December**. It looks at growth alongside inflation when it decides the repo rate, which feeds into home-loan EMIs and FD rates. We will cover the decision when it is announced.\n- To see how a change in rates moves your EMI, try our **EMI calculator**.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "Reuters via Investing.com: India's GDP grows 7.9% in July-September (30 Nov 2026)",
+      "url": "https://www.investing.com/news/economy-news/indias-gdp-grows-79-in-julyseptember-5055293"
+     },
+     {
+      "name": "ANI via Punjab Kesari: GDP grows 7.9% in Q2 FY27, nominal GDP 12.5% (30 Nov 2026)",
+      "url": "https://english.punjabkesari.com/business/indias-gdp-grows-7-9-in-q2-fy27-nominal-gdp-expands-12-5/"
+     },
+     {
+      "name": "Investing.com: India's GDP grows 7.9% in Q2, led by industry (30 Nov 2026)",
+      "url": "https://www.investing.com/news/economic-indicators/indias-gdp-grows-79-in-q2-led-by-industry-93CH-5055343"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-iip",
+   "type": "Breaking news",
+   "when": "Mon 30 Nov, 4:00 pm IST data",
+   "image": "/_q/img/2026-11-30-iip.png",
+   "parts": [
+    "🏭 India's factory output jumped 13.2% in October (vs October 2025), up from 6.3% in September (revised).\n\nManufacturing ▲14.3%\nElectricity & gas ▲21%\nCapital goods ▲22.5%\nConsumer durables ▲21.4%\nMining ▼0.6%\n\nSource: National Statistics Office",
+    "What it means for you:\n• Busy factories usually mean more orders and jobs\n• Part of the jump is because October 2025 was a weak, holiday-heavy month\n• Strong growth with inflation above 6% is what RBI weighs at its rate decision on Fri 4 Dec"
+   ],
+   "note": "Written by hand after Pradeep flagged CNBC-TV18's post. Figures from the NSO release as reported by PTI (ThePrint, 30 Nov): IIP Oct 13.2%, manufacturing 14.3%, electricity & gas 21%, mining −0.6%, capital goods 22.5%, consumer durables 21.4% (NewsBytes). September revised to 6.3% (PTI); CNBC's 6.7% is the earlier quick estimate. Index 126.3 vs 111.6 (Swarajya). Weak base: Oct 2025 IIP growth was only 0.4% due to festive holidays (MoSPI, Dec 2025).",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-11-30",
+    "title": "Factory output grows 13.2% in October as manufacturing and electricity surge",
+    "summary": "India's Index of Industrial Production rose 13.2% in October 2026 from a year earlier, led by manufacturing (+14.3%) and electricity & gas (+21%). September's growth was revised to 6.3%.",
+    "body": "## What happened\nIndia's industrial output, measured by the Index of Industrial Production (IIP), grew **13.2%** in October 2026 compared with October 2025, the National Statistics Office said on Monday, 30 November. September's growth was revised to 6.3%.\n\n| Sector | Growth (Oct 2026 vs Oct 2025) |\n| --- | --- |\n| Overall IIP | 13.2% |\n| Manufacturing | 14.3% |\n| Electricity & gas supply | 21.0% |\n| Mining | −0.6% |\n| Capital goods | 22.5% |\n| Consumer durables | 21.4% |\n\n## Why the number is so high\n- **Factories were busy.** Manufacturing, about three-quarters of the index, grew 14.3%. Electrical equipment, motor vehicles and machinery grew fastest.\n- **A weak base.** In October 2025 industrial growth was only 0.4% because of festive holidays, so this October is being compared with a low month.\n\n## What it means for you\n- **Jobs and business:** busy factories usually mean more orders, shifts and hiring.\n- **Shopping:** consumer durables (TVs, fridges, phones, two-wheelers) output rose 21.4%, a sign of strong demand.\n- **Loans and FDs:** strong growth while inflation is above 6% is one of the things RBI weighs at its rate decision on Friday, 4 December. Use the repo rate EMI calculator to see what a change would mean for your loan.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "PTI via ThePrint: Industrial production rises 13.2 pc in October",
+      "url": "https://theprint.in/economy/industrial-production-rises-13-2-pc-in-october-govt-data/3113202/"
+     },
+     {
+      "name": "MoSPI – IIP releases",
+      "url": "https://mospi.gov.in/iip"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-close",
+   "type": "Market close",
+   "when": "Mon 30 Nov, 17:10 IST",
+   "image": "/_q/img/2026-11-30-close.png",
+   "parts": [
+    "Market close | Mon 30 Nov\n\nNifty 50: 26,150.55 ▲2.12%\nSensex: 85,021.02 ▲2.02%\nBank Nifty: 64,787.15 ▲2.77%\n₹/$: 92.35 (₹ stronger, was 93.00)\n₹/AED: 25.15 (was 25.32)\n\nGold and silver: IBJA rates for today not published yet."
+   ],
+   "note": "Values only. Nifty/Sensex: PTI (Greater Kashmir) + NationPress, both 85,021.02 +1,681.76 / 26,150.55 +543.35. Bank Nifty 64,787.15 +2.77% from marketcalls post-market (AI-written site); matches BS '+2.7%' in today's news post and Friday close 63,040.90. Rupee 92.35 provisional vs 93.00 (PTI); NationPress/marketcalls say 92.29 — used PTI. LEFT OUT: gold/silver (IBJA still 'Rates will be uploaded soon' at ~17:20 IST — the 17:40 rates job may catch them), €/£ (no FBIL/ECB 30 Nov rate yet), Brent (sources gave 91.19 / 94.94 / 96.22 / 88.80), India VIX (only one AI-written source: 16.16 −2.39%), 10-yr yield (no confirmed close). Big move already covered in 2026-11-30-news, so no second news post.",
+   "web": {
+    "kind": "market",
+    "topic": "market",
+    "date": "2026-11-30",
+    "title": "Market close, 30 Nov: Sensex and Nifty up over 2%, rupee at 92.35",
+    "summary": "Nifty 50 closed at 26,150.55 (+2.12%) and Sensex at 85,021.02 (+2.02%); Bank Nifty rose 2.77% and the rupee strengthened 65 paise to 92.35 per dollar.",
+    "body": "## Closing values\nMonday 30 Nov 2026 close compared with Friday 27 Nov.\n\n| Market | 30 Nov | Change | % |\n|---|---|---|---|\n| Nifty 50 | 26,150.55 | +543.35 | +2.12% |\n| Sensex | 85,021.02 | +1,681.76 | +2.02% |\n| Bank Nifty | 64,787.15 | +1,746.25 | +2.77% |\n| ₹ per US$ | 92.35 | −0.65 | ₹ stronger |\n| ₹ per UAE dirham | 25.15 | −0.18 | ₹ stronger |\n\nThe rupee close is PTI's provisional figure. The ₹/AED rate is worked out from ₹/$ using the fixed peg of 3.6725 dirhams per dollar.\n\n## Not included today\n- **Gold and silver:** IBJA had not published its 30 Nov rates when this was written.\n- **₹/€ and ₹/£:** no reference rate for 30 Nov was available yet.\n- **Brent crude, India VIX and the 10-year bond yield:** sources gave different or unconfirmed figures, so they are left out.\n\nValues only. This is not investment advice.",
+    "sources": [
+     {
+      "name": "PTI: Rupee rebounds 65 paise to close at 92.35 (via Greater Kashmir)",
+      "url": "https://www.greaterkashmir.com/national/rupee-rebounds-65-paise-to-close-at-9235-against-us-dollar-12853689"
+     },
+     {
+      "name": "NationPress: Sensex, Nifty close (30 Nov 2026)",
+      "url": "https://www.nationpress.com/business/sensex-nifty-log-best-november-in-21-years"
+     },
+     {
+      "name": "Marketcalls post-market report (Bank Nifty)",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-fiscal",
+   "type": "Breaking news",
+   "when": "Mon 30 Nov, 4:00 pm IST data",
+   "image": "/_q/img/2026-11-30-fiscal.png",
+   "parts": [
+    "🏛️ The government's fiscal deficit (the gap between what it spends and what it earns, filled by borrowing) was ₹9.54 lakh crore in April–October.\n\nThat's 56.3% of the full-year target of ₹16.96 lakh crore. A year ago it was 52.6%.\n\nSource: CGA data via PTI, IANS",
+    "Apr–Oct numbers:\nSpent ₹29.05 lakh crore (54.3% of plan)\nEarned ₹19.51 lakh crore (53.4%)\nNet tax 47.3% of target (44.9% a year ago)\n\nWhat it means for you:\n• Tax collection is ahead of last year's pace\n• The more the govt borrows, the more it competes with you for loans"
+   ],
+   "note": "CGA monthly accounts up to Oct 2026 (release listed on cga.nic.in; text not readable). Figures from PTI via Business Standard (₹9,54,370 cr, 56.3% of BE vs 52.6% yr ago, target ₹16.96 lakh cr / 4.3% GDP, net tax 47.3% vs 44.9%, exp 54.3%) and IANS via NationPress/OMMCOM (receipts ₹19.51 lakh cr 53.4% vs 51.5%, exp ₹29.05 lakh cr, rev receipts ₹18.68 lakh cr, non-tax 76.7% vs 83.9%). Capex figure (₹7 lakh cr vs ₹6.2) only in aggregators – left out. ₹7.42 lakh cr remaining = 16.96 − 9.54.",
+   "web": {
+    "kind": "news",
+    "topic": "govt",
+    "date": "2026-11-30",
+    "title": "Fiscal deficit reaches 56.3% of the year's target by October",
+    "summary": "The Centre's fiscal deficit for April–October 2026 was ₹9.54 lakh crore, 56.3% of the full-year target of ₹16.96 lakh crore, compared with 52.6% at the same point last year. Tax collection is running ahead of last year's pace.",
+    "body": "## What happened\nThe Centre's fiscal deficit for April–October 2026 was **₹9.54 lakh crore** (₹9,54,370 crore), according to Controller General of Accounts (CGA) data released on Monday, 30 November. That is **56.3%** of the full-year Budget target of ₹16.96 lakh crore (4.3% of GDP) for 2026-27. At the same point last year, the deficit had reached 52.6% of that year's target.\n\nThe fiscal deficit is the gap between what the government spends and what it earns (taxes and other income). It fills that gap by borrowing.\n\n| April–October 2026 | Amount | Share of full-year Budget estimate |\n| --- | --- | --- |\n| Fiscal deficit | ₹9.54 lakh crore | 56.3% (52.6% a year ago) |\n| Total receipts | ₹19.51 lakh crore | 53.4% (51.5% a year ago) |\n| Revenue receipts | ₹18.68 lakh crore | 52.9% |\n| Net tax revenue | – | 47.3% (44.9% a year ago) |\n| Non-tax revenue | – | 76.7% (83.9% a year ago) |\n| Total expenditure | ₹29.05 lakh crore | 54.3% |\n| Revenue expenditure | ₹22 lakh crore | 53.3% |\n\n## Reading the numbers\n- **Seven of twelve months are over (58%)**, and the deficit has used 56.3% of the yearly target, so the government is roughly on track but has less room than at this time last year.\n- **Tax income is ahead of last year's pace** (47.3% of target collected vs 44.9%).\n- **Non-tax income** (such as dividends from RBI and public companies) is a smaller share than last year: 76.7% vs 83.9%.\n- About **₹7.42 lakh crore** of the yearly target is left for November–March.\n\n## What it means for you\n- **Loans:** the government borrows to cover the deficit. Heavy borrowing competes with businesses and households for money, which can keep interest rates higher. Use the EMI calculator to see how rate changes affect your loan.\n- **Taxes and spending:** steady tax collection means the government can keep paying for roads, subsidies and schemes without extra borrowing.\n- **RBI's decision on Friday, 4 December** will look at growth, inflation and government finances together.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "PTI via Business Standard: April-October fiscal deficit at 56.3% of 2026/27 target",
+      "url": "https://www.business-standard.com/economy/news/india-s-april-october-fiscal-deficit-at-56-3-of-2026-27-target-govt-data-126113000773_1.html"
+     },
+     {
+      "name": "IANS via NationPress: Fiscal deficit hits ₹9.54 lakh crore",
+      "url": "https://www.nationpress.com/business/fiscal-deficit-at-indian-rupee954-lakh-crore-in-7-months"
+     },
+     {
+      "name": "Controller General of Accounts – Union Government Accounts",
+      "url": "https://cga.nic.in/"
+     }
+    ]
+   }
+  }
+ ]
 }

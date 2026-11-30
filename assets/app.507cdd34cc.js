@@ -59,7 +59,7 @@ const AS_OF = "19 Nov 2026";
 const SMALL = { // Govt small savings, Oct–Dec 2026 (Q3 FY 2026-27) – unchanged
   ppf: 7.1, ssy: 8.2, scss: 8.2, nsc: 7.7, kvp: 7.5, mis: 7.4, sb: 4.0, rd: 6.7, td1: 6.9, td2: 7.0, td3: 7.1, td5: 7.5, epf: 8.25
 };
-const REPO = { rate: 5.50, chg: +0.25, date: ["7 Oct 2026", "7 अक्टूबर 2026"], next: "2026-12-04", nextL: ["2–4 Dec 2026", "2–4 दिसंबर 2026"] };
+const REPO = { rate: 5.50, chg: +0.25, date: ["7 Oct 2026", "7 अक्टूबर 2026"], next: "2026-12-04", at: "2026-12-04T10:00", nextL: ["2–4 Dec 2026", "2–4 दिसंबर 2026"] };
 /* Bank FD rates for deposits below ₹3 crore, read from each bank's own website on 19 Nov 2026.
    r = general, sr = senior citizen, for a deposit of exactly 1, 2, 3 and 5 years (the bank's bucket that contains that term).
    null = not published clearly on the page we checked, so not shown. */
@@ -926,19 +926,19 @@ const PERSONAS = {
    by .github/workflows/pulse-update.yml into /data/pulse.json (EIA + ECB, both free to reuse);
    this embedded copy is the fallback if that file can't be loaded. */
 const PULSE = {
-  asof: "29 Nov 2026",
+  asof: "30 Nov 2026",
   gold: {
-    d: "2026-11-27", v: 126299, prev: { d: "2026-11-20", v: 123584 }, m1: { d: "2026-10-27", v: 141082 }, y1: { d: "2025-11-07", v: 120231 },
+    d: "2026-11-30", v: 125292, prev: { d: "2026-11-27", v: 126299 }, m1: { d: "2026-10-30", v: 140891 }, pur: { "916": 114767, "750": 93969 }, y1: { d: "2025-11-07", v: 120231 },
     peak: { d: "2026-01-30", v: 180986 },
     src: ["India Bullion and Jewellers Association (IBJA), ibjarates.com – 999 rate, excl. 3% GST & making charges", "इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन (IBJA), ibjarates.com – 999 भाव, 3% GST और मेकिंग चार्ज अलग"],
     // IBJA 999 AM rate, ₹ per 10 g (selected days published by IBJA; see sources)
-    hist: [["2025-11-07", 120231], ["2026-04-13", 150081], ["2026-04-15", 152949], ["2026-04-22", 152250], ["2026-05-15", 158159], ["2026-05-21", 158947], ["2026-05-25", 158622], ["2026-05-29", 157043], ["2026-06-24", 143890], ["2026-06-29", 141911], ["2026-08-06", 148361], ["2026-08-07", 149020], ["2026-10-27", 141082], ["2026-10-30", 140891], ["2026-11-02", 137772], ["2026-11-03", 138118], ["2026-11-04", 141062], ["2026-11-05", 143950], ["2026-11-06", 141023], ["2026-11-11", 140805], ["2026-11-12", 138294], ["2026-11-13", 135884], ["2026-11-16", 134380], ["2026-11-17", 134418], ["2026-11-18", 131505], ["2026-11-19", 129985], ["2026-11-20", 123584], ["2026-11-27", 126299]]
+    hist: [["2025-11-07", 120231], ["2026-04-13", 150081], ["2026-04-15", 152949], ["2026-04-22", 152250], ["2026-05-15", 158159], ["2026-05-21", 158947], ["2026-05-25", 158622], ["2026-05-29", 157043], ["2026-06-24", 143890], ["2026-06-29", 141911], ["2026-08-06", 148361], ["2026-08-07", 149020], ["2026-10-27", 141082], ["2026-10-30", 140891], ["2026-11-02", 137772], ["2026-11-03", 138118], ["2026-11-04", 141062], ["2026-11-05", 143950], ["2026-11-06", 141023], ["2026-11-11", 140805], ["2026-11-12", 138294], ["2026-11-13", 135884], ["2026-11-16", 134380], ["2026-11-17", 134418], ["2026-11-18", 131505], ["2026-11-19", 129985], ["2026-11-20", 123584], ["2026-11-27", 126299], ["2026-11-30", 125292]]
   },
   silver: {
-    d: "2026-11-27", v: 154300, prev: { d: "2026-11-20", v: 150650 }, m1: { d: "2026-10-27", v: 192037 }, y1: { d: "2025-11-07", v: 148010 },
+    d: "2026-11-30", v: 153850, prev: { d: "2026-11-27", v: 154300 }, m1: { d: "2026-10-27", v: 192037 }, y1: { d: "2025-11-07", v: 148010 },
     peak: { d: "2026-01-29", v: 379988 },
     src: ["India Bullion and Jewellers Association (IBJA), ibjarates.com – 999 rate, excl. 3% GST", "इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन (IBJA), ibjarates.com – 999 भाव, 3% GST अलग"],
-    hist: [["2025-11-07", 148010], ["2026-04-13", 237181], ["2026-04-15", 250855], ["2026-04-22", 249677], ["2026-04-23", 243937], ["2026-05-15", 267500], ["2026-05-18", 266778], ["2026-05-21", 265808], ["2026-05-25", 269754], ["2026-05-29", 263966], ["2026-06-24", 226689], ["2026-06-29", 221600], ["2026-08-06", 225493], ["2026-08-07", 229950], ["2026-10-26", 195050], ["2026-10-27", 192037], ["2026-11-03", 177300], ["2026-11-04", 184200], ["2026-11-05", 187882], ["2026-11-06", 181863], ["2026-11-11", 186495], ["2026-11-12", 181999], ["2026-11-13", 177500], ["2026-11-17", 168950], ["2026-11-18", 164506], ["2026-11-19", 161575], ["2026-11-20", 150650], ["2026-11-27", 154300]]
+    hist: [["2025-11-07", 148010], ["2026-04-13", 237181], ["2026-04-15", 250855], ["2026-04-22", 249677], ["2026-04-23", 243937], ["2026-05-15", 267500], ["2026-05-18", 266778], ["2026-05-21", 265808], ["2026-05-25", 269754], ["2026-05-29", 263966], ["2026-06-24", 226689], ["2026-06-29", 221600], ["2026-08-06", 225493], ["2026-08-07", 229950], ["2026-10-26", 195050], ["2026-10-27", 192037], ["2026-11-03", 177300], ["2026-11-04", 184200], ["2026-11-05", 187882], ["2026-11-06", 181863], ["2026-11-11", 186495], ["2026-11-12", 181999], ["2026-11-13", 177500], ["2026-11-17", 168950], ["2026-11-18", 164506], ["2026-11-19", 161575], ["2026-11-20", 150650], ["2026-11-27", 154300], ["2026-11-30", 153850]]
   },
   // City retail snapshot (₹; gold per 10 g, silver per kg). Retail rates differ from IBJA by local premiums and costs.
   cities: {
@@ -1008,19 +1008,19 @@ const PAST = {
   ]
 };
 
-/* What's coming up. [date, title, area, impact(1-3), what to watch] — "exp" = expected date, not yet officially confirmed */
+/* What's coming up. [date ("YYYY-MM-DD", or "YYYY-MM-DDTHH:MM" = exact India time; T23:59 = deadline), title, area, impact(1-3), what to watch] — "exp" = expected date, not yet officially confirmed */
 const EVENTS = [
   ["2026-11-29", ["OPEC+ ministerial meeting (2027 output)", "OPEC+ मंत्री स्तरीय बैठक (2027 उत्पादन)"], "crude", 3, ["More oil allowed = lower petrol pressure and a stronger rupee; cuts do the opposite.", "ज़्यादा उत्पादन = पेट्रोल पर कम दबाव, रुपया मज़बूत; कटौती उल्टा असर।"]],
-  ["2026-11-30", ["India GDP, July–Sept quarter (MoSPI)", "भारत GDP, जुलाई–सितंबर तिमाही (MoSPI)"], "rates", 2, ["Estimates range 7.2–7.8%. Strong growth gives RBI room to keep rates high.", "अनुमान 7.2–7.8%। तेज़ ग्रोथ से RBI ऊँची दरें रख सकता है।"]],
-  ["2026-12-04", ["RBI policy decision (2–4 Dec)", "RBI नीति फ़ैसला (2–4 दिसंबर)"], "rates", 3, ["Repo is 5.50% and inflation is 6.09%. A hike would raise floating-rate EMIs; FD rates could rise too.", "रेपो 5.50%, महँगाई 6.09%। बढ़ोतरी से फ़्लोटिंग EMI बढ़ेगी; FD दरें भी बढ़ सकती हैं।"], "repo"],
-  ["2026-12-09", ["US Federal Reserve decision (8–9 Dec; ~00:30 IST 10 Dec)", "अमेरिकी फ़ेड फ़ैसला (8–9 दिसंबर; भारत में ~10 दिसंबर 00:30)"], "gold", 3, ["Markets expect a hike from 3.50–3.75%. A hike usually lifts the dollar and weighs on gold, silver and the rupee.", "बाज़ार 3.50–3.75% से बढ़ोतरी मान रहा है। इससे आम तौर पर डॉलर मज़बूत, सोना-चाँदी और रुपया कमज़ोर।"], "gold"],
-  ["2026-12-14", ["India retail inflation for November", "नवंबर की खुदरा महँगाई"], "rates", 2, ["If it stays above 6%, more RBI hikes become likely.", "6% से ऊपर रही तो RBI की और बढ़ोतरी की संभावना।"]],
-  ["2026-12-15", ["Advance tax: 3rd instalment (75%)", "एडवांस टैक्स: तीसरी किस्त (75%)"], "tax", 2, ["Pay by today to avoid interest under sections 234B/234C.", "234B/234C का ब्याज बचाने को आज तक भरें।"], "advtax"],
-  ["2026-12-31", ["Last day for belated ITR (FY 2025-26)", "देर से ITR की आख़िरी तारीख़ (FY 2025-26)"], "tax", 2, ["Late fee applies; after today you can't file normally.", "लेट फ़ीस लगती है; इसके बाद सामान्य तरीक़े से नहीं भर पाएँगे।"], "itr"],
+  ["2026-11-30T16:00", ["India GDP, July–Sept quarter (MoSPI)", "भारत GDP, जुलाई–सितंबर तिमाही (MoSPI)"], "rates", 2, ["Estimates range 7.2–7.8%. Strong growth gives RBI room to keep rates high.", "अनुमान 7.2–7.8%। तेज़ ग्रोथ से RBI ऊँची दरें रख सकता है।"]],
+  ["2026-12-04T10:00", ["RBI policy decision (2–4 Dec)", "RBI नीति फ़ैसला (2–4 दिसंबर)"], "rates", 3, ["Repo is 5.50% and inflation is 6.09%. A hike would raise floating-rate EMIs; FD rates could rise too.", "रेपो 5.50%, महँगाई 6.09%। बढ़ोतरी से फ़्लोटिंग EMI बढ़ेगी; FD दरें भी बढ़ सकती हैं।"], "repo"],
+  ["2026-12-10T00:30", ["US Federal Reserve decision (8–9 Dec; ~00:30 IST 10 Dec)", "अमेरिकी फ़ेड फ़ैसला (8–9 दिसंबर; भारत में ~10 दिसंबर 00:30)"], "gold", 3, ["Markets expect a hike from 3.50–3.75%. A hike usually lifts the dollar and weighs on gold, silver and the rupee.", "बाज़ार 3.50–3.75% से बढ़ोतरी मान रहा है। इससे आम तौर पर डॉलर मज़बूत, सोना-चाँदी और रुपया कमज़ोर।"], "gold"],
+  ["2026-12-14T16:00", ["India retail inflation for November", "नवंबर की खुदरा महँगाई"], "rates", 2, ["If it stays above 6%, more RBI hikes become likely.", "6% से ऊपर रही तो RBI की और बढ़ोतरी की संभावना।"]],
+  ["2026-12-15T23:59", ["Advance tax: 3rd instalment (75%)", "एडवांस टैक्स: तीसरी किस्त (75%)"], "tax", 2, ["Pay by today to avoid interest under sections 234B/234C.", "234B/234C का ब्याज बचाने को आज तक भरें।"], "advtax"],
+  ["2026-12-31T23:59", ["Last day for belated ITR (FY 2025-26)", "देर से ITR की आख़िरी तारीख़ (FY 2025-26)"], "tax", 2, ["Late fee applies; after today you can't file normally.", "लेट फ़ीस लगती है; इसके बाद सामान्य तरीक़े से नहीं भर पाएँगे।"], "itr"],
   ["2026-12-31", ["Small-savings rates for Jan–Mar announced (expected)", "जनवरी–मार्च की छोटी बचत दरें घोषित (अपेक्षित)"], "rates", 2, ["PPF, SSY, SCSS, NSC rates for the next quarter; with rates rising, a hike is possible.", "अगली तिमाही की PPF, SSY, SCSS, NSC दरें; दरें बढ़ रही हैं, बढ़ोतरी संभव।"], "ppf", 1],
-  ["2027-02-01", ["Union Budget 2027-28 (expected, by convention)", "केंद्रीय बजट 2027-28 (अपेक्षित, परंपरा अनुसार)"], "tax", 3, ["Watch income-tax slabs and the 15% gold/silver import duty.", "इनकम टैक्स स्लैब और सोना-चाँदी पर 15% आयात शुल्क देखें।"], "regime", 1],
-  ["2027-03-15", ["Advance tax: final instalment (100%)", "एडवांस टैक्स: अंतिम किस्त (100%)"], "tax", 2, ["Last instalment for Tax Year 2026-27.", "टैक्स ईयर 2026-27 की आख़िरी किस्त।"], "advtax"],
-  ["2027-03-31", ["Financial year ends: last day for old-regime tax-saving", "वित्त वर्ष समाप्त: पुराने रिजीम की टैक्स बचत का आख़िरी दिन"], "tax", 2, ["Last day to invest under 80C/80D if you use the old regime.", "पुराना रिजीम चुनते हैं तो 80C/80D निवेश का आख़िरी दिन।"], "regime"]
+  ["2027-02-01T11:00", ["Union Budget 2027-28 (expected, by convention)", "केंद्रीय बजट 2027-28 (अपेक्षित, परंपरा अनुसार)"], "tax", 3, ["Watch income-tax slabs and the 15% gold/silver import duty.", "इनकम टैक्स स्लैब और सोना-चाँदी पर 15% आयात शुल्क देखें।"], "regime", 1],
+  ["2027-03-15T23:59", ["Advance tax: final instalment (100%)", "एडवांस टैक्स: अंतिम किस्त (100%)"], "tax", 2, ["Last instalment for Tax Year 2026-27.", "टैक्स ईयर 2026-27 की आख़िरी किस्त।"], "advtax"],
+  ["2027-03-31T23:59", ["Financial year ends: last day for old-regime tax-saving", "वित्त वर्ष समाप्त: पुराने रिजीम की टैक्स बचत का आख़िरी दिन"], "tax", 2, ["Last day to invest under 80C/80D if you use the old regime.", "पुराना रिजीम चुनते हैं तो 80C/80D निवेश का आख़िरी दिन।"], "regime"]
 ];
 
 const PSRC = {
@@ -1046,7 +1046,7 @@ const SEC = {
     means: [
       ["💍", ["Buying jewellery", "गहने ख़रीदना"], ["The rate is about 30% below January's record. On top of the rate you pay 3% GST and the jeweller's making charges, and city prices differ a little.", "भाव जनवरी के रिकॉर्ड से लगभग 30% नीचे है। भाव के ऊपर 3% GST और ज्वेलर का मेकिंग चार्ज लगता है, और शहरों में थोड़ा फ़र्क़ होता है।"], "gold"],
       ["🏦", ["Gold loan", "गोल्ड लोन"], ["Lenders lend a share of your gold's value. A lower price means a smaller loan on the same jewellery, and some lenders ask for extra gold or part-payment.", "लेंडर सोने की क़ीमत का एक हिस्सा उधार देते हैं। कम भाव = उन्हीं गहनों पर कम लोन, और कुछ लेंडर अतिरिक्त सोना या आंशिक भुगतान माँगते हैं।"], "goldloan"],
-      ["📜", ["Sovereign Gold Bonds & gold funds", "सॉवरेन गोल्ड बॉन्ड और गोल्ड फ़ंड"], ["Their value follows the IBJA price. It fell about 10% in the last month but is still about 5% above a year ago.", "इनकी क़ीमत IBJA भाव के साथ चलती है। पिछले महीने लगभग 10% गिरी, पर साल भर पहले से अब भी लगभग 5% ऊपर।"], "gold"],
+      ["📜", ["Sovereign Gold Bonds & gold funds", "सॉवरेन गोल्ड बॉन्ड और गोल्ड फ़ंड"], ["Their value follows the IBJA price. It fell about 11% in the last month but is still about 4% above a year ago.", "इनकी क़ीमत IBJA भाव के साथ चलती है। पिछले महीने लगभग 11% गिरी, पर साल भर पहले से अब भी लगभग 4% ऊपर।"], "gold"],
       ["⚡", ["Big daily swings", "रोज़ के बड़े उतार-चढ़ाव"], ["In November the rate moved ₹2,000–6,400 per 10 g in a single day. Check the rate on the day you buy or sell.", "नवंबर में भाव एक दिन में ₹2,000–6,400 प्रति 10 ग्राम तक बदला। ख़रीदने या बेचने के दिन भाव ज़रूर देखें।"]]
     ],
     tools: ["gold", "goldloan", "inflation", "lumpsum"]
@@ -1172,9 +1172,43 @@ const chainBlock = steps => `<div class="chain">${steps.map((s, i) => `<div clas
 const pastCard = ([d, h, dir, w, ap]) => `<div class="pcard ${dir > 0 ? "up" : dir < 0 ? "dn" : "fl"}"><div class="pd">${pdate(d, ap)} <b>${arrow(dir > 0 ? "up" : dir < 0 ? "dn" : "fl")}</b></div><b>${T(h)}</b><p>${T(w)}</p></div>`;
 const reel = items => `<div class="reel" aria-label="${T(["What happened", "क्या हुआ"])}"><div class="reel-track">${items.map(pastCard).join("")}${items.map(pastCard).join("")}</div></div>`;
 const timeline = items => `<ol class="tline">${items.map(([d, h, dir, w, ap]) => `<li class="${dir > 0 ? "up" : dir < 0 ? "dn" : "fl"}"><time>${pdate(d, ap)}</time><b>${T(h)}</b><p>${T(w)}</p></li>`).join("")}</ol>`;
-function eventRow(e) { const [d, t, area, imp, w, tool, exp] = e; const n = daysTo(d); const sec = AREA_SEC[area];
-  return `<div class="ev"><div class="ev-date"><b>${new Date(d + "T00:00:00").getDate()}</b><span>${new Date(d + "T00:00:00").toLocaleDateString(LANG === "hi" ? "hi-IN" : "en-IN", { month: "short" })}</span></div><div class="ev-body"><div class="ev-tags"><span class="tagc ${area}">${T(AREA[area])}</span><span class="imp">${"●".repeat(imp)}${"○".repeat(3 - imp)}</span>${exp ? `<span class="exp">${T(["date not yet confirmed", "तारीख़ अभी पक्की नहीं"])}</span>` : ""}</div><b>${T(t)}</b><p>${T(w)}</p>${tool && TOOL[tool] ? `<a class="ev-link" href="#t-${tool}">${TOOL[tool].ic} ${T(TOOL[tool].n)} →</a>` : sec ? `<a class="ev-link" href="#${sec}">${T(["Read more", "और पढ़ें"])} →</a>` : ""}</div><div class="ev-cd">${n === 0 ? `<b class="now">${u("today")}</b>` : `<b>${n}</b><span>${T(["days", "दिन"])}</span>`}</div></div>`; }
-const upcoming = (filter, n = 99) => EVENTS.filter(e => daysTo(e[0]) >= 0 && (!filter || filter.includes(e[2]))).slice(0, n);
+function eventRow(e) { const [d, t, area, imp, w, tool, exp] = e; const sec = AREA_SEC[area];
+  return `<div class="ev"><div class="ev-date"><b>${new Date(evAt(d)).toLocaleDateString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric" })}</b><span>${new Date(evAt(d)).toLocaleDateString(LANG === "hi" ? "hi-IN" : "en-IN", { timeZone: "Asia/Kolkata", month: "short" })}</span></div><div class="ev-body"><div class="ev-tags"><span class="tagc ${area}">${T(AREA[area])}</span><span class="imp">${"●".repeat(imp)}${"○".repeat(3 - imp)}</span>${exp ? `<span class="exp">${T(["date not yet confirmed", "तारीख़ अभी पक्की नहीं"])}</span>` : ""}</div><b>${T(t)}</b><div class="ev-when">🕒 ${whenLine(d)}</div><p>${T(w)}</p>${tool && TOOL[tool] ? `<a class="ev-link" href="#t-${tool}">${TOOL[tool].ic} ${T(TOOL[tool].n)} →</a>` : sec ? `<a class="ev-link" href="#${sec}">${T(["Read more", "और पढ़ें"])} →</a>` : ""}</div><div class="ev-cd" data-cd="${d}">${cdInner(d)}</div></div>`; }
+/* ---- event times (India time) + live countdowns ---- */
+const evDay = d => d.slice(0, 10);
+const evTimed = d => d.length > 10;
+const evAt = d => Date.parse(evTimed(d) ? d + ":00+05:30" : d + "T00:00:00+05:30");   // the moment it happens (untimed: start of the day in India)
+const evEnd = d => Date.parse(evDay(d) + "T23:59:59+05:30");                             // stays listed until the day ends in India
+const BOT = typeof navigator !== "undefined" && navigator.webdriver;                      // prerender: no "your time", no ticking
+const fmtWhen = (ms, tz, time) => new Date(ms).toLocaleString(LANG === "hi" ? "hi-IN" : "en-IN", { timeZone: tz, weekday: "short", day: "numeric", month: "short", ...(time ? { hour: "numeric", minute: "2-digit", hour12: true } : {}) });
+const notIndia = ms => !BOT && new Date(ms).getTimezoneOffset() !== -330;
+function whenLine(d) {
+  const at = evAt(d);
+  if (!evTimed(d)) return `${fmtWhen(at, "Asia/Kolkata")} · ${T(["time not announced", "समय घोषित नहीं"])}`;
+  return `${fmtWhen(at, "Asia/Kolkata", 1)} IST${notIndia(at) ? ` <span class="ev-local">(${fmtWhen(at, undefined, 1)} ${T(["your time", "आपका समय"])})</span>` : ""}`;
+}
+/* countdown parts for an event: [big, small, state] */
+function cdParts(d, now = Date.now()) {
+  const at = evAt(d), ms = at - now, U2 = LANG === "hi" ? ["दि", "घं", "मि", "से"] : ["d", "h", "m", "s"];
+  if (ms <= 0) return evTimed(d) ? ["✓", T(["happened today", "आज हुआ"]), "done"] : [T(["Today", "आज"]), T(["time not announced", "समय घोषित नहीं"]), "now"];
+  if (ms > 7 * 864e5 || BOT) { const n = Math.ceil((at - now) / 864e5); return [String(n), T(["days", "दिन"]), "far"]; }
+  const s = Math.floor(ms / 1000), dd = Math.floor(s / 86400), hh = Math.floor(s % 86400 / 3600), mm = Math.floor(s % 3600 / 60), ss = s % 60, p = x => String(x).padStart(2, "0");
+  return dd ? [`${dd}${U2[0]} ${hh}${U2[1]}`, `${p(mm)}${U2[2]} ${p(ss)}${U2[3]}`, "live"] : hh ? [`${hh}${U2[1]} ${p(mm)}${U2[2]}`, `${p(ss)}${U2[3]}`, "live"] : [`${mm}${U2[2]} ${p(ss)}${U2[3]}`, T(["to go", "बाक़ी"]), "live"];
+}
+const cdInner = d => { const [b, s, st] = cdParts(d); return `<b class="${st === "now" || st === "done" ? "now" : ""}">${b}</b><span>${s}</span>`; };
+const cdInline = d => { const [b, s, st] = cdParts(d); return st === "live" ? `${b} ${s}` : st === "far" ? `${T(["in", ""])} ${b} ${s}`.trim() : `${b} ${s}`; };
+function tickCountdowns() { document.querySelectorAll("[data-cd]").forEach(el => { const d = el.dataset.cd, html = el.dataset.mode === "inline" ? cdInline(d) : cdInner(d); if (el.innerHTML !== html) el.innerHTML = html; }); }
+if (typeof window !== "undefined" && !BOT) setInterval(tickCountdowns, 1000);
+const upcoming = (filter, n = 99) => EVENTS.filter(e => evEnd(e[0]) >= Date.now() && (!filter || filter.includes(e[2]))).slice(0, n);
+/* RBI repo rate box – on the home page and the Compare rates page */
+function repoBox(glass) {
+  const at = evAt(REPO.at), ms = at - Date.now(), c = REPO.chg, cls = c > 0 ? "u" : c < 0 ? "d" : "";
+  const chg = c ? `${c > 0 ? "▲" : "▼"}${Math.abs(c).toFixed(2)}` : T(["unchanged", "अपरिवर्तित"]);
+  const next = ms > 0
+    ? `${T(["Next decision: ", "अगला फ़ैसला: "])}<b>${whenLine(REPO.at)}</b>${ms <= 7 * 864e5 ? `<div class="repo-cd">⏳ ${T(["Decision in", "फ़ैसले में"])} <b data-cd="${REPO.at}" data-mode="inline">${cdInline(REPO.at)}</b></div>` : ""}`
+    : `${T(["RBI announced its decision on ", "RBI ने फ़ैसला सुनाया: "])}${fmtWhen(at, "Asia/Kolkata")}. ${T(["We're updating this box with the result.", "नतीजे के साथ यह बॉक्स अपडेट हो रहा है।"])}`;
+  return `<div class="card ${glass ? "glass " : ""}repo-box"><div><div class="meta">${u("repo_l")}</div><div class="repo-v">${pct(REPO.rate)} <span class="chg ${cls}">${chg}</span></div></div><div class="repo-t">${T([c > 0 ? "Raised on " : c < 0 ? "Cut on " : "Last changed ", c > 0 ? "बढ़ाया " : c < 0 ? "घटाया " : "पिछला बदलाव "])}${T(REPO.date)}. ${next} <a href="#t-repo" class="repo-l">${T(["See your EMI change →", "अपनी EMI का बदलाव देखें →"])}</a></div><span class="badge ok">${u("official")}</span></div>`;
+}
 const srcList = k => `<div class="src"><b>${T(["Sources", "स्रोत"])}:</b> ${PSRC[k].map(([l, h]) => `<a href="${h}" target="_blank" rel="noopener">${l}</a>`).join(" · ")}<br>${T(["Prices are benchmark/reference rates with the date shown, not live trading prices. Information only, not investment advice.", "भाव दिखाई गई तारीख़ के बेंचमार्क/संदर्भ भाव हैं, लाइव ट्रेडिंग भाव नहीं। केवल जानकारी, निवेश सलाह नहीं।"])}</div>`;
 const fmtRs = (v, short) => short ? (v >= 1e5 ? "₹" + (v / 1e5).toFixed(2) + "L" : "₹" + num(v)) : inr(v);
 const fmtUsd = (v, short) => "$" + (+v).toFixed(short ? 0 : 2);
@@ -1254,12 +1288,12 @@ function secPage(k) {
 let calFilter = "all";
 PULSE_PAGES.calendar = () => {
   const list = upcoming(calFilter === "all" ? null : [calFilter]);
-  const byM = {}; list.forEach(e => { const m = new Date(e[0] + "T00:00:00").toLocaleDateString(LANG === "hi" ? "hi-IN" : "en-IN", { month: "long", year: "numeric" }); (byM[m] = byM[m] || []).push(e); });
+  const byM = {}; list.forEach(e => { const m = new Date(evAt(e[0])).toLocaleDateString(LANG === "hi" ? "hi-IN" : "en-IN", { timeZone: "Asia/Kolkata", month: "long", year: "numeric" }); (byM[m] = byM[m] || []).push(e); });
   return `<section class="phero"><div class="wrap">${crumbs([[null, ["Money calendar", "पैसे का कैलेंडर"]]])}<h1 class="pt"><span class="pic">🗓️</span> ${T(["Money calendar", "पैसे का कैलेंडर"])}</h1><p class="lead">${T(["Upcoming events that can move gold, oil, the rupee, interest rates and your taxes – with what to watch for each.", "आने वाली घटनाएँ जो सोना, तेल, रुपया, ब्याज दरें और आपका टैक्स हिला सकती हैं – हर एक में क्या देखें।"])}</p>
   <div class="chips" id="calchips">${[["all", ["All", "सब"]], ...Object.entries(AREA)].map(([k, l]) => `<button class="chip ${calFilter === k ? "on" : ""}" data-k="${k}">${T(l)}</button>`).join("")}</div></div></section>
   <div class="wrap" style="margin-top:18px"><h2 class="st" style="margin-top:0">📌 ${T(["This week's key dates (our Monday post)", "इस हफ़्ते की ज़रूरी तारीख़ें (हमारी सोमवार पोस्ट)"])}</h2>${pubSlot("kind=calendar&limit=1", ["Our Monday 'this week' post appears here.", "हमारी सोमवार की 'इस हफ़्ते' पोस्ट यहाँ दिखेगी।"])}</div>
   <div class="wrap page" style="padding-top:16px">${Object.entries(byM).map(([m, es]) => `<h2 class="st">${m}</h2><div class="evs">${es.map(eventRow).join("")}</div>`).join("") || `<p class="lead">${T(["Nothing scheduled in this area right now.", "इस श्रेणी में अभी कुछ तय नहीं।"])}</p>`}
-  <p class="meta" style="margin-top:24px">${T(["●●● = big impact. Dates marked 'not yet confirmed' follow the usual pattern and may change. Times are India time.", "●●● = बड़ा असर। 'अभी पक्की नहीं' वाली तारीख़ें सामान्य पैटर्न पर हैं और बदल सकती हैं। समय भारतीय समय है।"])}</p></div>`;
+  <p class="meta" style="margin-top:24px">${T(["●●● = big impact. Dates marked 'not yet confirmed' follow the usual pattern and may change. Times are India time (IST); outside India, your own time is shown in brackets.", "●●● = बड़ा असर। 'अभी पक्की नहीं' वाली तारीख़ें सामान्य पैटर्न पर हैं और बदल सकती हैं। समय भारतीय समय (IST) है; भारत के बाहर आपका अपना समय कोष्ठक में दिखता है।"])}</p></div>`;
 };
 PULSE_PAGES.calendar.after = () => document.querySelectorAll("#calchips .chip").forEach(b => b.onclick = () => { calFilter = b.dataset.k; route(true); });
 
@@ -1274,6 +1308,7 @@ PULSE_PAGES.home = () => {
     <p class="sub">${T(["Gold, silver, oil, the rupee and interest rates – today's number, what changed, why it happened, and what it means for your pocket. Plus 50+ free calculators.", "सोना, चाँदी, तेल, रुपया और ब्याज दरें – आज का भाव, क्या बदला, क्यों बदला, और आपकी जेब पर असर। साथ में 50+ मुफ़्त कैलकुलेटर।"])}</p>
     <div class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="hq" autocomplete="off" placeholder="${u("sph")}" aria-label="${u("search")}"><div class="results" id="hres"></div></div>
     <div class="tiles">${tiles.map(([k, ic, l, v, d, sp, unit]) => `<a class="tile t-${k}" href="#${k}"><div class="t-l">${ic} ${T(l)}</div><div class="t-v">${v}<small>${T(unit)}</small></div><div class="t-c ${d ? d.cls : ""}">${d ? arrow(d.arr || d.cls) + " " + d.txt : ""}</div>${spark(sp, 160, 40)}</a>`).join("")}</div>
+    ${repoBox(true)}
   </div></section>
   <div class="wrap page" style="padding-top:26px">
     <div class="term">
@@ -1911,9 +1946,20 @@ async function subscribe(e, f) {
   if (!em || !em.value) return false;
   b && (b.disabled = true);
   try {
-    const r = await fetch("/api/subscribe", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: em.value.trim() }) });
-    const d = await r.json().catch(() => ({}));
-    if (r.ok && d.ok) { toast(u("nl_ok")); f.reset(); } else toast(u("nl_err"));
+    // Send straight from the visitor's browser to Kit (Kit quarantines sign-ups sent from servers).
+    let d = null;
+    try {
+      const fd = new FormData(); fd.append("email_address", em.value.trim());
+      const r = await fetch("https://app.kit.com/forms/10259591/subscriptions", { method: "POST", body: fd, headers: { accept: "application/json" } });
+      d = await r.json();
+    } catch (x) { d = null; }
+    if (d && d.status === "success") { toast(u("nl_ok")); f.reset(); }
+    else if (d && d.status === "quarantined" && d.url) { toast(u("nl_ok")); f.reset(); window.open(d.url, "_blank", "noopener"); }
+    else {
+      const r = await fetch("/api/subscribe", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: em.value.trim() }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.ok) { toast(u("nl_ok")); f.reset(); if (j.guard) window.open(j.guard, "_blank", "noopener"); } else toast(u("nl_err"));
+    }
   } catch (err) { toast(u("nl_err")); }
   b && (b.disabled = false);
   return false;
@@ -2014,7 +2060,7 @@ PAGES.rates = () => {
   const sb = BANKS.filter(b => b.sb != null);
   const smallRows = [["PPF", SMALL.ppf, ["15 years, tax-free", "15 साल, टैक्स-फ़्री"], "ppf"], ["Sukanya Samriddhi", SMALL.ssy, ["Girl child, tax-free", "बेटी, टैक्स-फ़्री"], "ssy"], ["SCSS", SMALL.scss, ["60+, quarterly payout", "60+, तिमाही भुगतान"], "scss"], ["NSC", SMALL.nsc, ["5 years", "5 साल"], "nsc"], ["Kisan Vikas Patra", SMALL.kvp, ["Doubles in 115 months", "115 महीने में दोगुना"], "kvp"], ["PO Monthly Income", SMALL.mis, ["Monthly payout, 5 years", "मासिक भुगतान, 5 साल"], "mis"], ["PO Time Deposit 1/2/3/5 yr", SMALL.td1 + " / " + SMALL.td2 + " / " + SMALL.td3 + " / " + SMALL.td5, ["Like a bank FD", "बैंक FD जैसा"], "fd"], ["PO RD (5 yr)", SMALL.rd, ["Monthly saving", "मासिक बचत"], "rd"], ["PO Savings", SMALL.sb, ["", ""], "savings"], ["EPF", SMALL.epf, ["FY 2025-26 declared rate", "FY 2025-26 घोषित दर"], "epf"]];
   return `<div class="wrap page">${crumbs([[null, U.m_rates]])}<h1 class="pt">${u("rates_h")}</h1><p class="lead">${u("rates_lead")}</p>
-  <div class="card" style="margin-top:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap"><div><div class="meta">${u("repo_l")}</div><div style="font-size:30px;font-weight:800">${pct(REPO.rate)} <span class="chg u">▲0.25</span></div></div><div style="flex:1;min-width:220px">${T(["Raised on ", "बढ़ाया "])}${T(REPO.date)}. ${T(["Next decision: ", "अगला फ़ैसला: "])}${T(REPO.nextL)}. <a href="#t-repo" style="color:var(--teal);font-weight:700">${T(["See your EMI change →", "अपनी EMI का बदलाव देखें →"])}</a></div><span class="badge ok">${u("official")}</span></div>
+  ${repoBox(false)}
   <div class="two" style="margin-top:22px">
    <div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline"><h3>${u("fdrates")}</h3><span class="badge ok">${u("samplebadge")}</span></div>
     <div class="ctrls">${seg("ten", [[1, ["1 yr", "1 साल"]], [2, ["2 yr", "2 साल"]], [3, ["3 yr", "3 साल"]], [5, ["5 yr", "5 साल"]]])}${seg("who", [["g", U.gen], ["s", U.senior]])}${seg("type", [["all", U.allb], ["sfb", TYPEL.sfb], ["psb", TYPEL.psb], ["pvt", TYPEL.pvt]])}</div>
