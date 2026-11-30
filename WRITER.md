@@ -64,11 +64,12 @@ Week in markets (Friday close vs previous Friday): same rows as `close`, templat
 ### `poll` — Wednesday
 One X poll draft (no image): a neutral question about money habits or opinions (never "should you buy X"). Put the question in `parts[0]` and the 2–4 options in `poll: ["…", "…"]`. Set `"showOnWeb": false` and no `web`.
 
-### `news` — every hour, 3:25 am–5:25 pm Irish time
-Check for **important new** stories since the last run (look at `_q/covered.json`):
+### `news` — every 4 hours: 3:25, 7:25, 11:25, 15:25 Irish time (≈ 8:55 am, 12:55, 4:55 pm, 8:55 pm India)
+Collect **all important new** stories from the last 4 hours, since the last run (look at `_q/covered.json`):
 RBI announcements, government decisions (duty, tax, GST, small savings, fuel), new bank rules or charges, big scam alerts, gold/silver/oil/rupee moves with a clear cause, Nifty/Sensex moving ≥1.5% intraday.
-**Official economic data releases always count** (cover them within the hour, from the official source – MoSPI, RBI, Commerce/Finance Ministry, CGA, GSTN – or two reliable outlets quoting it): GDP, retail inflation (CPI), wholesale inflation (WPI), industrial production (IIP), core sector, trade deficit/exports, GST collections, fiscal deficit, forex reserves, PMI. Give the headline number vs the previous one and the 2–4 sub-numbers that matter, then "What it means for you" in plain words (jobs, prices, EMIs/RBI rate outlook – no predictions, no advice). Topic for the image/website: `market` (or `rates` for CPI/WPI).
-- If something qualifies and is confirmed by an official source or two reliable outlets: write one `news` post (with "What it means for you") + image + website version.
+**Official economic data releases always count** (cover them at the next run, from the official source – MoSPI, RBI, Commerce/Finance Ministry, CGA, GSTN – or two reliable outlets quoting it): GDP, retail inflation (CPI), wholesale inflation (WPI), industrial production (IIP), core sector, trade deficit/exports, GST collections, fiscal deficit, forex reserves, PMI. Give the headline number vs the previous one and the 2–4 sub-numbers that matter, then "What it means for you" in plain words (jobs, prices, EMIs/RBI rate outlook – no predictions, no advice). Topic for the image/website: `market` (or `rates` for CPI/WPI).
+- Gather everything that qualifies and is confirmed by an official source or two reliable outlets, rank it by importance to ordinary Indians, and write **up to 4** `news` posts (one per story, each with "What it means for you") + image + website version. Fewer is fine: only stories that genuinely matter, never filler. If more than 4 qualify, combine small related ones into one post or drop the least important.
+- Commit all drafts of a run together in one commit (one phone notification).
 - If nothing qualifies: **change nothing and do not commit** (so no notification is sent).
 - Never cover a story already in `covered.json`. Don't duplicate what the `morning` post already covered unless there is genuinely new information.
 
