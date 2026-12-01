@@ -78,5 +78,10 @@
   "date": "2026-12-01",
   "key": "close-2026-12-01",
   "title": "Market close 1 Dec: Nifty 25,893.25 −0.98%, Sensex 84,483.08 −0.63%, ₹ 92.40"
+ },
+ {
+  "date": "2026-12-01",
+  "key": "samjho-3-gdp",
+  "title": "Money Samjho #3 GDP (real vs nominal)"
  }
 ]

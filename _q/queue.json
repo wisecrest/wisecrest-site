@@ -554,6 +554,48 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-01-samjho",
+   "type": "Money Samjho #3",
+   "when": "Tue 1 Dec · post around 9:00 pm India time (3:30 pm Irish)",
+   "image": "/_q/img/2026-12-01-samjho.png",
+   "parts": [
+    "Money Samjho #3 📘\nEvery day, one money topic in plain words.\n\nToday: India's economy grew 7.9%, the news says. What is GDP, and does it mean anything for you? 🧵\n\n#MoneySamjho",
+    "GDP = the total value of everything a country makes and sells in a period: rice, cars, haircuts, phone plans, train tickets.\n\nThink of India as one giant shop. GDP is the shop's total sales.\n\nJuly–September 2026: ₹89.84 lakh crore. About ₹97,650 crore a day.",
+    "Who counts it? MoSPI, a government ministry, every 3 months.\n\nBut sales can rise for two reasons:\n1) the shop sold MORE things\n2) the same things got PRICIER\n\nOnly the first is real growth. So MoSPI strips out price rises. That's \"real GDP\".",
+    "A samosa shop shows it:\n\nLast year: 1,000 samosas × ₹10 = ₹10,000\nThis year: 1,079 samosas × ₹10.42 = ₹11,243\n\nTill cash up 12.4% (\"nominal\")\nSamosas sold up 7.9% (\"real\")\n\nIndia's numbers look just like this: nominal +12.5%, real +7.9%.",
+    "Which counters sold more (Jul–Sep vs a year ago)?\n\nFactories (manufacturing) +9.3%\nConstruction +9.8%\nServices (shops, banks, IT, transport) +8.8%\nFarms +2.1%\n\nShoppers spent 7.1% more. Spending on new roads, plants and machines rose 10.4%.",
+    "What it means for you:\n✔ Busy factories and sites usually mean more jobs and pay rises\n✔ More tax collected without raising rates\n✘ But farms grew only 2.1%, so village incomes lag\n\nAnd it isn't your salary: a 7.9% GDP rise doesn't mean your pay rose 7.9%.",
+    "Things to check:\n• Real vs nominal: growth headlines use real\n• Compare with inflation (6.09% in Oct): fast growth + high prices is what RBI weighs on Friday, 4 Dec\n• Next GDP number: 26 Feb 2027\n\nFull guide: wisecrest.in/#learn"
+   ],
+   "note": "Topic: GDP — the concept behind this week's 7.9% GDP release (30 Nov), ahead of RBI's decision on Fri 4 Dec. All figures checked against the MoSPI press note on Q2 2026-27 GDP (30 Nov): real ₹81.39 vs ₹75.41 lakh cr (+7.9%), nominal ₹89.84 vs ₹79.86 lakh cr (+12.5%), mfg 9.3%, construction 9.8%, services 8.8%, farms 2.1%, PFCE 7.1%, GFCF 10.4%, next release 26 Feb 2027. CPI Oct 6.09% and RBI date 4 Dec per Marketcalls (citing MoSPI/RBI). Samosa example, ₹97,650 cr/day and ~4% price gap calculated in Python. One image for part 1.",
+   "web": {
+    "kind": "samjho",
+    "topic": "market",
+    "date": "2026-12-01",
+    "samjho": {
+     "n": 3,
+     "slug": "what-is-gdp"
+    },
+    "title": "Money Samjho #3: What is GDP, and what does 7.9% growth mean for you?",
+    "summary": "GDP is the total value of everything India makes and sells. Here's the difference between real and nominal growth, explained with a samosa shop, and what the latest 7.9% number means for ordinary people.",
+    "body": "## The short answer\n**GDP (gross domestic product)** is the total value of everything made and sold in India in a period — rice and cars, haircuts and phone plans, train tickets and bank services. When the news says \"the economy grew 7.9%\", it means India produced 7.9% more stuff in July–September 2026 than in July–September 2025, **after removing the effect of higher prices**.\n\nThink of India as **one giant shop**. GDP is the shop's total sales. Keep that picture in mind — we'll use it all the way through.\n\n## Step 1: How big is the shop?\nIn July–September 2026, India's GDP was **₹89.84 lakh crore** at today's prices. That's about **₹97,650 crore of goods and services every single day** of the quarter.\n\nA year earlier, the same three months came to ₹79.86 lakh crore.\n\n## Step 2: Who counts it?\nThe **Ministry of Statistics (MoSPI)** counts GDP every three months and publishes it about two months after the quarter ends. It adds up what farms grow, what factories make, what builders build and what services — shops, banks, IT firms, hotels, transport — sell. The latest numbers came out on **30 November 2026**.\n\n## Step 3: Real vs nominal — the most important idea\nThe shop's sales can go up for two very different reasons:\n\n1. It sold **more things** — real growth.\n2. It sold the **same things at higher prices** — not real growth, just inflation.\n\nSo MoSPI gives two numbers:\n- **Nominal GDP**: sales at today's prices (the till cash). Up **12.5%**.\n- **Real GDP**: sales with price rises taken out (how much more stuff was made). Up **7.9%**.\n\nThe gap between them — about **4%** — is roughly how much prices rose across the whole economy. Headlines always quote **real** growth.\n\n## Step 4: A worked example — the samosa shop\nImagine a small samosa shop.\n\n| | Samosas sold | Price | Till cash |\n|---|---|---|---|\n| Last year | 1,000 | ₹10 | ₹10,000 |\n| This year | 1,079 | ₹10.42 | ₹11,243 |\n| Change | **+7.9%** | +4.2% | **+12.4%** |\n\nThe owner's cash went up 12.4%, but he only sold 7.9% more samosas. The rest came from charging more. In GDP language: **nominal growth 12.4%, real growth 7.9%**. India's July–September numbers look almost exactly like this (real 7.9%, nominal 12.5%).\n\n## Step 5: Which counters sold more?\nGrowth wasn't the same everywhere. Compared with July–September 2025 (real growth):\n\n| Part of the economy | Growth |\n|---|---|\n| Construction | 9.8% |\n| Manufacturing (factories) | 9.3% |\n| Services (trade, banks, IT, transport and more) | 8.8% |\n| Agriculture (farms) | 2.1% |\n\nAnd on the spending side:\n- **Households spent 7.1% more** (economists call this private consumption).\n- **Spending on new roads, buildings, plants and machines rose 10.4%** (called investment, or gross fixed capital formation).\n\n## Step 6: What it means for you\n- **Jobs and pay:** busy factories and building sites usually need more workers. Strong growth tends to support hiring and pay rises — though not for everyone at once.\n- **Government money:** when business grows, the government usually collects more tax without raising tax rates.\n- **Villages:** farms grew only 2.1%, so growth is uneven. Rural incomes can lag behind cities.\n- **It isn't your salary:** a 7.9% GDP rise does not mean your income rose 7.9%. It's an average for the whole country — some people's incomes rise much more, some not at all.\n\n## Step 7: Why it matters this week\nRBI's Monetary Policy Committee announces its interest-rate decision on **Friday, 4 December 2026**. It looks at two big things: **how fast the economy is growing** and **how fast prices are rising**. Retail inflation was **6.09% in October**. Strong growth plus high prices is exactly the mix RBI has to weigh. (See Money Samjho #1 and #2 for how the repo rate affects your EMI and FD.)\n\n## Things to check\n- **Is it real or nominal?** Growth headlines use real GDP. Nominal includes price rises.\n- **Compare it with inflation.** Growth feels better when prices are calm.\n- **Look at the parts, not just the headline.** Which sectors grew — and which didn't.\n- **Dates to note:** first full-year estimate for 2026–27 on **7 January 2027**; October–December GDP on **26 February 2027**.\n\nThe same real-vs-nominal idea applies to your savings: a 7% FD when prices rise 6% grows what your money can **buy** by only about 1%. Try our **Inflation calculator** to see this on your own numbers, and the **Lakh–crore converter** if numbers like ₹89.84 lakh crore are hard to picture.\n\n*This is an explainer, not financial advice.*",
+    "sources": [
+     {
+      "name": "MoSPI press note: GDP estimates for Q2 2026-27 (30 Nov 2026)",
+      "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+     },
+     {
+      "name": "DD News: India's GDP grows 7.9% in July–September quarter",
+      "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"
+     },
+     {
+      "name": "Marketcalls: Q2 GDP 7.9% four days before the RBI decision",
+      "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html"
+     }
+    ]
+   }
   }
  ]
 }

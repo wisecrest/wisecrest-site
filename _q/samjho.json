@@ -1,5 +1,5 @@
 {
-  "next": 3,
+  "next": 4,
   "done": [
     {
       "n": 1,
@@ -10,6 +10,11 @@
       "n": 2,
       "topic": "Inflation and the repo rate; bonds and FDs",
       "date": "2026-11-30"
+    },
+    {
+      "n": 3,
+      "topic": "GDP: what the number means for you",
+      "date": "2026-12-01"
     }
   ],
   "plan": [
@@ -37,7 +42,6 @@
     "DICGC: how much of your bank deposit is insured",
     "GST: what it is and how it reaches your bill",
     "Fiscal deficit in plain words",
-    "GDP: what the number means for you",
     "Current account deficit and the rupee",
     "Crude oil: how it reaches petrol prices",
     "Bond yields: what the 10-year yield tells you",
