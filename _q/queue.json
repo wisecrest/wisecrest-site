@@ -518,6 +518,42 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-01-close",
+   "type": "Market close",
+   "when": "Tue 1 Dec, 17:10 IST",
+   "image": "/_q/img/2026-12-01-close.png",
+   "parts": [
+    "Market close | Tue 1 Dec\n\nNifty 50: 25,893.25 ▼0.98%\nSensex: 84,483.08 ▼0.63%\nBank Nifty: 64,168.05 ▼0.96%\n₹/$: 92.40 (unchanged)\n₹/AED: 25.16 (unchanged)\n\nGold and silver: IBJA rates for today not published yet."
+   ],
+   "note": "Values only. Nifty/Sensex: Business Standard, Kotak Neo, Marketcalls and PTI (Awaz The Voice) all agree 25,893.25 −257.30 (−0.98%) / 84,483.08 −537.94 (−0.63%). Bank Nifty 64,168.05 −0.96% from Marketcalls only; Kotak also says Nifty Bank −0.96% and it matches Monday's 64,787.15 (change −619.10 computed). Rupee: PTI 92.40 provisional, 'settled unchanged'; PTI now gives Monday's final as 92.40 (yesterday's draft used provisional 92.35). LEFT OUT: gold/silver (IBJA PM column still blank ~17:20 IST; the 17:40 rates job may catch them), €/£ (no FBIL/ECB 1 Dec rate found), Brent (91.64 PTI futures / 91.70 Kotak 15:37 / 89.65 Marketcalls — no confirmed close), India VIX (15.77 −2.41% Marketcalls vs 15.75 −2.49% Kotak vs 15.87 HDFC Sky 3:44 pm), 10-yr yield (no source). No ≥1.5% move, so no extra news post.",
+   "web": {
+    "kind": "market",
+    "topic": "market",
+    "date": "2026-12-01",
+    "title": "Market close, 1 Dec: Nifty and Sensex slip, rupee flat at 92.40",
+    "summary": "Nifty 50 closed at 25,893.25 (−0.98%) and Sensex at 84,483.08 (−0.63%); Bank Nifty fell 0.96% and the rupee ended unchanged at 92.40 per dollar.",
+    "body": "## Closing values\nTuesday 1 Dec 2026 close compared with Monday 30 Nov.\n\n| Market | 1 Dec | Change | % |\n|---|---|---|---|\n| Nifty 50 | 25,893.25 | −257.30 | −0.98% |\n| Sensex | 84,483.08 | −537.94 | −0.63% |\n| Bank Nifty | 64,168.05 | −619.10 | −0.96% |\n| ₹ per US$ | 92.40 | 0.00 | unchanged |\n| ₹ per UAE dirham | 25.16 | 0.00 | unchanged |\n\nThe rupee close is PTI's provisional figure; PTI gives Monday's final close as 92.40 too. The ₹/AED rate is worked out from ₹/$ using the fixed peg of 3.6725 dirhams per dollar.\n\n## Not included today\n- **Gold and silver:** IBJA had not published its 1 Dec PM rates when this was written.\n- **₹/€ and ₹/£:** no reference rate for 1 Dec was available yet.\n- **Brent crude, India VIX and the 10-year bond yield:** sources gave different or unconfirmed closing figures, so they are left out.\n\nValues only. This is not investment advice.",
+    "sources": [
+     {
+      "name": "Business Standard: Stock market close, 1 Dec 2026",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+     },
+     {
+      "name": "Kotak Neo: Closing Bell, 1 Dec 2026",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+     },
+     {
+      "name": "Marketcalls post-market report (Bank Nifty)",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-1-december-2026.html"
+     },
+     {
+      "name": "PTI: Rupee settles unchanged at 92.40 (via Awaz The Voice)",
+      "url": "https://www.awazthevoice.in/business-news/rupee-settles-unchanged-at-against-us-dollar-71802.html"
+     }
+    ]
+   }
   }
  ]
 }
