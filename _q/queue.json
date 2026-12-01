@@ -372,6 +372,94 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-01-morning",
+   "type": "Morning news",
+   "when": "Tue 1 Dec, 7:00",
+   "image": "/_q/img/2026-12-01-morning.png",
+   "parts": [
+    "Sovereign Gold Bond 2021-22 Series II: RBI has set the early-exit price for today, 1 Dec, at ₹12,469 per gram.\n\nThis series was sold in May 2021 at ₹4,842 a gram (₹4,792 online). So the bond is now worth about 2.6 times what investors paid, before interest.",
+    "What it means for you:\n• Early exit is allowed only on interest dates, from year 5\n• The price is the average IBJA 999 gold close of 26, 27 and 30 Nov\n• Missed today? The next chance is the next interest date, or hold till maturity\n\nCheck with your bank, post office or broker.",
+    "Also: the merger of Emirates NBD Bank's Indian branches into RBL Bank, set for today, has been moved to 1 April 2027 at the banks' request (RBI, 30 Nov).\n\nUntil then those branches stay Emirates NBD branches."
+   ],
+   "note": "Sources opened: RBI PR 2026-2027/1606 (30 Nov, prid=64084) SGB 2021-22 Sr II redemption ₹12,469/unit, avg IBJA 999 of 26/27/30 Nov; RBI PR 2021-2022/258 (prid=51623) issue price ₹4,842/g, ₹4,792 online; RBI PR 2026-2027/1607 (prid=64085) Emirates NBD–RBL effective date moved to 1 Apr 2027. 12,469/4,842 = 2.575x (+157.5%); online +160.2%. Checked and skipped: gold fall this morning (no clear official cause), Bloomberg 'RBI prepares to raise rates' (paywalled/blocked, not confirmed; RBI decision Fri 4 Dec already in This week). Interest rate on SGB left out (not re-checked).",
+   "web": {
+    "kind": "news",
+    "topic": "gold",
+    "date": "2026-12-01",
+    "title": "SGB 2021-22 Series II early redemption price set at ₹12,469 per gram",
+    "summary": "RBI has fixed ₹12,469 per unit as the premature redemption price for Sovereign Gold Bond 2021-22 Series II, due on 1 December 2026. The series was issued at ₹4,842 a gram in May 2021, so the price is about 2.6 times the issue price, before interest.",
+    "body": "## What happened\nOn 30 November 2026 the Reserve Bank of India announced the price for investors who choose to cash in **Sovereign Gold Bond (SGB) 2021-22 Series II** early, on **1 December 2026**: **₹12,469 per unit** (one unit is one gram of gold).\n\nThe price is the simple average of the closing price of 999-purity gold published by the India Bullion and Jewellers Association (IBJA) on the three previous business days: 26, 27 and 30 November 2026.\n\n## How much has the bond gained?\nThis series was sold in May 2021 (subscription 24–28 May 2021) at **₹4,842 per gram**, or **₹4,792** for investors who applied online and paid digitally.\n\n| | Price per gram | Redemption value vs issue |\n|---|---|---|\n| Issue price (offline) | ₹4,842 | 2.58x (+157.5%) |\n| Issue price (online) | ₹4,792 | 2.60x (+160.2%) |\n| Redemption, 1 Dec 2026 | ₹12,469 | – |\n\nThis is only the change in the gold price. SGB holders also receive interest twice a year, which is paid separately.\n\nExample: someone who bought 10 grams offline in 2021 paid ₹48,420. At today's price those 10 units are worth ₹1,24,690.\n\n## What it means for you\n- **Early exit is allowed only on interest payment dates, after the fifth year.** If you missed today, the next chance is the next interest date, or you can hold the bond to maturity.\n- The price follows gold, so it changes each window. It is not a guaranteed amount.\n- To redeem, contact the bank, post office or broker through which you hold the bond, before their cut-off for the next window.\n- Try the gold calculator on wisecrest.in to see how gold prices have moved.\n\n## Also from RBI\nThe merger of the Indian branches of **Emirates NBD Bank** into **RBL Bank**, which was due on 1 December 2026, has been moved to **1 April 2027** at the banks' request. From that date those branches will work as RBL Bank branches.",
+    "sources": [
+     {
+      "name": "RBI press release 2026-2027/1606: SGB 2021-22 Series II premature redemption price (30 Nov 2026)",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64084"
+     },
+     {
+      "name": "RBI press release 2021-2022/258: SGB 2021-22 Series II issue price (21 May 2021)",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=51623"
+     },
+     {
+      "name": "RBI press release 2026-2027/1607: Emirates NBD–RBL Bank amalgamation date revised (30 Nov 2026)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-rules",
+   "type": "New rules",
+   "when": "Tue 1 Dec, 7:00",
+   "image": "/_q/img/2026-12-01-rules.png",
+   "parts": [
+    "New money rules from today, 1 Dec 🗓️\n\n• Commercial LPG (19 kg) up ₹20 in Delhi to ₹2,840. Home cylinder (14.2 kg) unchanged, ₹942 in Delhi\n• SBI credit cards: 1% fee on a transport payment above ₹30,000, and on all fuel spend if fuel tops ₹50,000 in a bill cycle",
+    "• ICICI Bank savings: cash above the free ₹1 lakh a month now costs ₹4 per ₹1,000 (was ₹3.50), minimum ₹150\n• ICICI: 2nd and 3rd failed ECS debit in a month cost ₹550 each (was ₹500)\n\nComing up: 3rd advance tax instalment due 15 Dec.",
+    "What it means for you: if you pay big fuel or travel bills with an SBI card, or move a lot of cash at ICICI, check the new charges before you pay.\n\nOn ₹60,000 of fuel in one cycle, the SBI fee is ₹600 plus tax.\n\nFull list: wisecrest.in"
+   ],
+   "note": "Sources opened: Business Standard, GoodReturns, Tribune/ANI (1 Dec) – commercial LPG Delhi ₹2,840 (+₹20), Kolkata ₹2,983 (+₹12), Mumbai ₹2,775 (unch), Chennai ₹3,012 (+₹17.50); domestic unchanged (Delhi ₹942, Mumbai ₹941.50, Kolkata ₹968, Chennai ₹957.50). SBI Card MITC page (sbicard.com) – 1% fees from 1 Dec 2026 (fuel-rule wording read via summary, ₹60k→₹600 example on page). ICICI cash ₹4/₹1,000 & ECS ₹550: Business Today (citing ICICI notice-board PDF) + Upstox (citing ICICI customer communication); ICICI's own service-charges page still showed old ₹3.5 rate when checked – please eyeball before posting. Advance tax 15 Dec: Upstox. Left out: SEBI commodity margins, RBI CRR daily-maintenance tweak, PFRDA NPS scheme names (little effect on most people), IRDAI motor insurance (status unclear).",
+   "web": {
+    "kind": "news",
+    "topic": "govt",
+    "date": "2026-12-01",
+    "title": "New money rules from 1 December 2026: LPG, SBI Card fees, ICICI cash charges",
+    "summary": "Commercial LPG cylinders cost more from 1 December while home cylinders are unchanged. SBI Card adds 1% fees on large transport and fuel spends, and ICICI Bank raises charges on cash transactions above free limits.",
+    "body": "## LPG cylinder prices\nOil companies raised the price of the **19-kg commercial LPG cylinder** from 1 December. The **14.2-kg home cylinder** price is unchanged.\n\n| City | Commercial 19 kg | Change | Home 14.2 kg |\n|---|---|---|---|\n| Delhi | ₹2,840 | +₹20 | ₹942 |\n| Mumbai | ₹2,775 | no change | ₹941.50 |\n| Kolkata | ₹2,983 | +₹12 | ₹968 |\n| Chennai | ₹3,012 | +₹17.50 | ₹957.50 |\n\nThe 10-kg XtraLite cylinder refill in Delhi also rose ₹10 to ₹1,597.50 (as reported by ANI).\n\n**What it means for you:** your home cylinder bill does not change this month. Restaurants and small businesses that use commercial cylinders pay a little more.\n\n## SBI credit cards: new 1% fees\nFrom 1 December 2026, SBI Card charges:\n- **Transport:** 1% on every transport transaction above ₹30,000 (local and suburban transport, tolls and similar categories).\n- **Fuel:** if your total fuel spend in a billing cycle is above ₹50,000, 1% is charged on the **whole** fuel spend for that cycle, not just the part above ₹50,000. Example: ₹60,000 of fuel means a ₹600 fee, before taxes.\n\n**What it means for you:** if you put large fuel or travel bills on an SBI card, check your spend per cycle. Spending just over ₹50,000 on fuel triggers the fee on the full amount.\n\n## ICICI Bank savings accounts: cash charges\nAccording to ICICI Bank's notice, reported by Business Today and Upstox, from 1 December 2026:\n- Free cash limits stay the same: 3 free cash transactions a month and ₹1 lakh a month in value.\n- Above ₹1 lakh a month, the charge rises from **₹3.50 to ₹4 per ₹1,000**, with a minimum of ₹150.\n- Failed ECS/auto-debit for lack of funds: ₹500 for the first in a month, **₹550** each for the second and third (was a flat ₹500).\n- NRI accounts and some account types have separate schedules.\n\n**What it means for you:** if you deposit or withdraw a lot of cash at ICICI, plan around the ₹1 lakh free limit, and keep enough balance on EMI and SIP dates to avoid failed-debit charges.\n\n## Deadlines this month\n- **15 December:** third instalment of advance tax. By this date you should have paid at least 75% of your estimated tax for the year.\n- **31 December:** last date for a belated or revised income tax return for AY 2026-27.\n\n## Not changing today\nThe merger of Emirates NBD Bank's Indian branches into RBL Bank, earlier due on 1 December, has been moved to 1 April 2027 (RBI).",
+    "sources": [
+     {
+      "name": "Business Standard: commercial LPG prices from 1 Dec",
+      "url": "https://www.business-standard.com/amp/economy/news/commercial-cylinder-prices-hiked-from-december-1-check-rates-in-your-city-126120100160_1.html"
+     },
+     {
+      "name": "GoodReturns: LPG prices 1 Dec",
+      "url": "https://www.goodreturns.in/news/lpg-prices-hike-from-december-1-commercial-lpg-hike-rs-20-domestic-lpg-prices-city-wise-lpg-rates-1550619.html"
+     },
+     {
+      "name": "The Tribune (ANI): commercial LPG ₹2,840",
+      "url": "https://www.tribuneindia.com/news/business/commercial-lpg-cylinder-price-hiked-by-rs-20-to-rs-2840-from-december-1"
+     },
+     {
+      "name": "SBI Card: Most Important Terms and Conditions",
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+     },
+     {
+      "name": "Business Today: money rules from 1 December",
+      "url": "https://www.businesstoday.in/personal-finance/story/from-pension-funds-to-cash-withdrawals-december-brings-new-money-rules-heres-what-changes-from-december-1-570277-2026-11-30"
+     },
+     {
+      "name": "Upstox: ICICI cash charges from 1 Dec",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/icici-bank-alert-savings-account-cash-transaction-charges-to-rise-from-december-1-2026-check-new-rates/article-202229/"
+     },
+     {
+      "name": "Upstox: financial changes in December 2026",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/10-financial-changes-in-december-2026-new-bank-charges-sebi-rules-nps-and-income-tax-deadlines/article-204154/"
+     },
+     {
+      "name": "RBI press release: Emirates NBD–RBL date revised",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085"
+     }
+    ]
+   }
   }
  ]
 }
