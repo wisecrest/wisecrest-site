@@ -460,6 +460,64 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-01-news",
+   "type": "Breaking news",
+   "when": "Tue 1 Dec, 12:55 IST",
+   "image": "/_q/img/2026-12-01-news.png",
+   "parts": [
+    "🧾 GST collections in November: ₹2.17 lakh crore, up 27.2% from a year ago (₹1.70 lakh crore).\n\nFrom sales within India ₹1.52 lakh cr ▲22.2%\nFrom imports ₹64,697 cr ▲40.7%\nRefunds ₹38,865 cr, more than double\nNet, after refunds ₹1.78 lakh cr ▲16.8%",
+    "What it means for you:\n• Part of the jump is because Nov 2025 was weak (+0.7%), after GST rates were cut in Sept 2025\n• More tax coming in gives the government room to spend without borrowing as much\n• Bigger refunds mean exporters and businesses got their money back faster"
+   ],
+   "note": "November GST (provisional govt data, released 1 Dec) from Business Standard (11:27 IST, ₹2.17 trn, +27.2%, net ₹1.78 trn +16.8%, Oct net ₹2.03 trn) and Upstox (12:06 IST, exact crore figures, Nov 2025 base +0.7%, GST 2.0 rate cuts base effect). Oneindia/APAC match. Domestic 1,51,850 + imports 64,697 = 2,16,547 cr (rounds to 2.17; some outlets say 2.16). No CGST/SGST/cess split published in sources.",
+   "web": {
+    "kind": "news",
+    "topic": "tax",
+    "date": "2026-12-01",
+    "title": "GST collections rise 27.2% to ₹2.17 lakh crore in November",
+    "summary": "Gross GST rose 27.2% in November 2026 to ₹2.17 lakh crore, helped by a weak base and a 40.7% jump in import revenue. Net collections after refunds rose 16.8% to ₹1.78 lakh crore.",
+    "body": "## What happened\nIndia collected **₹2.17 lakh crore** in gross GST in November 2026, up **27.2%** from about ₹1.70 lakh crore in November 2025, according to provisional government data released on Tuesday, 1 December. November's collections largely reflect sales made in October, the festive month.\n\n| | November 2026 | Change vs Nov 2025 |\n| --- | --- | --- |\n| Gross GST | ₹2.17 lakh crore | ▲27.2% |\n| From sales within India | ₹1,51,850 crore | ▲22.2% |\n| From imports | ₹64,697 crore | ▲40.7% |\n| Refunds paid | ₹38,865 crore | more than doubled (₹18,196 crore a year ago) |\n| Net GST (after refunds) | ₹1,77,682 crore | ▲16.8% |\n\nFor April–November 2026, gross GST was ₹16.94 lakh crore (▲14.8%) and net GST ₹14.47 lakh crore (▲13.1%). Net collections were lower than October's ₹2.03 lakh crore.\n\n## Why the jump is so big\n- **A weak base.** In November 2025, gross GST grew only 0.7%. That was soon after GST rates on many everyday items were cut in September 2025, so last year's number was low.\n- **Imports.** Tax on imports rose 40.7%, faster than tax on domestic sales.\n- **Refunds.** Refunds more than doubled, which is why net growth (16.8%) is lower than gross growth (27.2%).\n\n## What it means for you\n- **Government finances:** more GST coming in gives the government more room to spend on roads, schemes and subsidies without borrowing as much.\n- **Businesses and exporters:** faster, bigger refunds put working money back in their hands sooner.\n- **Prices:** this is about tax collected, not a change in GST rates. What you pay on a bill doesn't change because of this data.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "Business Standard: Net GST mop-up rises 16.8% in November",
+      "url": "https://www.business-standard.com/finance/news/net-gst-mop-up-rises-16-8-in-november-despite-doubling-of-refunds-126120100285_1.html"
+     },
+     {
+      "name": "Upstox News: GST collections surge 27% in November",
+      "url": "https://upstox.com/news/business-news/latest-updates/gst-collections-surge-27-to-2-16-lakh-crore-in-november/article-204235/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-news-2",
+   "type": "Breaking news",
+   "when": "Tue 1 Dec, 12:55 IST",
+   "image": "/_q/img/2026-12-01-news-2.png",
+   "parts": [
+    "🏭 Factory activity in India rose to a 9-month high in November.\n\nHSBC Manufacturing PMI: 55.7 (Oct: 54.7)\nAbove 50 = growing, below 50 = shrinking.\n\nNew orders grew the fastest since February. Hiring was the strongest since April.",
+    "What it means for you:\n• More orders and hiring point to more factory jobs\n• Firms' input costs rose at the slowest pace in 11 months, and selling-price rises were the mildest in over 6 years\n• Softer price pressure is one of the things RBI watches when it sets loan rates"
+   ],
+   "note": "HSBC India Manufacturing PMI Nov 55.7 vs Oct 54.7 (9-month high). Business Standard (10:36 IST) and PTI via ThePrint agree. Output-price detail (weakest in 6+ yrs) from Business Standard only. No flash estimate cited.",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-12-01",
+    "title": "Factory activity hits 9-month high as November PMI rises to 55.7",
+    "summary": "The HSBC India Manufacturing PMI rose to 55.7 in November from 54.7, with new orders growing at the fastest pace since February and hiring the strongest since April, while cost pressures eased.",
+    "body": "## What happened\nIndia's factories had their best month since February. The **HSBC India Manufacturing PMI** rose to **55.7** in November 2026 from **54.7** in October, according to the survey compiled by S&P Global and released on Tuesday, 1 December. A reading above 50 means activity is growing; below 50 means it is shrinking.\n\n| Indicator | November reading |\n| --- | --- |\n| Manufacturing PMI | 55.7 (October: 54.7), 9-month high |\n| New orders | fastest growth since February |\n| Export orders | still rising, a little slower than October |\n| Hiring | strongest since April |\n| Input cost inflation | 11-month low |\n| Selling-price inflation | weakest in more than six years |\n\nFirms reported strong demand for items like aluminium, electronic components, medicines, plastics and power equipment. Export orders came from markets including Bangladesh, Nepal, Sri Lanka, the UAE, the UK and the US. Business confidence about the year ahead also rose.\n\n## What is the PMI?\nThe Purchasing Managers' Index is a monthly survey of about 400 manufacturers. They are asked whether output, orders, hiring and prices went up, down or stayed the same. It comes out early each month, so it is one of the first signs of how the economy is doing.\n\n## What it means for you\n- **Jobs:** more orders and faster hiring point to more factory jobs and shifts.\n- **Prices:** only 2% of firms said their costs went up, and few raised selling prices. That is a sign that price pressure from factories is easing.\n- **Loans and FDs:** easing price pressure alongside strong growth is the kind of signal RBI weighs when it sets the repo rate, which drives home-loan EMIs and FD rates. Try the EMI calculator to see how a rate change would affect your loan.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "Business Standard: Manufacturing PMI rises to 9-month high of 55.7",
+      "url": "https://www.business-standard.com/economy/news/india-manufacturing-pmi-november-2026-orders-output-hiring-126120100230_1.html"
+     },
+     {
+      "name": "PTI via ThePrint: Manufacturing growth hits 9-month high in Nov",
+      "url": "https://theprint.in/economy/indias-manufacturing-activity-growth-hits-9-month-high-in-nov-as-orders-surge-hiring-picks-up-pace/3113976/"
+     }
+    ]
+   }
   }
  ]
 }
