@@ -914,6 +914,68 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-02-news-3",
+   "type": "Breaking news",
+   "when": "Wed 2 Dec, 20:55 IST",
+   "image": "/_q/img/2026-12-02-news-3.png",
+   "parts": [
+    "⚠️ SEBI has warned investors about buying foreign shares or derivatives through overseas apps and platforms.\n\nIt says some Indians lost money after a suspected data breach and hacked trading accounts.\n\nSuch deals are outside SEBI's rules, so its protections don't apply.",
+    "What it means for you:\n• If an overseas platform goes wrong, SEBI's SCORES complaints, online dispute resolution and exchange investor protection can't help\n• Turn on two-step login on trading and demat accounts\n• Check statements often\n• Never share OTPs or passwords"
+   ],
+   "note": "Sources opened: SEBI press release 2 Dec 2026 (listing shows PR No. 80/2026; the PDF header says 79/2026 – number left out of text) 'Advisory regarding Investment in Unregulated Products, including Foreign Securities'; Business Standard 8:30 PM IST; Tribune/ANI 8:47 PM IST. SEBI names no platform and no loss amount. BS names Borderless (formerly Stockal) and alleges ₹80–100 cr – single-source, NOT used. Other news checked and skipped: RBI scaling back oil companies' dollar window (reports only, no RBI statement; rupee close 92.98 already in close post); windfall tax cut on diesel/ATF exports (no retail effect, 30 Nov); Delhi gold −₹2,000 (routine price move).",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-12-02",
+    "title": "SEBI warns investors about foreign shares and derivatives bought through overseas platforms",
+    "summary": "SEBI said on 2 December that some investors lost money in foreign securities held abroad after a suspected data breach and compromised trading accounts, and reminded them that such investments are outside its protection.",
+    "body": "## What happened\nOn 2 December 2026 the Securities and Exchange Board of India (SEBI) issued an advisory on **unregulated products, including foreign securities**. It said it had seen investors suffer **financial losses in foreign securities held abroad** after a **suspected data breach and compromised trading accounts**.\n\nSEBI did not name any platform.\n\n## What SEBI said\n- Buying and selling through **overseas platforms or on foreign exchanges** is outside SEBI's rules and its legal reach.\n- So if something goes wrong, investors **cannot use** SEBI's or the stock exchanges' investor protection, the **SCORES** complaint system, or the **online dispute resolution (ODR)** platform.\n- Investors should be **very careful** before putting money into unregulated products, including foreign-listed shares and derivatives.\n- This repeats earlier SEBI warnings about unlisted shares, digital gold and foreign derivatives sold on websites or overseas platforms.\n\n## What it means for you\n- **Know who protects your money.** Shares bought through a SEBI-registered broker on NSE or BSE come with SEBI's complaint and protection systems. Deals on an overseas platform do not.\n- **Lock down your accounts.** Turn on two-step login (multi-factor authentication) for every trading and demat account.\n- **Check regularly.** Look at your statements, trade confirmations and the apps or services you have allowed to see your data.\n- **Never share** OTPs or passwords, with anyone.\n- **Report** anything you didn't do to your broker or platform straight away.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "SEBI press release: Advisory regarding investment in unregulated products, including foreign securities (2 Dec 2026)",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html"
+     },
+     {
+      "name": "Business Standard: Sebi flags risks of unregulated foreign securities after account breaches (2 Dec 2026)",
+      "url": "https://business-standard.com/markets/news/sebi-flags-risks-of-unregulated-foreign-securities-after-account-breaches-126120201234_1.html"
+     },
+     {
+      "name": "The Tribune (ANI): SEBI cautions investors against unregulated products (2 Dec 2026)",
+      "url": "https://tribuneindia.com/news/business/sebi-cautions-investors-against-unregulated-products-including-foreign-securities"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-02-news-4",
+   "type": "Breaking news",
+   "when": "Wed 2 Dec, 20:55 IST",
+   "image": "/_q/img/2026-12-02-news-4.png",
+   "parts": [
+    "🏦 Complaints to the RBI Ombudsman rose 24% last year, RBI's annual report shows.\n\nApr 2025–Mar 2026: 3,67,855 complaints (year before: 2,96,321)\n\nBanks: 79% of them\nPrivate banks: 1,43,490 (up 29%)\nPublic sector banks: 1,15,934 (up 12%)\nNBFCs: 62,962 (up 44%)",
+    "What it means for you:\nIf your bank or NBFC doesn't reply to your complaint within 30 days, or you aren't happy with its answer, you can take it to the RBI Ombudsman.\n\nComplain to the bank in writing first and keep the reference number."
+   ],
+   "note": "Sources opened: Business Standard 8:05 PM IST and ANI via Asianet Newsable 7:00 PM IST, both citing RBI 'Annual Report of the Ombudsman Scheme 2025-26' released 2 Dec. Totals, bank share 79.17%, private 1,43,490 (+29.04%), PSB 1,15,934 (+12.43%), NBFC 62,962 (+43.54%), disposal 96.36% agree in both. Complaint-category figures DISAGREE between BS and ANI (e.g. loans 67,173 vs 1,18,004) – left out. 30-day rule from ANI. Could not open RBI's own report page.",
+   "web": {
+    "kind": "news",
+    "topic": "rates",
+    "date": "2026-12-02",
+    "title": "Complaints to RBI Ombudsman up 24% in 2025-26; NBFC complaints rise fastest",
+    "summary": "The RBI Ombudsman received 3,67,855 complaints in 2025-26, up 24% from the year before. Banks accounted for 79% of them, while complaints against NBFCs rose about 44%.",
+    "body": "## What happened\nThe Reserve Bank of India released its **Annual Report of the Ombudsman Scheme for 2025-26** on 2 December 2026. The RBI Ombudsman handles complaints from customers of banks, NBFCs and other entities RBI regulates, when the customer's own complaint is not solved.\n\n| | 2025-26 | Change from 2024-25 |\n| --- | --- | --- |\n| All complaints | 3,67,855 | +24.1% (from 2,96,321) |\n| Against banks | 79.2% of total | |\n| Private sector banks | 1,43,490 | +29.0% |\n| Public sector banks | 1,15,934 | +12.4% |\n| NBFCs | 62,962 | +43.5% |\n\nPrivate banks had the largest share of complaints for the second year running, about 39%. Complaints against NBFCs grew the fastest of all.\n\nThe ombudsman offices disposed of **3,77,001** complaints during the year, including ones left over from the year before, a disposal rate of **96.4%** (93.1% a year earlier).\n\nFor 2026-27, RBI says it plans rules on how banks and NBFCs handle complaints internally and a new version of its Complaint Management System.\n\n## What it means for you\n- **Complain to your bank or NBFC first**, in writing (email or its complaint portal), and keep the reference number.\n- If it **doesn't reply within 30 days**, or you are **not satisfied** with the reply, you can take the complaint to the **RBI Ombudsman**.\n- Keep your proof: statements, screenshots, emails and the bank's reply.\n- Rising complaint numbers can mean both more problems and more people knowing they can complain.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "Business Standard: Banks account for 79% of RBI Ombudsman complaints; NBFC grievances rise (2 Dec 2026)",
+      "url": "https://www.business-standard.com/industry/banking/banks-account-for-79-of-rbi-ombudsman-complaints-nbfc-grievances-rise-126120201192_1.html"
+     },
+     {
+      "name": "Asianet Newsable (ANI): Complaints against NBFCs surge 43% in RBI Ombudsman FY26 data (2 Dec 2026)",
+      "url": "https://newsable.asianetnews.com/business/complaints-against-nbfcs-surge-43-percent-in-rbi-ombudsman-fy26-data-articleshow-7qkifep"
+     }
+    ]
+   }
   }
  ]
 }
