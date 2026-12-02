@@ -1,5 +1,5 @@
 {
-  "next": 4,
+  "next": 5,
   "done": [
     {
       "n": 1,
@@ -15,6 +15,11 @@
       "n": 3,
       "topic": "GDP: what the number means for you",
       "date": "2026-12-01"
+    },
+    {
+      "n": 4,
+      "topic": "How the rupee-dollar rate moves",
+      "date": "2026-12-02"
     }
   ],
   "plan": [
@@ -24,7 +29,6 @@
     "Compounding: how money grows on money",
     "CIBIL / credit score: what moves it",
     "NRE vs NRO accounts",
-    "How the rupee-dollar rate moves",
     "Why gold prices move",
     "Gold ETF vs digital gold vs physical gold vs SGB",
     "Home loan basics: fixed vs floating, EBLR",

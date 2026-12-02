@@ -848,6 +848,72 @@
    ],
    "showOnWeb": false,
    "note": "Neutral money-habits poll, no advice. Options ≤25 chars each."
+  },
+  {
+   "id": "2026-12-02-samjho",
+   "type": "Money Samjho #4",
+   "when": "Wed 2 Dec · post around 9:00 pm India time (3:30 pm Irish)",
+   "image": "/_q/img/2026-12-02-samjho.png",
+   "parts": [
+    "Money Samjho #4 📘\nEvery day, one money topic in plain words.\n\nToday: The rupee slipped to about ₹93 per dollar this week. Who decides that number, and why should you care? 🧵\n\n#MoneySamjho",
+    "The rupee-dollar rate is just the price of 1 US dollar in rupees.\n\n2 Dec 2025: ₹89.88\n2 Dec 2026: ₹92.97\n\nThe dollar got about 3.4% dearer. That's what \"the rupee weakened\" means.\n\nNo minister or bank fixes this price by order.",
+    "Think of the dollar as tomatoes at a mandi.\n\nMore buyers than sellers → price goes up.\nMore sellers than buyers → price comes down.\n\nWho buys dollars: oil companies, importers of phones and gold, students paying fees abroad, foreign investors pulling money out.",
+    "Who sells dollars: IT and other exporters, Indians abroad sending money home, foreign investors putting money into India.\n\nThis week the buyers got busier. Oil jumped to about $95 a barrel, and India imports about 88.7% of its crude. Dearer oil = more dollars needed.",
+    "So what does RBI do? Think of a government store with a buffer stock of tomatoes.\n\nRBI holds about $720 billion in reserves. When the price jumps too fast, it can sell dollars to calm things.\n\nRBI says it doesn't target any level. It smooths sudden swings.",
+    "Same dollars, more rupees (₹89.88 → ₹92.97):\n\n$20,000 college fee: ₹17,97,600 → ₹18,59,400\n$1,000 an NRI sends home: ₹89,880 → ₹92,970\nSame $95 barrel of oil: ₹8,539 → ₹8,832\n\nGain: exporters, families getting money from abroad\nPay more: importers, students, tourists",
+    "Things to check:\n• Paying in dollars soon (fees, a trip)? Every ₹1 move on $10,000 is ₹10,000\n• Getting money from abroad? Compare your bank's rate with the day's market rate\n• RBI's rate decision is this Friday, 4 Dec\n\nFull guide: wisecrest.in/#learn"
+   ],
+   "note": "Topic: how the rupee-dollar rate moves (plan item), chosen because the rupee fell 55 paise to 92.97 today on the oil spike, ahead of RBI's decision Fri 4 Dec. Opened this run: PTI-Bhasha 2 Dec close 92.97 (Reuters says 92.98; prev close differs 92.42 vs 92.50, so only today's PTI close used); Business Standard 2 Dec 2025 close 89.88; ThePrint: crude import dependence 88.7% in 2025-26 (MoS reply in Rajya Sabha), import bill $90.6 bn Apr–Sep 2026 vs $61.9 bn (PPAC); FPJ/IANS: reserves $719.55 bn week ended 6 Nov (latest found; newer weekly data not located); Governor Malhotra 'no target level or band, only curb excessive volatility' (Hans India 23 Oct 2026, Tribune 8 Apr 2026); Pioneer: 94.94 on 2 Sep 2026. Brent ~$95 as in today's news-2 post (PTI 95.78). All example numbers computed in Python (3.44% dearer, ₹61,800, ₹3,090, ₹8,539→₹8,832, ₹1.85/litre at 159 L). One image for part 1.",
+   "web": {
+    "kind": "samjho",
+    "topic": "rupee",
+    "date": "2026-12-02",
+    "samjho": {
+     "n": 4,
+     "slug": "how-the-rupee-dollar-rate-moves"
+    },
+    "title": "Money Samjho #4: Who decides the rupee-dollar rate, and why it matters to you",
+    "summary": "The rupee-dollar rate is set by buyers and sellers of dollars, like tomatoes at a mandi. Here's why oil and investor money move it, what RBI does, and what a ₹89.88 to ₹92.97 move means for fees, remittances and oil.",
+    "body": "## The short answer\nThe rupee-dollar rate is the **price of one US dollar in rupees**. Nobody fixes it by order. It is set every day in the currency market by people who want dollars and people who have dollars to sell. When more people want dollars, the dollar gets dearer and we say the rupee has **weakened**. The Reserve Bank of India (RBI) steps in only to calm sudden, sharp swings.\n\nOn 2 December 2026 the rupee closed at **₹92.97 per dollar**, 55 paise weaker than the day before, as oil prices jumped and share prices fell. A year earlier, on 2 December 2025, it closed at **₹89.88**.\n\n## Think of the dollar as tomatoes at a mandi\nAt a vegetable mandi, nobody announces the price of tomatoes. If many buyers turn up and few trucks arrive, the price goes up. If trucks pile in and buyers are few, it comes down.\n\nDollars in India work the same way. Every day, banks buy and sell dollars for their customers, and the price moves to match buyers with sellers.\n\n**Who buys dollars (pushes the dollar up, rupee down):**\n- Oil companies, because India buys most of its crude oil abroad and pays in dollars\n- Importers of phones, electronics, machinery and gold\n- Families paying college fees or holidays abroad\n- Foreign investors taking money out of Indian shares and bonds\n\n**Who sells dollars (pushes the dollar down, rupee up):**\n- Exporters, such as IT companies and factories selling abroad\n- Indians working abroad who send money home\n- Foreign investors putting money into India\n\n## Why the rate changes\nAnything that changes the number of buyers or sellers moves the price.\n\n**Oil is the big one.** India imported about **88.7%** of the crude oil it used in 2025-26, the government told the Rajya Sabha. In April–September 2026, the crude import bill was **$90.6 billion**, up from $61.9 billion a year earlier, mainly because oil got dearer, not because India bought much more of it. When oil jumps, as it did this week to about **$95 a barrel**, oil companies need more dollars, and the rupee feels it.\n\n**Money moving in and out also matters.** When foreign investors pull money out, they sell rupees and buy dollars. When they come in, the opposite happens.\n\n**It moves both ways.** In early September 2026 the rupee was close to **₹95 per dollar**. It then strengthened before slipping again this week. So a weak rupee today does not mean it only ever goes one way.\n\n## What does RBI do?\nBack at the mandi, imagine a government store holding a **buffer stock** of tomatoes. When prices shoot up too fast, it releases some stock to calm things down.\n\nRBI does something similar with dollars. It holds **foreign exchange reserves** of about **$720 billion** (week ended 6 November 2026). When the rupee swings too sharply, RBI can sell dollars from these reserves so the price moves more smoothly.\n\nBut RBI does not try to hold the rupee at a fixed number. Governor Sanjay Malhotra has said several times that RBI does **not target any level or band** for the rupee, and acts only against excessive or speculative swings. The market decides the level.\n\n## Worked example: same dollars, more rupees\nHere is what the move from ₹89.88 (2 Dec 2025) to ₹92.97 (2 Dec 2026) means. The dollar amounts stay the same; only the rupee cost changes.\n\n| What | At ₹89.88 | At ₹92.97 | Difference |\n|---|---|---|---|\n| 1 US dollar | ₹89.88 | ₹92.97 | +₹3.09 |\n| $20,000 college fee abroad | ₹17,97,600 | ₹18,59,400 | +₹61,800 |\n| $1,000 an NRI sends home | ₹89,880 | ₹92,970 | +₹3,090 |\n| One $95 barrel of crude oil | ₹8,539 | ₹8,832 | +₹294 |\n\nThe dollar became about **3.4% dearer** in a year. A barrel holds about 159 litres, so for the same $95 barrel, the crude itself costs roughly ₹1.85 more per litre before refining, taxes and dealer margins. (This shows the effect of the rupee alone, holding the oil price fixed.)\n\n## Who gains and who pays more\n**Gain when the rupee weakens:**\n- Exporters, who earn dollars and get more rupees for them\n- Families receiving money from relatives abroad\n\n**Pay more when the rupee weakens:**\n- Importers, and in time shoppers buying imported goods like phones and electronics\n- Students and families paying fees abroad\n- Tourists travelling abroad\n- India's oil import bill, which can feed into fuel and transport costs\n\nWhen the rupee strengthens, it works the other way round.\n\n## What it means for you\n- **Paying in dollars soon?** Every ₹1 move on $10,000 is ₹10,000. A bill fixed in dollars can change in rupees even when the dollar price stays the same.\n- **Receiving money from abroad?** Banks and remittance services add a margin to the market rate. Compare the rate you are offered with the day's market rate before sending.\n- **Watch the news that moves buyers and sellers:** oil prices, foreign investor flows and RBI's decisions. RBI's next rate decision is due on **Friday, 4 December**.\n\nSee today's rate on the **Rupee–dollar rate** page on wisecrest.in. Planning studies abroad? The **Education loan EMI calculator** shows what a loan for fees would cost each month.\n\n*This is an explainer, not financial advice.*",
+    "sources": [
+     {
+      "name": "PTI-Bhasha: Rupee falls 55 paise to 92.97 per dollar, 2 Dec 2026 (via ThePrint Hindi)",
+      "url": "https://hindi.theprint.in/india/economy/rupee-falls-55-paise-to-92-97-per-dollar/1067559/"
+     },
+     {
+      "name": "Reuters: Indian rupee hits near two-week low, 2 Dec 2026 (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return"
+     },
+     {
+      "name": "Business Standard: Rupee closes at 89.88, 2 Dec 2025",
+      "url": "https://www.business-standard.com/economy/news/short-covering-drives-rupee-towards-90-vs-dollar-as-pressure-returns-125120201053_1.html"
+     },
+     {
+      "name": "The Daily Pioneer: Rupee closes at 94.94, 2 Sep 2026",
+      "url": "https://dailypioneer.com/news/rupee-gains-28-paise-to-close-at-94-94-against-us-dollar"
+     },
+     {
+      "name": "ThePrint: Crude import dependence 88.7% in 2025-26 (Rajya Sabha reply)",
+      "url": "https://theprint.in/economy/indias-crude-import-dependence-rises-to-record-88-7-as-domestic-output-continues-to-decline/2998114/"
+     },
+     {
+      "name": "ThePrint: Crude import bill $90.6 bn in Apr–Sep 2026 (PPAC data)",
+      "url": "https://theprint.in/economy/indias-crude-import-bill-jumps-46-to-90-6-billion-in-april-september-as-oil-prices-surge/3074774/"
+     },
+     {
+      "name": "Free Press Journal (IANS): Forex reserves $719.55 bn, week ended 6 Nov 2026 (RBI data)",
+      "url": "https://www.freepressjournal.in/business/indias-forex-reserves-rise-249-billion-to-71955-billion-gold-holdings-surge-to-1048-billion"
+     },
+     {
+      "name": "The Hans India: RBI does not target any rupee level, Governor Malhotra (23 Oct 2026)",
+      "url": "https://www.thehansindia.com/business/rbi-does-not-target-any-specific-rupee-level-focuses-on-curbing-volatility-governor-malhotra-1135051"
+     },
+     {
+      "name": "Tribune: Forex intervention only to curb volatility (8 Apr 2026)",
+      "url": "https://www.tribuneindia.com/news/business/rbi-governor-says-forex-intervention-only-to-curb-volatility-not-targeting-specific-level-of-rupee/"
+     }
+    ]
+   }
   }
  ]
 }
