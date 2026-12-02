@@ -324,7 +324,7 @@ function render() {
       ${p.web ? `<details class="web"><summary>🌐 Website version · ${esc(where(p.web))}</summary><h4>${esc(p.web.title || "")}</h4><p>${esc(p.web.summary || "")}</p><div class="wb">${esc(p.web.body || "")}</div></details>
       <label class="sw"><input type="checkbox" data-web ${p.showOnWeb === false ? "" : "checked"}> Also show on wisecrest.in when marked posted</label>` : ""}
       <div class="row"><button class="x" data-act="share">${parts.length > 1 ? "Post part 1 on X" : "Post on X"}</button></div>
-      <div class="row"><button class="ghost small" data-act="wa" style="border-color:#25D366;color:#25D366">💬 WhatsApp Channel</button></div>
+      <div class="row">${p.image ? `<button class="ghost small" data-act="save" style="border-color:#25D366;color:#25D366">💬 1. Save image</button>` : ""}<button class="ghost small" data-act="wa" style="border-color:#25D366;color:#25D366">💬 ${p.image ? "2. " : ""}Copy text & open channel</button></div>
       <div class="row"><button class="ghost small" data-act="copy">Copy text</button>${p.image ? `<button class="ghost small" data-act="save">Save image</button>` : ""}</div>
       <div class="row"><button class="ghost small" data-act="posted">Mark posted</button><button class="ghost small" data-act="skipped">Skip</button>${st !== "pending" ? `<button class="ghost small" data-act="pending">Undo</button>` : ""}</div>
     </div>`;
@@ -347,21 +347,12 @@ function communityBlock(p) {
 // WhatsApp Channel: no length limit, so the whole thread goes as one message with the first image.
 const WA_CHANNEL = "https://whatsapp.com/channel/0029VbEzJ7N0lwglBM2moY3C";
 async function shareWhatsApp(card) {
-  const { p, parts } = current(card);
+  // WhatsApp's share sheet doesn't list channels, so: image saved to Photos first, then copy text and open the channel.
+  const { parts } = current(card);
   const text = parts.map((t) => t.replace(/\s*🧵\s*/g, " ").trim()).join("\n\n");
   await copy(text);
-  try {
-    if (p.image && navigator.canShare) {
-      const f = FILES[p.id] || await imageFile(p);
-      if (navigator.canShare({ files: [f] })) {
-        toast("Text copied – choose WhatsApp → Bazaar Bhav channel, then paste as caption");
-        await navigator.share({ files: [f] });
-        return;
-      }
-    }
-  } catch (e) { if (e.name === "AbortError") return; }
-  toast("Text copied – opening your channel, paste it there");
-  setTimeout(() => { location.href = WA_CHANNEL; }, 900);
+  toast("Text copied – in the channel tap + → Photos → pick the image → paste as caption");
+  setTimeout(() => { location.href = WA_CHANNEL; }, 1200);
 }
 async function shareCommunity(card, i) {
   const { p } = current(card), ta = card.querySelector(`textarea[data-ci="${i}"]`), c = p.community[i];
