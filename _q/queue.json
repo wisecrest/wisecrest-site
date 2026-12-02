@@ -739,6 +739,99 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-02-rates",
+   "type": "Rates check",
+   "when": "Wed 2 Dec, 17:40 IST",
+   "parts": [
+    "Gold 24K ₹1,23,996 · 22K ₹1,13,580 · Silver ₹1,50,271/kg (IBJA AM, 2 Dec)"
+   ],
+   "note": "IBJA PM column still blank at ibjarates.com when checked twice ~17:40–17:46 IST, so these are the 2 Dec AM rates (page table has no date label; confirmed as 2 Dec AM by Aaj Tak 2 Dec 1:25 pm, which quotes the same 1,23,996 / 92,997 / 72,538 / silver 1,50,271 vs previous close 1,25,271 – matches IBJA 1 Dec PM). Ratios check: 916 = 91.6%, 750 = 75.0% of 999. Move vs 1 Dec PM: gold −1.0%, silver −2.0%. Cities: Business Today, 2 Dec 10:44 am (morning prices). If you'd rather wait for PM, don't approve – tomorrow's run will pick up the new day.",
+   "rates": {
+    "gold": {
+     "d": "2026-12-02",
+     "v": 123996,
+     "session": "AM",
+     "pur": {
+      "995": 123500,
+      "916": 113580,
+      "750": 92997,
+      "585": 72538
+     },
+     "src": [
+      "India Bullion and Jewellers Association (IBJA), ibjarates.com – 999 AM rate, excl. 3% GST & making charges",
+      "इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन (IBJA), ibjarates.com – 999 AM भाव, 3% GST और मेकिंग चार्ज अलग"
+     ]
+    },
+    "silver": {
+     "d": "2026-12-02",
+     "v": 150271,
+     "session": "AM",
+     "src": [
+      "India Bullion and Jewellers Association (IBJA), ibjarates.com – 999 AM rate, excl. 3% GST",
+      "इंडिया बुलियन एंड ज्वैलर्स एसोसिएशन (IBJA), ibjarates.com – 999 AM भाव, 3% GST अलग"
+     ]
+    },
+    "cities": {
+     "d": "2026-12-02",
+     "src": "Business Today, 2 Dec 2026",
+     "rows": [
+      [
+       "Delhi",
+       "दिल्ली",
+       124970,
+       114556,
+       153070
+      ],
+      [
+       "Mumbai",
+       "मुंबई",
+       125180,
+       114748,
+       153330
+      ],
+      [
+       "Chennai",
+       "चेन्नई",
+       125550,
+       115088,
+       153780
+      ],
+      [
+       "Kolkata",
+       "कोलकाता",
+       125020,
+       114602,
+       151860
+      ],
+      [
+       "Bengaluru",
+       "बेंगलुरु",
+       125280,
+       114840,
+       153460
+      ],
+      [
+       "Hyderabad",
+       "हैदराबाद",
+       125450,
+       114996,
+       153600
+      ]
+     ]
+    },
+    "sources": [
+     {
+      "name": "IBJA rates",
+      "url": "https://ibjarates.com/"
+     },
+     {
+      "name": "Business Today city rates",
+      "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-2-check-latest-in-delhi-mumbai-kolkata-other-cities-570653-2026-12-02"
+     }
+    ]
+   }
   }
  ]
 }
