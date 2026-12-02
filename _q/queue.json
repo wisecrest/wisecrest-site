@@ -629,6 +629,31 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-02-morning",
+   "type": "Morning news",
+   "when": "Wed 2 Dec, 7:00",
+   "image": "/_q/img/2026-12-02-morning.png",
+   "parts": [
+    "🏦 Bank rates went up in October, new RBI data show.\n\nNew loans: average rate 8.45% (Sept: 8.33%)\nNew FDs: average rate 5.82% (Sept: 5.61%)\nAll loans outstanding: 9.06% (8.96%)\n\nAnd the 1-year MCLR, a benchmark for many older loans, rose to 8.70% in Nov (Oct: 8.55%).",
+    "What it means for you:\n• New FDs pay a little more, so compare banks before you book or renew\n• If your loan is linked to MCLR, your EMI can rise at the next reset. ₹30 lakh over 20 years: 8.55% → 8.70% is about ₹286 more a month\n• RBI's next rate decision: Fri, 4 Dec"
+   ],
+   "note": "Source: RBI press release 'Lending and Deposit Rates of Scheduled Commercial Banks – November 2026' (prid 64080, dated 30 Nov; data for October, MCLR for November), opened this run. Not covered by earlier runs. Nothing else new in the last 24 hours qualified: rupee moved only 2 paise on 1 Dec (92.42, PTI), no new RBI penalties, rules or scam warnings on the 1 Dec list. EMI example computed: ₹30 lakh, 240 months. 4 Dec RBI decision date as in the 30 Nov 'This week' post and press reports (PTI: 'later this week').",
+   "web": {
+    "kind": "news",
+    "topic": "rates",
+    "date": "2026-12-02",
+    "title": "Banks raised loan and FD rates in October, RBI data show",
+    "summary": "The average rate on new bank loans rose to 8.45% in October from 8.33% in September, and the average rate on new fixed deposits rose to 5.82% from 5.61%, according to RBI data. The 1-year median MCLR rose to 8.70% in November.",
+    "body": "## What happened\nThe Reserve Bank of India's monthly data on bank lending and deposit rates, released on 30 November, show that banks charged more on loans and paid more on fixed deposits in October 2026. The figures are averages across all scheduled commercial banks, weighted by the size of each loan or deposit.\n\n| | October 2026 | September 2026 |\n| --- | --- | --- |\n| Average rate on **new** loans | 8.45% | 8.33% |\n| Average rate on **all** loans outstanding | 9.06% | 8.96% |\n| Average rate on **new** term deposits (FDs) | 5.82% | 5.61% |\n| Average rate on **all** term deposits outstanding | 6.57% | 6.55% |\n\nThe **1-year MCLR** (median across banks) rose to **8.70% in November** from 8.55% in October. MCLR (marginal cost of funds based lending rate) is the internal benchmark many older floating-rate loans are linked to.\n\n## What it means for you\n- **Fixed deposits:** new FDs are paying more on average than a month earlier. On a ₹1 lakh one-year deposit, the move from 5.61% to 5.82% is about ₹210 more in a year (₹5,820 vs ₹5,610, before tax). Rates differ a lot between banks, so compare before you book or renew.\n- **Loans linked to MCLR:** these reset on a fixed date (often every 6 or 12 months). If the bank's MCLR is higher on your reset date, your EMI or loan tenure goes up.\n- **Loans linked to the repo rate:** these follow RBI's policy rate, and RBI's next rate decision is due on Friday, 4 December.\n\n### Example: a ₹30 lakh home loan over 20 years\n\n| Interest rate | Monthly EMI |\n| --- | --- |\n| 8.55% | ₹26,130 |\n| 8.70% | ₹26,416 |\n| Difference | about ₹286 a month |\n\nTry your own numbers with the EMI calculator and the FD calculator on wisecrest.in.\n\n## What to check\n- Your loan statement: is the loan linked to MCLR or the repo rate, and when is the next reset date?\n- Your FD maturity dates, so you can compare rates when they come up for renewal.",
+    "sources": [
+     {
+      "name": "RBI press release: Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64080"
+     }
+    ]
+   }
   }
  ]
 }
