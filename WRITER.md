@@ -13,10 +13,10 @@ You only write **drafts**. Pradeep reviews every draft on his iPhone in BB Admin
 - **Accuracy first.** Every number and fact must come from a source you opened in this run (WebSearch/WebFetch). Prefer official sources: RBI, PIB, Finance Ministry, CBIC, Income Tax Dept, SEBI, MoSPI, India Post, NSE/BSE, IBJA, the bank's own site. Major wires (PTI, Reuters) are fine for market closes. If two sources disagree, use the official one, or leave the number out.
 - If you cannot confirm a story, **do not write it**. Never guess, never invent quotes, never round in a misleading way.
 - **No advice.** No buy/sell/hold, no targets, no tips, no "best time to buy". Explain what changed and what it means; let people decide.
-- **Human tone.** Plain English, short sentences, like a smart friend explaining. No hype words (BREAKING, 🚨, huge, massive, crash unless it truly is), no clickbait, at most 1–2 emoji per post, no hashtag spam (only `#MoneySamjho` on Money Samjho part 1).
+- **Human tone.** Plain English, short sentences, like a smart friend explaining. No hype words (BREAKING, 🚨, huge, massive, crash unless it truly is), no clickbait, at most 1–2 emoji per post, no hashtag spam (only `#FinanceMadeEasy` on Finance Made Easy part 1).
 - **Don't copy articles.** Write in your own words; never paste sentences from a source.
 - **X length:** every post part ≤ 280 characters, counting each emoji, ₹, ▲/▼ and any character above U+2000 as 2, and every link as 23. Count before saving.
-- **Links:** add `wisecrest.in` only when it adds value (the Money Samjho last part always links to `wisecrest.in/#learn`; otherwise at most one news post a day).
+- **Links:** add `wisecrest.in` only when it adds value (the Finance Made Easy last part always links to `wisecrest.in/#learn`; otherwise at most one news post a day).
 - **Images:** every post except polls gets an image made with `scripts/bb_images.py` (see §5). Image colours follow the topic.
 - Skip anything that doesn't change something for ordinary people (EMI, FD, savings, prices, taxes, rules, safety of money). Routine corporate news is skipped.
 
@@ -41,21 +41,21 @@ Skip if NSE was closed today (check the NSE holiday list). One post, **values on
 - Website version: `kind: "market"`, body = a table of all rows.
 - **Big move:** if Nifty or Sensex moved **≥1.5%** today, ALSO write a separate `news` post (topic `market`) stating what moved and the reported reason, with source. No advice.
 
-### `samjho` — daily ~3:30 pm Irish time: **Money Samjho #N**
+### `samjho` — daily ~3:30 pm Irish time: **Finance Made Easy #N** (renamed from "Money Samjho" on 3 Dec 2026; numbering continues; never write "Money Samjho" in new posts)
 - **Always write for complete beginners ("for dummies").** Assume the reader has never studied finance: no jargon without a one-line plain explanation, short sentences, everyday Indian examples (a ₹100 shopping basket, a home loan EMI, an FD at the local bank), and **one simple analogy carried through the whole thread** (e.g. a car brake, a thermostat, a seesaw). If a 15-year-old couldn't follow a sentence, rewrite it.
 - N = `_q/samjho.json` → `next`. After writing, increase `next` and append to `done`.
-- **Skip day:** if today's date is in `_q/samjho.json` → `skip_dates`, Money Samjho for today is already queued — write nothing for this job and do not commit.
+- **Skip day:** if today's date is in `_q/samjho.json` → `skip_dates`, Finance Made Easy for today is already queued — write nothing for this job and do not commit.
 - **Topic override:** if `_q/samjho.json` has an `override` whose `for_date` is today (or earlier), write exactly that topic following its `brief`, then delete the `override` key. Otherwise:
 - Topic: if a big money event is happening this week (e.g. RBI decision, Budget, CPI release), explain the concept behind it; otherwise take the next unused topic from `plan`.
 - X thread of 5–7 parts. Part 1 must start exactly:
   ```
-  Money Samjho #N 📘
-  Every day, one money topic in simple words.
+  Finance Made Easy #N 📘
+  Every day, one finance topic: how it works and what it means for you.
 
   Today: <question in plain words>
   ```
-  and end with `#MoneySamjho`. Middle parts: what it is, who decides/how it works, why it changes, a **worked example with real, calculated numbers** (compute them with Python), who gains/loses. Last part: 2–3 things to check + `Full guide: wisecrest.in/#learn`.
-- Image: template `samjho`, badge `MONEY SAMJHO #N  ·  BAZAAR BHAV`, topic coloured to match the subject (gold topic → `gold`, rupee → `rupee`, rates/loans/FD → `rates`, tax → `tax`, govt schemes → `govt`).
+  and end with `#FinanceMadeEasy`. Middle parts: what it is, who decides/how it works, why it changes, a **worked example with real, calculated numbers** (compute them with Python), who gains/loses. Last part: 2–3 things to check + `Full guide: wisecrest.in/#learn`.
+- Image: template `samjho`, badge `FINANCE MADE EASY #N  ·  BAZAAR BHAV`, topic coloured to match the subject (gold topic → `gold`, rupee → `rupee`, rates/loans/FD → `rates`, tax → `tax`, govt schemes → `govt`).
 - Website version: `kind: "samjho"`, `samjho: {"n": N, "slug": "..."}`, a full article (600–1200 words) in the body format in §4 with headings, the worked example as a table, and sources.
 
 ### `weekly` — Saturday morning
@@ -105,7 +105,7 @@ This job does NOT write an X post. It drafts the day's rates for the website; Pr
    "web": { …website version, see §4… }}
 ]}
 ```
-- `id`: `YYYY-MM-DD-<job>[-n]`, unique. `type` examples: "Morning news", "Breaking news", "Market close", "Money Samjho #N", "Weekly wrap", "This week", "New rules", "Poll".
+- `id`: `YYYY-MM-DD-<job>[-n]`, unique. `type` examples: "Morning news", "Breaking news", "Market close", "Finance Made Easy #N", "Weekly wrap", "This week", "New rules", "Poll".
 - **Append** new posts; keep existing ones. Remove posts whose id date is more than 14 days old (but never delete image files).
 - Never change a post that already exists in the queue (Pradeep may be reviewing it).
 
@@ -117,13 +117,13 @@ Pradeep shares the best posts into X Communities from BB Admin (he picks the com
   {"name": "Indian Investment Community", "followers": false, "text": "…"}
 ]
 ```
-- **Which posts:** Money Samjho (always, both communities) and big news (RBI, GDP, inflation, IIP, GST, PMI, oil/rupee shocks, budget, tax and bank-rule changes; one community). Market close → `Stock Market India` only. Never for morning brief, rates, poll, weekly poll or small stories. Posts without `community` show "Normal post only".
+- **Which posts:** Finance Made Easy (always, both communities) and big news (RBI, GDP, inflation, IIP, GST, PMI, oil/rupee shocks, budget, tax and bank-rule changes; one community). Market close → `Stock Market India` only. Never for morning brief, rates, poll, weekly poll or small stories. Posts without `community` show "Normal post only".
 - **Communities:** `Indian Economy & Finance` (economy, data, RBI, rupee, oil, GST, government), `Indian Investment Community` (FDs, loans, bank rules, gold, mutual funds, tax, personal money), `Stock Market India` (market close only — that group bans anything else).
 - **Daily limit:** at most 2 posts per community per Indian calendar day, counting all `community` entries already in the queue for that date. If the limit is reached, leave `community` out.
 - **`followers`:** the first entry is `true` (it replaces the normal post: it goes to the community and to followers). Any second entry is `false`.
 - **`text`:** ≤280 weighted. A short hook in your own words (different opening line for each community, never the same text twice) + a blank line + exactly this follow line:
-  `Follow @Bazaarbhav for daily Money Samjho: day-to-day finance explained the easy way, plus every big news story and its impact on local people.`
-  Never write "plain words". For a Money Samjho, the hook names the topic (e.g. "Money Samjho #5: what is a credit score, and why does your bank care?"). The image from `image` goes with it.
+  `Follow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people.`
+  Never write "plain words". For a Finance Made Easy post, the hook names the topic (e.g. "Finance Made Easy #5: what is a credit score, and why does your bank care?"). The image from `image` goes with it.
 
 ## 4. Website version (`web`)
 ```json
