@@ -41,6 +41,9 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
 .tabs{display:flex;gap:6px;margin:0 0 14px;overflow-x:auto}
 .tabs button{width:auto;padding:8px 14px;border-radius:999px;background:var(--card);color:var(--mute);border:1px solid var(--line);font-size:14px;white-space:nowrap}
 .tabs button.on{color:#1a1200;background:var(--gold);border-color:var(--gold)}
+.ptabs button{font-size:15px;font-weight:700;flex:1}
+.ptabs button.on{background:#fff;color:#111;border-color:#fff}
+.ptabs button i{font-style:normal;display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:9px;background:#e11d48;color:#fff;font-size:12px}
 .post{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:16px}
 .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}
 .tag{font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--gold)}
@@ -125,6 +128,11 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
 
 <!-- dashboard -->
 <section id="s-dash" class="screen">
+  <div class="tabs ptabs" id="ptabs">
+    <button data-plat="x" class="on">𝕏 X</button>
+    <button data-plat="c">👥 Community</button>
+    <button data-plat="wa">💬 WhatsApp</button>
+  </div>
   <div class="tabs" id="tabs">
     <button data-f="pending" class="on">To post</button>
     <button data-f="posted">Posted</button>
@@ -304,15 +312,43 @@ function ratesCard(p, st) {
     <div class="row"><button class="ghost small" data-act="skipped">Skip</button>${st !== "pending" ? `<button class="ghost small" data-act="pending">Undo</button>` : ""}</div>
   </div>`;
 }
+// Each platform has its own "done" mark, so X, Community and WhatsApp are tracked separately.
+let PLAT = "x";
+const commOf = (p) => (Array.isArray(p.community) ? p.community : []);
+function relevant(p, plat) {
+  if (plat === "x") return !p.only || p.only === "x";
+  if (plat === "c") return !p.only && commOf(p).length > 0;
+  // WhatsApp channel started 2 Dec 2026: older posts only via their WhatsApp-only copies.
+  return !p.rates && !p.poll && (p.only === "wa" || (!p.only && String(p.id) >= "2026-12-03")) && !POSTS.some((o) => o.wa_of === p.id);
+}
+function pStatus(p, plat) {
+  const d = p.done || {};
+  if (plat === "x") return p.status || "pending";
+  if (plat === "wa") return d.wa || "pending";
+  if (d.c === "skipped") return "skipped";
+  return commOf(p).every((_, i) => d["c" + i] === "posted") ? "posted" : "pending";
+}
+function stTag(st) { return `<span class="status ${st}">${st === "pending" ? "To post" : st === "posted" ? "Done ✓" : st}</span>`; }
 function render() {
-  const list = POSTS.filter((p) => FILTER === "all" || (p.status || "pending") === FILTER)
+  document.querySelectorAll("#ptabs button").forEach((b) => {
+    const n = POSTS.filter((p) => relevant(p, b.dataset.plat) && pStatus(p, b.dataset.plat) === "pending").length;
+    b.innerHTML = { x: "𝕏 X", c: "👥 Community", wa: "💬 WhatsApp" }[b.dataset.plat] + (n ? `<i>${n}</i>` : "");
+    b.classList.toggle("on", b.dataset.plat === PLAT);
+  });
+  const list = POSTS.filter((p) => relevant(p, PLAT) && (FILTER === "all" || pStatus(p, PLAT) === FILTER))
     .sort((a, b) => String(a.when || "").localeCompare(String(b.when || "")));
-  if (!list.length) { $("list").innerHTML = `<div class="empty">${FILTER === "pending" ? "Nothing waiting. New posts will appear here." : "Nothing here yet."}</div>`; return; }
-  $("list").innerHTML = list.map((p) => {
-    const parts = partsOf(p), st = p.status || "pending";
-    if (p.rates) return ratesCard(p, st);
-    return `<div class="post" data-id="${esc(p.id)}">
-      <div class="meta"><span class="tag">${esc(p.type || "Post")}</span><span class="when">${esc(p.when || "")}</span><span class="status ${st}">${st === "pending" ? "To post" : st}</span></div>
+  if (!list.length) { $("list").innerHTML = `<div class="empty">${FILTER === "pending" ? "Nothing waiting here." : "Nothing here yet."}</div>`; return; }
+  $("list").innerHTML = list.map((p) => PLAT === "c" ? commCard(p) : PLAT === "wa" ? waCard(p) : xCard(p)).join("");
+  document.querySelectorAll(".post textarea").forEach(count);
+  list.forEach((p) => { if (p.image && !FILES[p.id]) imageFile(p).then((f) => (FILES[p.id] = f)).catch(() => {}); });
+}
+function xCard(p) {
+  const parts = partsOf(p), st = p.status || "pending";
+  if (p.rates) return ratesCard(p, st);
+  const c0 = commOf(p)[0];
+  return `<div class="post" data-id="${esc(p.id)}">
+      <div class="meta"><span class="tag">${esc(p.type || "Post")}</span><span class="when">${esc(p.when || "")}</span>${stTag(st)}</div>
+      ${c0 && c0.followers ? `<div class="note" style="border-color:var(--gold)">👥 Better: post this from the <b>Community</b> tab with “Share with followers” ON – it reaches the community and your followers in one post, and marks X done for you.</div>` : ""}
       ${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}
       ${parts.map((t, i) => `<div class="part"><label><span>${parts.length > 1 ? "Part " + (i + 1) + " of " + parts.length : "Text"}</span><span class="cnt"></span></label>
         ${p.images && p.images[i] && i > 0 ? `<img src="${esc(p.images[i])}" alt="" style="margin:4px 0 8px">` : ""}
@@ -320,17 +356,45 @@ function render() {
         ${parts.length > 1 ? `<div class="row"><button class="ghost small" data-copy="${i}">Copy part ${i + 1}</button>${p.images && p.images[i] ? `<button class="ghost small" data-saveimg="${i}">Save image ${i + 1}</button>` : ""}</div>` : ""}</div>`).join("")}
       ${p.poll ? `<div class="web"><b style="font-size:13px;color:var(--gold)">📊 X poll options (add them in X: tap the poll icon)</b>${p.poll.map((o, i) => `<div class="row" style="align-items:center"><span style="flex:3">${i + 1}. ${esc(o)}</span><button class="ghost small" data-copyopt="${i}">Copy</button></div>`).join("")}</div>` : ""}
       ${p.note ? `<div class="note">${esc(p.note)}</div>` : ""}
-      ${communityBlock(p)}
       ${p.web ? `<details class="web"><summary>🌐 Website version · ${esc(where(p.web))}</summary><h4>${esc(p.web.title || "")}</h4><p>${esc(p.web.summary || "")}</p><div class="wb">${esc(p.web.body || "")}</div></details>
       <label class="sw"><input type="checkbox" data-web ${p.showOnWeb === false ? "" : "checked"}> Also show on wisecrest.in when marked posted</label>` : ""}
       <div class="row"><button class="x" data-act="share">${parts.length > 1 ? "Post part 1 on X" : "Post on X"}</button></div>
-      <div class="row">${p.image ? `<button class="ghost small" data-act="save" style="border-color:#25D366;color:#25D366">💬 1. Save image</button>` : ""}<button class="ghost small" data-act="wacopy" style="border-color:#25D366;color:#25D366">💬 ${p.image ? "2" : "1"}. Copy text</button><button class="ghost small" data-act="wa" style="border-color:#25D366;color:#25D366">💬 ${p.image ? "3" : "2"}. Open channel</button></div>
       <div class="row"><button class="ghost small" data-act="copy">Copy text</button>${p.image ? `<button class="ghost small" data-act="save">Save image</button>` : ""}</div>
-      <div class="row"><button class="ghost small" data-act="posted">Mark posted</button><button class="ghost small" data-act="skipped">Skip</button>${st !== "pending" ? `<button class="ghost small" data-act="pending">Undo</button>` : ""}</div>
+      <div class="row"><button class="ghost small" data-act="posted">✅ Mark posted on X</button><button class="ghost small" data-act="skipped">Skip</button>${st !== "pending" ? `<button class="ghost small" data-act="pending">Undo</button>` : ""}</div>
     </div>`;
-  }).join("");
-  document.querySelectorAll(".post textarea").forEach(count);
-  list.forEach((p) => { if (p.image && !FILES[p.id]) imageFile(p).then((f) => (FILES[p.id] = f)).catch(() => {}); });
+}
+function commCard(p) {
+  const d = p.done || {}, st = pStatus(p, "c"), cs = commOf(p);
+  return `<div class="post" data-id="${esc(p.id)}">
+    <div class="meta"><span class="tag">${esc(p.type || "Post")}</span><span class="when">${esc(p.when || "")}</span>${stTag(st)}</div>
+    ${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}
+    ${cs.map((c, i) => { const ok = d["c" + i] === "posted"; return `<div class="web cpart" style="margin-top:10px${ok ? ";opacity:.6" : ""}">
+      <div style="font-size:14px;margin-bottom:6px">👉 Post in: <b>${esc(c.name)}</b>${ok ? " · <b style=\"color:#22c55e\">Done ✓</b>" : ""}<br>“Share with followers”: <b style="color:${c.followers ? "#22c55e" : "#f87171"}">${c.followers ? "ON" : "OFF"}</b></div>
+      <label><span>Community text</span><span class="cnt"></span></label>
+      <textarea class="ctx" data-ci="${i}">${esc(c.text || "")}</textarea>
+      <div class="row"><button class="x" data-cshare="${i}">📣 Share to ${esc(c.name)}</button></div>
+      <div class="row">${ok ? `<button class="ghost small" data-cdone="${i}" data-v="pending">Undo</button>` : `<button class="ghost small" data-cdone="${i}" data-v="posted">✅ Mark done in ${esc(c.name)}</button>`}</div></div>`; }).join("")}
+    <div style="font-size:12px;opacity:.75;margin-top:8px">In X: tap “Everyone” at the top → pick the community → paste → set “Share with followers” as shown → Post.</div>
+    <div class="row"><button class="ghost small" data-cskip="1">${st === "skipped" ? "Undo skip" : "Skip communities"}</button></div>
+  </div>`;
+}
+function waCard(p) {
+  const st = pStatus(p, "wa"), text = partsOf(p).map((t) => t.replace(/\s*🧵\s*/g, " ").trim()).join("\n\n");
+  return `<div class="post" data-id="${esc(p.id)}">
+    <div class="meta"><span class="tag">${esc(p.type || "Post")}</span><span class="when">${esc(p.when || "")}</span>${stTag(st)}</div>
+    ${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}
+    <div class="wapart"><label><span>WhatsApp text (one message, no limit)</span></label><textarea class="watx" style="min-height:160px">${esc(text)}</textarea></div>
+    <div class="row">${p.image ? `<button class="ghost small" data-act="save" style="border-color:#25D366;color:#25D366">1. Save image</button>` : ""}<button class="ghost small" data-act="wacopy" style="border-color:#25D366;color:#25D366">${p.image ? "2" : "1"}. Copy text</button></div>
+    <div class="row"><button class="x" data-act="wa" style="background:#25D366;color:#fff">💬 ${p.image ? "3" : "2"}. Open channel</button></div>
+    <div style="font-size:12px;opacity:.75;margin-top:6px">In the channel: tap + → Photos → pick the image → paste the text as caption → send.</div>
+    <div class="row">${st === "pending" ? `<button class="ghost small" data-wadone="posted">✅ Mark done on WhatsApp</button><button class="ghost small" data-wadone="skipped">Skip</button>` : `<button class="ghost small" data-wadone="pending">Undo</button>`}</div>
+  </div>`;
+}
+async function setDone(p, key, v) {
+  p.done = { ...(p.done || {}), [key]: v };
+  render();
+  try { await api("posts/update", { id: p.id, done: { [key]: v } }); toast(v === "posted" ? "Marked done" : v === "skipped" ? "Skipped" : "Moved back"); }
+  catch (e) { toast(nice(e)); }
 }
 // Community versions: one post can go to one community only, so each entry is a separate post.
 function communityBlock(p) {
@@ -347,7 +411,8 @@ function communityBlock(p) {
 // WhatsApp Channel: no length limit, so the whole thread goes as one message with the first image.
 const WA_CHANNEL = "https://whatsapp.com/channel/0029VbEzJ7N0lwglBM2moY3C";
 function waText(card) {
-  return current(card).parts.map((t) => t.replace(/\s*🧵\s*/g, " ").trim()).join("\n\n");
+  const ta = card.querySelector("textarea.watx");
+  return ta ? ta.value : current(card).parts.map((t) => t.replace(/\s*🧵\s*/g, " ").trim()).join("\n\n");
 }
 function shareWhatsApp() {
   toast("Opening channel – tap + → Photos → pick the image → paste the text");
@@ -373,6 +438,7 @@ async function shareCommunity(card, i) {
 }
 function count(ta) {
   const n = xLen(ta.value), c = ta.parentElement.querySelector(".cnt");
+  if (!c) return;
   c.textContent = n + " / 280"; c.classList.toggle("over", n > 280);
 }
 function current(card) {
@@ -385,6 +451,7 @@ document.addEventListener("input", (e) => {
   if (e.target.tagName !== "TEXTAREA" || !e.target.closest(".post")) return;
   count(e.target);
   if (e.target.classList.contains("ctx")) { const { p } = current(e.target.closest(".post")); if (p.community) p.community[+e.target.dataset.ci].text = e.target.value; return; }
+  if (!e.target.closest(".part")) return;
   const card = e.target.closest(".post"), { p, parts } = current(card);
   p.parts = parts;
   clearTimeout(saveTimers[p.id]);
@@ -454,6 +521,7 @@ document.addEventListener("change", async (e) => {
 document.addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
   const card = b.closest(".post");
+  if (b.dataset.plat) { PLAT = b.dataset.plat; render(); window.scrollTo(0, 0); return; }
   if (b.dataset.f) { FILTER = b.dataset.f; document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("on", x === b)); render(); return; }
   if (!card) return;
   const { p, parts } = current(card);
@@ -462,6 +530,15 @@ document.addEventListener("click", (e) => {
   if (b.dataset.saveimg != null) return saveImage(p, p.images[+b.dataset.saveimg]);
   if (b.dataset.sharepart != null) return share(card, +b.dataset.sharepart);
   if (b.dataset.cshare != null) return shareCommunity(card, +b.dataset.cshare);
+  if (b.dataset.cdone != null) {
+    const i = +b.dataset.cdone, v = b.dataset.v;
+    setDone(p, "c" + i, v);
+    // A community post with "Share with followers" ON is also your normal X post.
+    if (v === "posted" && commOf(p)[i] && commOf(p)[i].followers && (p.status || "pending") === "pending") setStatus(p, "posted");
+    return;
+  }
+  if (b.dataset.cskip) return setDone(p, "c", pStatus(p, "c") === "skipped" ? "pending" : "skipped");
+  if (b.dataset.wadone) return setDone(p, "wa", b.dataset.wadone);
   const act = b.dataset.act;
   if (act === "share") share(card);
   else if (act === "copy") copy(parts.join("\n\n"));

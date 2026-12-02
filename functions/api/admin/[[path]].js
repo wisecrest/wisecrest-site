@@ -442,6 +442,11 @@ export async function onRequest({ request, env, params }) {
       if (Array.isArray(body.parts)) cur.parts = body.parts.slice(0, 25).map((t) => String(t).slice(0, 4000));
       if (["pending", "posted", "skipped"].includes(body.status)) { cur.status = body.status; cur.statusAt = new Date().toISOString(); }
       if (typeof body.showOnWeb === "boolean") cur.showOnWeb = body.showOnWeb;
+      // Per-platform marks: wa = WhatsApp channel, c = all communities skipped, c0..c4 = each community post.
+      if (body.done && typeof body.done === "object") {
+        cur.done = cur.done || {};
+        for (const [k, v] of Object.entries(body.done)) if (/^(wa|c|c[0-4])$/.test(k) && ["pending", "posted", "skipped"].includes(v)) cur.done[k] = v;
+      }
       state[id] = cur;
       await env.ADMIN.put("post-state", JSON.stringify(state));
       const onWebsite = (body.status !== undefined || body.showOnWeb !== undefined) ? await syncWebsite(env, url, id) : undefined;
