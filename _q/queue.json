@@ -596,6 +596,39 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-02-news",
+   "type": "Breaking news",
+   "when": "Wed 2 Dec, 8:55 IST",
+   "image": "/_q/img/2026-12-02-news.png",
+   "parts": [
+    "🌍 India spent $19.2 bn more abroad than it earned in July–September (the current account deficit), RBI data show.\n\nThat's 2% of GDP, up from $4.2 bn (0.5%) in April–June. A year ago: $18.8 bn (2.1%).\n\nGoods trade gap: $88.6 bn\nServices, net: +$53.9 bn\nMoney sent home: $39.3 bn",
+    "What it means for you:\n• A wider gap = India needs more dollars from outside, which can pressure the rupee\n• This time NRI deposits ($122.8 bn net) more than covered it: overall, $74.9 bn more came in than went out\n• A weaker rupee makes fuel, gadgets and trips abroad costlier"
+   ],
+   "note": "RBI balance of payments data for Jul–Sep 2026, released 1 Dec (RBI press release list shows 'Developments in India's Balance of Payments during Q2 2026-27', prid 64095, dated 1 Dec; the release page itself could not be opened this run). Figures from Reuters (via KFGO, 1 Dec: CAD $19.2 bn/2% GDP, Q1 $4.2 bn/0.5%, goods gap $88.6 bn vs $86.1 bn, remittances $39.3 bn vs $42.9 bn, NRI deposits $122.8 bn, BoP surplus $74.9 bn, FPI +$0.3 bn) and PTI (Business Standard, 11:52 pm IST 1 Dec: CAD $19.2 bn, year-ago $18.8 bn/2.1%, services $53.9 bn vs $50.9 bn, primary income $21.7 bn vs $17 bn). H1 figure left out: PTI's $25.4 bn doesn't match Reuters' Q1+Q2 ($23.4 bn). Released after the last news run, so not covered before.",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-12-02",
+    "title": "India's current account deficit widens to $19.2 billion in July–September",
+    "summary": "India's current account deficit rose to $19.2 billion (2% of GDP) in July–September 2026 from $4.2 billion in April–June, RBI data show. Large NRI deposit inflows still produced a $74.9 billion overall balance of payments surplus.",
+    "body": "## What happened\nIndia's **current account deficit** was **$19.2 billion**, or **2% of GDP**, in July–September 2026 (the second quarter of 2026-27), according to Reserve Bank of India data released on Tuesday, 1 December. The current account counts the money India earns from the rest of the world (exports of goods and services, money sent home by Indians abroad, income on investments) minus what it pays out. A deficit means more went out than came in.\n\n| | Jul–Sep 2026 | Apr–Jun 2026 | Jul–Sep 2025 |\n| --- | --- | --- | --- |\n| Current account deficit | $19.2 bn (2.0% of GDP) | $4.2 bn (0.5% of GDP) | $18.8 bn (2.1% of GDP) |\n| Goods trade deficit | $88.6 bn | $86.1 bn | $89.0 bn |\n| Services, net receipts | $53.9 bn | – | $50.9 bn |\n| Money sent home (private transfers) | $39.3 bn | $42.9 bn | – |\n| Net investment income paid out | $21.7 bn | $10.5 bn | $17.0 bn |\n\n## Why the gap widened\n- **Goods imports** stayed far ahead of exports: the goods trade gap rose to $88.6 billion from $86.1 billion in April–June.\n- **Less money sent home:** remittances from Indians abroad fell to $39.3 billion from $42.9 billion.\n- **More income paid abroad:** interest, dividends and profits paid to foreign investors more than doubled from the previous quarter, to $21.7 billion.\n- **Services helped:** net earnings from IT and other services rose to $53.9 billion from $50.9 billion a year ago.\n\n## The other side: dollars coming in\nEven with the deficit, India's overall balance of payments showed a large **surplus of $74.9 billion**, Reuters reported. The main reason was **non-resident (NRI) deposits**, which saw a net inflow of **$122.8 billion** in the quarter, largely through RBI's special dollar schemes aimed at supporting the rupee when high oil prices were putting pressure on it. Foreign portfolio investors put in a small net $0.3 billion.\n\n## What it means for you\n- **Rupee:** a wider current account gap means India needs more dollars from outside. When those dollars don't come in, the rupee tends to weaken. This quarter, NRI deposits filled the gap many times over.\n- **Prices:** a weaker rupee makes imported things costlier: petrol and diesel (India imports most of its oil), phones and electronics, gold, foreign travel and overseas education.\n- **For NRIs and families receiving money:** the exchange rate decides how many rupees each dollar sent home buys.\n- **RBI meeting this week:** the rate-setting committee began its meeting on 2 December, with the decision due on 4 December. The rupee and inflation are among the things it watches.\n\nTry the **gold** and **currency** pages on wisecrest.in to see today's rates.\n\nThis is information only, not advice.",
+    "sources": [
+     {
+      "name": "Reuters (via KFGO): India current account deficit widens in July-Sept",
+      "url": "https://kfgo.com/2026/12/01/india-current-account-deficit-widens-in-july-sept-balance-of-payment-in-surplus-on-dollar-flows/"
+     },
+     {
+      "name": "Business Standard (PTI): India's current account deficit at $19.2 bn in Sept quarter",
+      "url": "https://www.business-standard.com/amp/finance/news/india-s-current-account-deficit-at-19-2-bn-in-sept-quarter-rbi-data-126120100938_1.html"
+     },
+     {
+      "name": "RBI press releases",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+     }
+    ]
+   }
   }
  ]
 }
