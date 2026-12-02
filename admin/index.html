@@ -461,12 +461,22 @@ document.addEventListener("input", (e) => {
 // iPhone-safe copy: old-style copy first (synchronous, always inside the tap), clipboard API as backup.
 function copyOld(text) {
   const ta = document.createElement("textarea");
-  ta.value = text; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;left:0;opacity:0;font-size:16px";
+  ta.value = text; ta.contentEditable = "true"; ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0.01;font-size:16px";
   document.body.appendChild(ta);
   const r = document.createRange(); r.selectNodeContents(ta);
   const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); ta.setSelectionRange(0, text.length);
   let ok = false; try { ok = document.execCommand("copy"); } catch {}
   ta.remove(); sel.removeAllRanges();
+  return ok;
+}
+// Copy straight from a text box that is on screen (most reliable on iPhone). The text stays selected,
+// so if iOS blocks the copy you can still tap "Copy" in the bubble that appears.
+function copyFromBox(ta) {
+  const text = ta.value;
+  try { navigator.clipboard && navigator.clipboard.writeText(text).catch(() => {}); } catch {}
+  ta.focus(); ta.setSelectionRange(0, text.length);
+  let ok = false; try { ok = document.execCommand("copy"); } catch {}
+  toast(ok ? "Copied ✓ – now tap 3. Open channel" : "Text selected – tap Copy in the bubble");
   return ok;
 }
 async function copy(text) {
@@ -542,7 +552,7 @@ document.addEventListener("click", (e) => {
   const act = b.dataset.act;
   if (act === "share") share(card);
   else if (act === "copy") copy(parts.join("\n\n"));
-  else if (act === "wacopy") copy(waText(card));
+  else if (act === "wacopy") { const ta = card.querySelector("textarea.watx"); if (ta) copyFromBox(ta); else copy(waText(card)); }
   else if (act === "wa") shareWhatsApp();
   else if (act === "save") saveImage(p);
   else if (act) setStatus(p, act);
