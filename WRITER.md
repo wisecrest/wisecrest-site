@@ -50,7 +50,7 @@ Skip if NSE was closed today (check the NSE holiday list). One post, **values on
 - X thread of 5–7 parts. Part 1 must start exactly:
   ```
   Money Samjho #N 📘
-  Every day, one money topic in plain words.
+  Every day, one money topic in simple words.
 
   Today: <question in plain words>
   ```
@@ -108,6 +108,22 @@ This job does NOT write an X post. It drafts the day's rates for the website; Pr
 - `id`: `YYYY-MM-DD-<job>[-n]`, unique. `type` examples: "Morning news", "Breaking news", "Market close", "Money Samjho #N", "Weekly wrap", "This week", "New rules", "Poll".
 - **Append** new posts; keep existing ones. Remove posts whose id date is more than 14 days old (but never delete image files).
 - Never change a post that already exists in the queue (Pradeep may be reviewing it).
+
+### Community posts (`community`)
+Pradeep shares the best posts into X Communities from BB Admin (he picks the community in the X app; one post = one community). Add an optional `community` list to a post:
+```json
+"community": [
+  {"name": "Indian Economy & Finance", "followers": true, "text": "…"},
+  {"name": "Indian Investment Community", "followers": false, "text": "…"}
+]
+```
+- **Which posts:** Money Samjho (always, both communities) and big news (RBI, GDP, inflation, IIP, GST, PMI, oil/rupee shocks, budget, tax and bank-rule changes; one community). Market close → `Stock Market India` only. Never for morning brief, rates, poll, weekly poll or small stories. Posts without `community` show "Normal post only".
+- **Communities:** `Indian Economy & Finance` (economy, data, RBI, rupee, oil, GST, government), `Indian Investment Community` (FDs, loans, bank rules, gold, mutual funds, tax, personal money), `Stock Market India` (market close only — that group bans anything else).
+- **Daily limit:** at most 2 posts per community per Indian calendar day, counting all `community` entries already in the queue for that date. If the limit is reached, leave `community` out.
+- **`followers`:** the first entry is `true` (it replaces the normal post: it goes to the community and to followers). Any second entry is `false`.
+- **`text`:** ≤280 weighted. A short hook in your own words (different opening line for each community, never the same text twice) + a blank line + exactly this follow line:
+  `Follow @Bazaarbhav for daily Money Samjho: day-to-day finance explained the easy way, plus every big news story and its impact on local people.`
+  Never write "plain words". For a Money Samjho, the hook names the topic (e.g. "Money Samjho #5: what is a credit score, and why does your bank care?"). The image from `image` goes with it.
 
 ## 4. Website version (`web`)
 ```json
