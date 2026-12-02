@@ -699,6 +699,46 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-02-close",
+   "type": "Market close",
+   "when": "Wed 2 Dec, 17:10 IST",
+   "image": "/_q/img/2026-12-02-close.png",
+   "parts": [
+    "Market close | Wed 2 Dec\n\nNifty 50: 25,670.00 ▼0.86%\nSensex: 83,630.69 ▼1.01%\nBank Nifty: 63,785.55 ▼0.60%\n₹/$: 92.97 (▲55 paise, rupee weaker)\n₹/AED: 25.32\n\nGold and silver: IBJA PM rates for today not published yet."
+   ],
+   "note": "Values only. Nifty/Sensex: Business Today and PTI-Bhasha (ThePrint Hindi) agree 25,670 −223.25 (−0.86%) / 83,630.69 −852.39 (−1.01%); Kotak Neo agrees on closes and %; both tie exactly to yesterday's closes. Bank Nifty 63,785.55 −0.60% from Marketcalls only; ties to Tuesday's 64,168.05 (change −382.50 computed). Rupee: PTI 92.97 provisional, −55 paise from 92.42 (Reuters: 92.98 vs its 92.50). NOTE PTI now gives Tuesday's close as 92.42, not the 92.40 in yesterday's draft. Marketcalls said 93.12 – ignored. LEFT OUT: gold/silver (IBJA PM column blank ~17:20 IST; AM 1,23,996 / 1,50,271 – the 17:40 rates job may catch PM), €/£ (ECB 2 Dec rate not out until ~20:30 IST), Brent (96.31 Kotak 15:36 vs 96.20 Marketcalls vs 95.78 PTI), India VIX (16.09 +2.03% HDFC Sky vs 16.10 +2.09% Marketcalls), 10-yr yield (no source). No ≥1.5% move (Sensex −1.01%), so no extra news post.",
+   "web": {
+    "kind": "market",
+    "topic": "market",
+    "date": "2026-12-02",
+    "title": "Market close, 2 Dec: Sensex falls 1%, rupee weakens to 92.97",
+    "summary": "Nifty 50 closed at 25,670 (−0.86%) and Sensex at 83,630.69 (−1.01%); Bank Nifty fell 0.60% and the rupee weakened 55 paise to 92.97 per dollar.",
+    "body": "## Closing values\nWednesday 2 Dec 2026 close compared with Tuesday 1 Dec.\n\n| Market | 2 Dec | Change | % |\n|---|---|---|---|\n| Nifty 50 | 25,670.00 | −223.25 | −0.86% |\n| Sensex | 83,630.69 | −852.39 | −1.01% |\n| Bank Nifty | 63,785.55 | −382.50 | −0.60% |\n| ₹ per US$ | 92.97 | +0.55 | rupee 0.60% weaker |\n| ₹ per UAE dirham | 25.32 | +0.15 | rupee 0.60% weaker |\n\nThe rupee close is PTI's provisional figure (Tuesday's close: 92.42). Reuters put the close at 92.98. The ₹/AED rate is worked out from ₹/$ using the fixed peg of 3.6725 dirhams per dollar.\n\n## Not included today\n- **Gold and silver:** IBJA had not published its 2 Dec PM rates when this was written.\n- **₹/€ and ₹/£:** no reference rate for 2 Dec was available yet.\n- **Brent crude, India VIX and the 10-year bond yield:** sources gave different or unconfirmed closing figures, so they are left out.\n\nValues only. This is not investment advice.",
+    "sources": [
+     {
+      "name": "Business Today: BT Closing Bell, 2 Dec 2026",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-fall-for-second-day-what-lies-ahead-for-d-street-570766-2026-12-02"
+     },
+     {
+      "name": "Kotak Neo: Closing Bell, 2 Dec 2026",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"
+     },
+     {
+      "name": "Marketcalls post-market report (Bank Nifty)",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"
+     },
+     {
+      "name": "PTI-Bhasha: Rupee falls 55 paise to 92.97 (via ThePrint Hindi)",
+      "url": "https://hindi.theprint.in/india/economy/rupee-falls-55-paise-to-92-97-per-dollar/1067559/"
+     },
+     {
+      "name": "Reuters: Indian rupee hits near two-week low (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return"
+     }
+    ]
+   }
   }
  ]
 }
