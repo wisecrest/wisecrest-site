@@ -832,6 +832,22 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-02-poll",
+   "type": "Poll",
+   "when": "Wed 2 Dec",
+   "parts": [
+    "Quick poll 🗳️\n\nIf you suddenly needed money for an emergency, where would most of it come from?"
+   ],
+   "poll": [
+    "Savings account",
+    "FD or other deposit",
+    "Cash at home",
+    "Borrow / loan / card"
+   ],
+   "showOnWeb": false,
+   "note": "Neutral money-habits poll, no advice. Options ≤25 chars each."
   }
  ]
 }
