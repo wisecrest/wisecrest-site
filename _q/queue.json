@@ -654,6 +654,51 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-02-news-2",
+   "type": "Breaking news",
+   "when": "Wed 2 Dec, 12:55 IST",
+   "image": "/_q/img/2026-12-02-news-2.png",
+   "parts": [
+    "🛢️ Oil jumped almost 5% after Iran's Revolutionary Guards said tankers hit mines near the Strait of Hormuz, a key route for Gulf oil.\n\nBrent: about $95 a barrel\n\nToday in India:\nRupee slipped to about 92.8 per $ in early trade\nSensex fell as much as 1,268 points (1.5%)",
+    "What it means for you:\n• India buys most of its oil abroad, so dearer crude and a weaker rupee raise the import bill\n• If oil stays high, fuel, transport and everyday prices can feel it\n• Iran's claim isn't independently verified yet\n• RBI rate decision: Fri, 4 Dec"
+   ],
+   "note": "Oil: StockAnalysis (citing Reuters, 1 Dec 2:26 pm ET: IRGC says 2 tankers hit mines leaving Hormuz, a third caught fire north of Musandam; Brent +4.7% $94.66, WTI +4.8% $86.39 at 2:09 pm ET) and The National (1 Dec: Brent +4.68% $94.67; claims not independently verified). Brent ~$95 on Wed: Free Press Journal ($95.01, 10:08 IST) and Hindusthan Samachar ('past $95'). Rupee: FPJ 92.80 early (open 92.70, prev 92.42); Hindusthan Samachar 92.8375 (prev 92.52) — prev closes disagree, so left out of the X text. Sensex low 83,215.06, −1,268 pts (1.50% of 84,483.08 prev close), Nifty ~25,560 −1.28%: Business Today 12:46 IST — index levels will change by close. MPC 2–4 Dec, Reuters poll majority expecting hike: Kotak Neo 10:52 IST. Oil spike not covered by morning post.",
+   "web": {
+    "kind": "news",
+    "topic": "crude",
+    "date": "2026-12-02",
+    "title": "Oil jumps after Iran says tankers hit mines near Hormuz; rupee and Sensex slip",
+    "summary": "Brent crude rose almost 5% to about $95 a barrel after Iran's Revolutionary Guards said tankers hit mines near the Strait of Hormuz. On Wednesday the rupee slipped to about 92.8 per dollar and the Sensex fell as much as 1.5%.",
+    "body": "## What happened\nOil prices jumped on Tuesday, 1 December, after Iran's Revolutionary Guards (IRGC) navy said two tankers hit naval mines and exploded as they tried to leave the **Strait of Hormuz**, and a third struck a mine and caught fire north of Oman's Musandam peninsula. The IRGC did not name the ships or say anything about crews, and the claims **could not be independently verified**, The National reported. The Strait of Hormuz is the narrow sea route through which much of the Gulf's oil reaches the world.\n\n| | Level | Change |\n| --- | --- | --- |\n| Brent crude, Tue 1 Dec (2:09 pm US Eastern) | $94.66 a barrel | +4.7% |\n| US crude (WTI), same time | $86.39 a barrel | +4.8% |\n| Brent futures, Wed 2 Dec morning | about $95 a barrel | |\n\n## What it did in India on Wednesday\n- **Rupee:** opened weaker and slipped to about **92.8 per US dollar** in early trade. Reports blamed costlier crude, a strong dollar, dollar buying by oil companies and caution before RBI's rate decision.\n- **Shares:** the **Sensex** fell as much as **1,268 points (about 1.5%)** to an intraday low of **83,215.06**, and the **Nifty 50** traded near **25,560**, down about 1.3%, around midday, Business Today reported. Besides oil, it listed US bond yields above 5%, bets on another RBI rate hike this week, profit-taking and slower foreign investment flows.\n\n## What it means for you\n- **Import bill:** India buys most of its crude oil from abroad and pays in dollars. Dearer oil and a weaker rupee together make that bill bigger.\n- **Prices:** if oil stays high for long, it can feed into the cost of fuel, transport and everyday goods.\n- **Spending abroad:** a weaker rupee makes foreign trips, overseas education fees and imported gadgets a little costlier.\n- **Loans:** RBI's Monetary Policy Committee began its meeting on 2 December and announces its decision on **Friday, 4 December**. Most economists polled by Reuters expect a rate hike, which would push up EMIs on floating-rate loans. Try the **EMI calculator** to see what a change of 0.25% would mean for your loan.\n\nThis is not advice. Markets can move quickly in both directions on news like this.",
+    "sources": [
+     {
+      "name": "StockAnalysis (citing Reuters): Oil jumps after Iran says three tankers hit mines",
+      "url": "https://stockanalysis.com/news/oil-jumps-hormuz-tankers-hit-mines/"
+     },
+     {
+      "name": "The National: Oil up nearly 5% on supply concerns",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+     },
+     {
+      "name": "Free Press Journal: Rupee slides 38 paise to 92.80",
+      "url": "https://www.freepressjournal.in/business/rupee-slides-38-paise-to-9280-against-us-dollar-crude-oil-rally-rbi-rate-jitters-fuel-pressure"
+     },
+     {
+      "name": "Hindusthan Samachar: Rupee slips to 92.83 in early trade",
+      "url": "https://english.hindusthansamachar.in/Encyc/2026/12/2/Rupee-Slips-Against-Dollar.php"
+     },
+     {
+      "name": "Business Today: 5 reasons why the stock market is falling today",
+      "url": "https://www.businesstoday.in/markets/stocks/story/sensex-nifty-5-reasons-why-stock-market-is-falling-today-570690-2026-12-02"
+     },
+     {
+      "name": "Kotak Neo: RBI MPC meeting 2–4 December",
+      "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
+     }
+    ]
+   }
   }
  ]
 }
