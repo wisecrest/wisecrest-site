@@ -459,30 +459,38 @@ document.addEventListener("input", (e) => {
 });
 
 // iPhone-safe copy: old-style copy first (synchronous, always inside the tap), clipboard API as backup.
-function copyOld(text) {
-  const ta = document.createElement("textarea");
-  ta.value = text; ta.contentEditable = "true"; ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0.01;font-size:16px";
-  document.body.appendChild(ta);
-  const r = document.createRange(); r.selectNodeContents(ta);
-  const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); ta.setSelectionRange(0, text.length);
+// Copying text on iPhone.
+// The bug: the old code tried the outdated execCommand("copy") first. On iPhone it reports "success" even when
+// nothing was selected, so the app showed "Copied" but the clipboard was never filled, and the modern method
+// (navigator.clipboard.writeText) never ran. Now the modern method runs first, straight from the tap, and the old
+// one is only a fallback; if both fail the text is left selected so you can tap Copy yourself.
+function copyOld(text, box) {
+  const ta = box || document.createElement("textarea");
+  if (!box) {
+    ta.value = text; ta.readOnly = true;
+    ta.style.cssText = "position:fixed;top:40%;left:0;width:100%;height:2em;opacity:0;font-size:16px";
+    document.body.appendChild(ta);
+  }
+  ta.focus(); ta.select(); ta.setSelectionRange(0, ta.value.length);
   let ok = false; try { ok = document.execCommand("copy"); } catch {}
-  ta.remove(); sel.removeAllRanges();
+  if (!box) ta.remove();
   return ok;
 }
-// Copy straight from a text box that is on screen (most reliable on iPhone). The text stays selected,
-// so if iOS blocks the copy you can still tap "Copy" in the bubble that appears.
-function copyFromBox(ta) {
-  const text = ta.value;
-  try { navigator.clipboard && navigator.clipboard.writeText(text).catch(() => {}); } catch {}
-  ta.focus(); ta.setSelectionRange(0, text.length);
-  let ok = false; try { ok = document.execCommand("copy"); } catch {}
-  toast(ok ? "Copied ✓ – now tap 3. Open channel" : "Text selected – tap Copy in the bubble");
-  return ok;
-}
-async function copy(text) {
-  if (copyOld(text)) { toast("Copied"); return true; }
-  try { await navigator.clipboard.writeText(text); toast("Copied"); return true; }
-  catch { toast("Copy failed — select the text and copy"); return false; }
+function copy(text, box, msg) {
+  const done = () => { toast(msg || "Copied ✓"); return true; };
+  const fallback = () => {
+    if (copyOld(text, box)) return done();
+    if (box) { box.focus(); box.setSelectionRange(0, box.value.length); toast("Text selected – tap Copy in the bubble"); }
+    else toast("Copy blocked – press and hold the text, Select All, Copy");
+    return false;
+  };
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      // Must be called directly inside the tap, before anything else waits.
+      return navigator.clipboard.writeText(text).then(done, fallback);
+    }
+  } catch {}
+  return Promise.resolve(fallback());
 }
 async function imageFile(p, url) {
   const r = await fetch(url || p.image, { credentials: "same-origin" });
@@ -535,7 +543,7 @@ document.addEventListener("click", (e) => {
   if (b.dataset.f) { FILTER = b.dataset.f; document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("on", x === b)); render(); return; }
   if (!card) return;
   const { p, parts } = current(card);
-  if (b.dataset.copy != null) return copy(parts[+b.dataset.copy]);
+  if (b.dataset.copy != null) return copy(parts[+b.dataset.copy], card.querySelector(`.part textarea[data-i="${+b.dataset.copy}"]`));
   if (b.dataset.copyopt != null) return copy(p.poll[+b.dataset.copyopt]);
   if (b.dataset.saveimg != null) return saveImage(p, p.images[+b.dataset.saveimg]);
   if (b.dataset.sharepart != null) return share(card, +b.dataset.sharepart);
@@ -552,7 +560,7 @@ document.addEventListener("click", (e) => {
   const act = b.dataset.act;
   if (act === "share") share(card);
   else if (act === "copy") copy(parts.join("\n\n"));
-  else if (act === "wacopy") { const ta = card.querySelector("textarea.watx"); if (ta) copyFromBox(ta); else copy(waText(card)); }
+  else if (act === "wacopy") { const ta = card.querySelector("textarea.watx"); copy(ta ? ta.value : waText(card), ta, "Copied ✓ – now tap Open channel"); }
   else if (act === "wa") shareWhatsApp();
   else if (act === "save") saveImage(p);
   else if (act) setStatus(p, act);
