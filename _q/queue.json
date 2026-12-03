@@ -71,6 +71,49 @@
      "text": "Buying gold jewellery as an investment? On ₹1 lakh of gold with a 12% making charge, you pay about ₹1,15,360 with 3% GST.\n\nWhen you sell, you usually get only the gold value, so gold must rise ~15% just to get your money back. Gold ETFs have no making charge or GST."
     }
    ]
+  },
+  {
+   "id": "2026-12-03-close",
+   "type": "Market close",
+   "when": "Thu 3 Dec, 17:10 IST",
+   "image": "/_q/img/2026-12-03-close.png",
+   "parts": [
+    "Market close | Thu 3 Dec\n\nNifty 50: 25,648.50 ▼0.08%\nSensex: 83,367.37 ▼0.31%\nBank Nifty: 63,275.70 ▼0.80%\n₹/$: 92.97 (▲2 paise, rupee weaker)\n₹/AED: 25.32\n\nGold and silver: IBJA PM rates for today not confirmed yet."
+   ],
+   "community": [
+    {
+     "name": "Stock Market India",
+     "followers": true,
+     "text": "Thursday close: Nifty 50 25,648.50 (−0.08%), Sensex 83,367.37 (−0.31%), Bank Nifty 63,275.70 (−0.80%). A third straight lower close.\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ],
+   "note": "Values only. Nifty/Sensex: IANS (Social News XYZ), PTI (DT Next) and Liquide all agree 25,648.50 −21.50 (−0.08%) / 83,367.37 −263.32 (−0.31%); both tie exactly to Wednesday's closes. Industry Wired (15:30 IST 'Closing Bell') gave 83,024.80 / 25,494.05 – conflicts with all others, ignored. Bank Nifty 63,275.70 −509.85 (−0.80%) from Liquide only; ties exactly to Wednesday's 63,785.55. Rupee: PTI 92.97 provisional, −2 paise vs Wednesday final 92.95 (PTI revised from 92.97). Reuters: 92.96 vs its 92.98. LEFT OUT: gold/silver (ibjarates.com could not be opened this run; the 17:40 rates job may catch PM), €/£ (no FBIL/ECB 3 Dec rate yet), Brent (PTI $93.79 futures vs HDFC Sky $94.36 at 2:34 pm vs Liquide $96.60), India VIX (only HDFC Sky: 15.31 −4.91%), 10-yr yield (no source). No ≥1.5% move, so no extra news post. RBI policy decision is due Friday 10 am.",
+   "web": {
+    "kind": "market",
+    "topic": "market",
+    "date": "2026-12-03",
+    "title": "Market close, 3 Dec: Nifty and Sensex slip for a third day, rupee at 92.97",
+    "summary": "Nifty 50 closed at 25,648.50 (−0.08%) and Sensex at 83,367.37 (−0.31%); Bank Nifty fell 0.80% and the rupee eased 2 paise to 92.97 per dollar.",
+    "body": "## Closing values\nThursday 3 Dec 2026 close compared with Wednesday 2 Dec.\n\n| Market | 3 Dec | Change | % |\n|---|---|---|---|\n| Nifty 50 | 25,648.50 | −21.50 | −0.08% |\n| Sensex | 83,367.37 | −263.32 | −0.31% |\n| Bank Nifty | 63,275.70 | −509.85 | −0.80% |\n| ₹ per US$ | 92.97 | +0.02 | rupee 0.02% weaker |\n| ₹ per UAE dirham | 25.32 | +0.01 | rupee 0.02% weaker |\n\nThe rupee close is PTI's provisional figure (Wednesday's close: 92.95). Reuters put the close at 92.96. The ₹/AED rate is worked out from ₹/$ using the fixed peg of 3.6725 dirhams per dollar.\n\n## Not included today\n- **Gold and silver:** IBJA's 3 Dec PM rates could not be confirmed when this was written.\n- **₹/€ and ₹/£:** no reference rate for 3 Dec was available yet.\n- **Brent crude, India VIX and the 10-year bond yield:** sources gave different or unconfirmed closing figures, so they are left out.\n\nValues only. This is not investment advice.",
+    "sources": [
+     {
+      "name": "IANS: Sensex, Nifty fall for 3rd straight session (via Social News XYZ)",
+      "url": "https://www.socialnews.xyz/2026/12/03/sensex-nifty-fall-for-3rd-straight-session-ahead-of-rbi-policy-outcome"
+     },
+     {
+      "name": "PTI: Rupee falls 2 paise to close at 92.97 (via DT Next)",
+      "url": "https://www.dtnext.in/news/business/rupee-falls-2-paise-to-close-at-9297-against-us-dollar"
+     },
+     {
+      "name": "Liquide: Share market today, 3 Dec 2026 (Bank Nifty)",
+      "url": "https://blog.liquide.life/share-market-today-nifty-slips-22-points-to-25-648-sensex-drops-263-points-as-banking-it-and-metal-stocks-drag-markets/"
+     },
+     {
+      "name": "Reuters: Indian rupee ends choppy day flat (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40451919/indian-rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome"
+     }
+    ]
+   }
   }
  ]
 }
