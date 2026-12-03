@@ -1041,6 +1041,32 @@
    "note": "Already on X – this is for the WhatsApp Channel. 1. Save image → Save Image. 2. Copy text (wait for “Copied”). 3. Open channel → + → Photos → pick the image → paste as caption → send. Then Mark done on WhatsApp.",
    "only": "wa",
    "wa_of": "2026-12-02-samjho"
+  },
+  {
+   "id": "2026-12-03-news-nbfc-fd",
+   "type": "Breaking news",
+   "when": "Thu 3 Dec, 11:40 IST",
+   "image": "/_q/img/2026-12-03-news-nbfc-fd.png",
+   "parts": [
+    "🏦 Breaking an FD with Bajaj Finance, Shriram Finance or any other NBFC may soon cost less. RBI's draft rules (2 Dec):\n\n• Withdraw after 3–6 months: up to 4% interest for individuals (now nothing)\n• After 6 months: rate cut by 1% (now 2%)",
+    "• 14 days' notice before your FD matures\n• Within 3 months: still no interest\n\nWhat it means for you: ₹5 lakh withdrawn after 5 months could earn up to ₹8,333 instead of ₹0.\n\nStill a draft: feedback till 24 Dec, proposed start 1 Apr 2027."
+   ],
+   "note": "RBI draft amendment directions for deposit-taking NBFCs and HFCs, 2 Dec 2026 (feedback till 24 Dec; proposed effective 1 Apr 2027). Details from PSU Watch (2 Dec) and Hellobanker (3 Dec); Pradeep sent the Mint story on it. Example numbers worked out: ₹5,00,000 × 4% × 5/12 = ₹8,333; ₹5,00,000 × 5% vs 6% for 1 year = ₹25,000 vs ₹30,000 (assumed 7% 1-year rate).",
+   "community": [
+    {
+     "name": "Indian Investment Community",
+     "followers": true,
+     "text": "Have an FD with an NBFC like Bajaj Finance or Shriram? RBI wants breaking it early to cost you less. Here's what changes 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ],
+   "web": {
+    "kind": "news",
+    "topic": "rates",
+    "date": "2026-12-03",
+    "title": "RBI draft: breaking an NBFC or HFC fixed deposit early may cost less",
+    "summary": "RBI's draft rules of 2 December 2026 would give individuals up to 4% interest on NBFC and housing finance company deposits withdrawn after 3–6 months (now nothing), and cut the penalty after 6 months from 2% to 1%. Comments are open till 24 December; proposed start 1 April 2027.",
+    "body": "## What happened\nOn 2 December 2026 the Reserve Bank of India published **draft rules** for fixed deposits (public deposits) with **non-banking finance companies (NBFCs)** such as Bajaj Finance and Shriram Finance, and with **housing finance companies (HFCs)**. They change how much interest you get if you withdraw early, and how the company must remind you before your deposit matures.\n\n| If you withdraw… | Today | Proposed |\n| --- | --- | --- |\n| Within 3 months | No interest | No interest (no change) |\n| After 3 months, before 6 months (individuals) | No interest | Up to 4% a year |\n| After 3 months, before 6 months (others, e.g. companies) | No interest | No interest |\n| After 6 months, before maturity | Rate for the period it ran, minus 2% | Rate for the period it ran, minus 1% |\n\n**Maturity reminders:** the NBFC must tell you the maturity details at least **14 days** before your deposit ends and tell you how to change your maturity instructions. It must also take your instructions and bank account details when you open or renew a deposit, and pay the money to your bank account if you gave no instruction.\n\n## What it means for you\n- **₹5 lakh withdrawn after 5 months:** today you get ₹0 interest. Under the draft, up to **₹8,333** (4% a year for 5 months).\n- **₹5 lakh, 3-year deposit, withdrawn after 1 year** where the 1-year rate is 7%: today about **₹25,000** (5%). Under the draft about **₹30,000** (6%).\n- Nothing changes yet. These are **draft** rules: RBI is taking public comments until **24 December 2026**, and the proposed start date is **1 April 2027**.\n- NBFC deposits are **not** covered by DICGC deposit insurance (that ₹5 lakh cover is only for banks), so check the company's credit rating as well as the rate.\n\nTry the **FD calculator** on Wisecrest to see what your deposit earns at different rates.\n\n*Information only, not advice.*"
+   }
   }
  ]
 }
