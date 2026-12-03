@@ -1067,6 +1067,43 @@
     "summary": "RBI's draft rules of 2 December 2026 would give individuals up to 4% interest on NBFC and housing finance company deposits withdrawn after 3–6 months (now nothing), and cut the penalty after 6 months from 2% to 1%. Comments are open till 24 December; proposed start 1 April 2027.",
     "body": "## What happened\nOn 2 December 2026 the Reserve Bank of India published **draft rules** for fixed deposits (public deposits) with **non-banking finance companies (NBFCs)** such as Bajaj Finance and Shriram Finance, and with **housing finance companies (HFCs)**. They change how much interest you get if you withdraw early, and how the company must remind you before your deposit matures.\n\n| If you withdraw… | Today | Proposed |\n| --- | --- | --- |\n| Within 3 months | No interest | No interest (no change) |\n| After 3 months, before 6 months (individuals) | No interest | Up to 4% a year |\n| After 3 months, before 6 months (others, e.g. companies) | No interest | No interest |\n| After 6 months, before maturity | Rate for the period it ran, minus 2% | Rate for the period it ran, minus 1% |\n\n**Maturity reminders:** the NBFC must tell you the maturity details at least **14 days** before your deposit ends and tell you how to change your maturity instructions. It must also take your instructions and bank account details when you open or renew a deposit, and pay the money to your bank account if you gave no instruction.\n\n## What it means for you\n- **₹5 lakh withdrawn after 5 months:** today you get ₹0 interest. Under the draft, up to **₹8,333** (4% a year for 5 months).\n- **₹5 lakh, 3-year deposit, withdrawn after 1 year** where the 1-year rate is 7%: today about **₹25,000** (5%). Under the draft about **₹30,000** (6%).\n- Nothing changes yet. These are **draft** rules: RBI is taking public comments until **24 December 2026**, and the proposed start date is **1 April 2027**.\n- NBFC deposits are **not** covered by DICGC deposit insurance (that ₹5 lakh cover is only for banks), so check the company's credit rating as well as the rate.\n\nTry the **FD calculator** on Wisecrest to see what your deposit earns at different rates.\n\n*Information only, not advice.*"
    }
+  },
+  {
+   "id": "2026-12-03-morning",
+   "type": "Morning news",
+   "when": "Thu 3 Dec, 7:00",
+   "image": "/_q/img/2026-12-03-morning.png",
+   "parts": [
+    "🏦 Bank strike today (3 Dec): unions oppose the sale of 60% of IDBI Bank to Canada's Fairfax.\n\nBank of Baroda, Bank of India, Union Bank and Bank of Maharashtra warned branch work may be hit.\n\nWhat it means for you: UPI and net banking should work. Branch visit? Call first.",
+    "📊 Services grew at a 5-month high in November: HSBC India Services PMI 56.0 (Oct: 55.8). Above 50 = growth.\n\nNew orders rose fastest since June, but hiring stalled, ending 10 months of job gains.\n\nWhat it means for you: demand is firm, but services jobs didn't grow last month."
+   ],
+   "note": "Sources opened this run: Business Standard (3 Dec, 10:30 IST) on the AIBEA/AIBOA/BEFI strike and bank filings by BoB, BoI, Union Bank, BoM; union press release via Hellobanker (19 Nov); Goodreturns (22 Nov) for background. Services PMI: Business Standard (3 Dec 10:34 IST, incl. composite 56.6) and Tribune/ANI (3 Dec) – S&P Global site not reachable. Skipped: rupee 93.09 early trade (small move, already covered 2 Dec), RBI draft wilful defaulter directions (not consumer-facing). NBFC FD draft already covered by 3 Dec news run.",
+   "web": {
+    "kind": "news",
+    "topic": "rates",
+    "date": "2026-12-03",
+    "title": "Bank strike today over IDBI Bank sale; services activity at 5-month high",
+    "summary": "Bank unions are on a nationwide strike on 3 December against the sale of a 60% stake in IDBI Bank to Fairfax, and several public sector banks warned branch work may be affected. Separately, the HSBC India Services PMI rose to 56.0 in November, a five-month high, though hiring stalled.",
+    "body": "## Bank strike today (Thursday, 3 December)\nThree bank unions – the All India Bank Employees' Association (AIBEA), the All India Bank Officers' Association (AIBOA) and the Bank Employees Federation of India (BEFI) – called a nationwide strike for 3 December. They oppose the government and LIC's plan to sell a 60% stake in IDBI Bank to Canada's Fairfax Financial Holdings, and asked staff at other banks to join in solidarity with IDBI Bank employees.\n\nSeveral public sector banks told the stock exchanges they had received the strike notice:\n- **Bank of Baroda**: taking steps to keep branches running, but operations could be affected\n- **Bank of India**: branch and office work might be affected\n- **Union Bank of India**: branch and office work could be disrupted\n- **Bank of Maharashtra**: making arrangements, but operations might be affected\n- **IDBI Bank** also informed the exchanges\n\nNot every branch will necessarily be shut. Digital channels such as UPI, internet banking and mobile banking are expected to keep working. Separately, bank branches in Goa are closed today for the Feast of St Francis Xavier (RBI holiday list).\n\n### What it means for you\n- If you need a branch today (cheque deposit, demand draft, locker, passbook), call your branch first or plan to go tomorrow.\n- UPI, net banking, mobile banking and ATMs are the easiest way to move money today.\n\n## Services activity at a 5-month high in November\nThe HSBC India Services PMI, compiled by S&P Global from a survey of companies and released on 3 December, rose to **56.0 in November** from 55.8 in October. A reading above 50 means activity grew compared with the month before.\n\n| | November 2026 | October 2026 |\n| --- | --- | --- |\n| Services PMI (business activity) | 56.0 | 55.8 |\n| Composite PMI (factories + services) | 56.6 | 56.2 |\n\n- **New orders** grew at the fastest pace since June, and export orders picked up after a 44-month low in October.\n- **Jobs**: staff numbers in services were broadly unchanged, ending ten months in a row of job creation.\n- **Costs**: input cost inflation was marginal and unchanged from October, the joint-weakest in almost six and a half years. Only about 3% of firms raised their own prices.\n\n### What it means for you\n- Firm demand is a sign the economy is holding up, but services companies stopped adding staff last month, so hiring in offices, shops and services may be slower for now.\n- Low cost pressure for companies is one input RBI watches on prices. RBI announces its next rate decision on Friday, 4 December.",
+    "sources": [
+     {
+      "name": "Business Standard: Bank strike on December 3",
+      "url": "https://www.business-standard.com/industry/banking/bank-strike-december-3-2026-idbi-privatisation-bob-union-bank-disruption-126120300233_1.html"
+     },
+     {
+      "name": "Hellobanker: AIBEA, AIBOA and BEFI press release on 3 December strike",
+      "url": "https://hellobanker.in/aibea-aiboa-and-befi-issue-press-release-related-to-strike-in-idbi-bank-on-3-december-2026/"
+     },
+     {
+      "name": "Business Standard: India services PMI rises to five-month high of 56 in November",
+      "url": "https://www.business-standard.com/economy/news/india-services-pmi-november-2026-business-activity-new-orders-exports-126120300242_1.html"
+     },
+     {
+      "name": "The Tribune (ANI): India's services PMI rises to 56.0",
+      "url": "https://www.tribuneindia.com/news/business/indias-services-pmi-rises-to-56-0-on-stronger-demand-export-growth/"
+     }
+    ]
+   }
   }
  ]
 }
