@@ -1,5 +1,5 @@
 {
-  "next": 5,
+  "next": 6,
   "done": [
     {
       "n": 1,
@@ -20,11 +20,15 @@
       "n": 4,
       "topic": "How the rupee-dollar rate moves",
       "date": "2026-12-02"
+    },
+    {
+      "n": 5,
+      "topic": "Fixed deposits: how FD interest really works",
+      "date": "2026-12-03"
     }
   ],
   "plan": [
     "Inflation: why ₹100 buys less every year",
-    "Fixed deposits: how FD interest really works",
     "SIP vs lump sum: how mutual fund SIPs work",
     "Compounding: how money grows on money",
     "CIBIL / credit score: what moves it",

@@ -114,6 +114,88 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-03-samjho",
+   "type": "Finance Made Easy #5",
+   "when": "Thu 3 Dec · post around 9:00 pm India time (3:30 pm Irish)",
+   "image": "/_q/img/2026-12-03-samjho.png",
+   "parts": [
+    "Finance Made Easy #5 📘\nEvery day, one finance topic: how it works and what it means for you.\n\nToday: You put ₹1 lakh in a fixed deposit (FD). How does the bank work out your interest, and why do you get a bit more than the rate says? 🧵\n\n#FinanceMadeEasy",
+    "Think of an FD as renting out your money.\n\nYou hand the bank ₹1 lakh for a fixed time, say 1 year. The bank lends it to others and pays you rent for using it. That rent is your interest.\n\nThe rent rate is locked the day you open the FD and stays the same till the end.",
+    "Who sets the rent? Each bank, on its own.\n\nBut RBI's repo rate (the rate banks pay to borrow from RBI) sets the mood. RBI raised it to 5.50% on 7 Oct. When borrowing gets dearer for banks, they often offer more on deposits too.\n\nRBI's next decision: tomorrow, 4 Dec.",
+    "Why you get more than the rate says: rent on rent.\n\nBanks work out FD interest every 3 months. In a reinvestment FD, that interest is added to your deposit, so next time you earn interest on it too. This is called compounding.\n\nSo 6.25% a year really works out to 6.40%.",
+    "₹1 lakh in an SBI FD, interest left to grow:\n\n1 year at 6.25% → ₹1,06,398\n5 years at 6.05% → ₹1,35,018\nSame 5 years without compounding → ₹1,30,250\n\nSenior citizens get a higher rate: ₹1,41,826 after 5 years at 7.05%.",
+    "Break the lease early and you pay a fine.\n\nClose a 2-year SBI FD after 1 year: you get the 1-year rate minus 0.5%, so 5.75%. Interest ₹5,875 instead of ₹6,398.\n\nAlso, prices rose 6.09% in a year (Oct CPI). So ₹1,06,398 next year buys about what ₹1,00,290 buys now.",
+    "Things to check:\n• Your FD's rate is locked, so tomorrow's RBI decision won't change an FD you already have\n• TDS is cut if interest crosses ₹50,000 a year per bank (₹1 lakh if 60+)\n• Bank FDs are insured up to ₹5 lakh per bank (DICGC)\n\nFull guide: wisecrest.in/#learn"
+   ],
+   "note": "Topic: Fixed deposits, how FD interest really works (next plan item that wasn't covered; inflation was done in #2). Linked to RBI's decision tomorrow (MPC 2–4 Dec). Opened this run: SBI retail FD table (sbi.bank.in, latest revision w.e.f. 15 Dec 2025: 1 yr 6.25%/6.75% senior, 2–3 yr 6.40%, 5–10 yr 6.05%/7.05% senior incl. We-care); Business Today 28 Aug 2026 says SBI retail rates unchanged; I couldn't find a newer SBI retail revision, so please check the SBI page before posting. SBI Reinvestment Plan: compounded quarterly; SBI premature penalty 0.5% up to ₹5 lakh / 1% above, on the rate for the period actually run or the contracted rate, whichever is lower. Repo 5.25%→5.50% on 7 Oct 2026 (Business Standard; CorpLawUpdates). CPI Oct 2026 6.09% (MoSPI PDF). DICGC ₹5 lakh principal + interest per bank (DICGC FAQ). TDS ₹50,000 / ₹1 lakh seniors (Ujjivan SFB bank blog, Oct 2026). All numbers computed in Python: 1L×(1+6.25/400)^4=1,06,398.02; 5y at 6.05%=1,35,017.63; simple 5y=1,30,250; 5y senior 7.05%=1,41,825.84; effective 6.398%; break at 5.75% for 1y=1,05,875.18 (₹523 less); 1,06,398/1.0609=1,00,290.",
+   "community": [
+    {
+     "name": "Indian Investment Community",
+     "followers": true,
+     "text": "Finance Made Easy #5: how does FD interest work, and why does a 6.25% FD actually pay you 6.40%? 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    },
+    {
+     "name": "Indian Economy & Finance",
+     "followers": false,
+     "text": "RBI decides on rates tomorrow. Finance Made Easy #5: how FD interest works, from repo rate to compounding 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ],
+   "web": {
+    "kind": "samjho",
+    "topic": "rates",
+    "date": "2026-12-03",
+    "samjho": {
+     "n": 5,
+     "slug": "how-fd-interest-works"
+    },
+    "title": "Finance Made Easy #5: How FD interest really works, explained simply",
+    "summary": "A fixed deposit is like renting your money to the bank. Here's who sets the rate, why quarterly compounding pays a bit more than the headline rate, what breaking an FD early costs, and what ₹1 lakh grows to, with real SBI numbers.",
+    "body": "## The short answer\nA fixed deposit (FD) is money you give a bank for a fixed time, at an interest rate that is **locked on the day you open it**. The bank uses your money to give loans and pays you for it. Most banks work out FD interest every three months, and in an FD where you take the money only at the end, that interest is added to your deposit and starts earning interest too. That is why ₹1 lakh at 6.25% a year grows to about **₹1,06,398** in a year, not ₹1,06,250.\n\n## Think of it as renting out your money\nImagine you own a spare room. You rent it to a tenant for a year at a fixed monthly rent. The tenant uses the room; you get paid.\n\nAn FD works the same way:\n- **Your money is the room.** You hand ₹1 lakh to the bank.\n- **The bank is the tenant.** It lends your money to people buying homes, cars or running shops.\n- **The interest is the rent.** It's the bank's payment for using your money.\n- **The FD period is the lease.** It can be as short as 7 days or as long as 10 years.\n- **The rate is fixed in the lease.** Once you sign, the rent doesn't change until the lease ends, even if rents in the area go up or down.\n\n## Who decides the rate?\nEach bank sets its own FD rates. But they all watch one number: RBI's **repo rate**, the rate at which banks borrow short-term money from the Reserve Bank of India. When borrowing from RBI gets dearer, deposits from people like you become more valuable to banks, and they often offer more on new FDs. When the repo rate falls, FD rates usually drift down.\n\nRBI raised the repo rate from 5.25% to **5.50%** on 7 October 2026, after prices started rising faster. Its next decision is due on **Friday, 4 December 2026**, at the end of its 2–4 December meeting.\n\nThe key point: any change only affects **new FDs and renewals**. An FD you already have keeps the rate you locked in.\n\n## Why you get a bit more than the rate says: rent on rent\nBanks work out FD interest every three months (quarterly). If you choose a **reinvestment** or **cumulative** FD (you take everything at the end), SBI adds each quarter's interest to your deposit. The next quarter's interest is then worked out on the bigger amount. That is **compounding**: rent on rent.\n\nSo a rate of 6.25% a year actually gives you about **6.40%** over a full year. Over longer periods the gap grows.\n\nIf you choose to get interest paid out every month or quarter instead, you spend the rent as it comes, so there is no rent on rent, and you earn the plain rate.\n\n## Worked example: ₹1 lakh in an SBI FD\nThese use SBI's listed rates for regular customers (latest revision effective 15 December 2025), with interest left in the FD and added every quarter.\n\n| What | Rate | Value at maturity | Interest earned |\n|---|---|---|---|\n| 1 year | 6.25% | ₹1,06,398 | ₹6,398 |\n| 5 years | 6.05% | ₹1,35,018 | ₹35,018 |\n| 5 years, if there were no compounding | 6.05% | ₹1,30,250 | ₹30,250 |\n| 5 years, senior citizen | 7.05% | ₹1,41,826 | ₹41,826 |\n\nCompounding adds **₹4,768** over five years on the same ₹1 lakh at the same rate. Senior citizens get a higher rate at most banks; at SBI the 5–10 year senior rate of 7.05% includes an extra 0.50% under its \"We-care\" scheme.\n\n## Breaking the lease early\nYou can usually close an FD before it ends, but it costs you, just like breaking a rental lease.\n\nAt SBI, if you close early, you get the rate for the period the money actually stayed (or the agreed rate, whichever is lower), **minus 0.5%** for deposits up to ₹5 lakh (1% above ₹5 lakh).\n\n**Example:** you open a 2-year FD of ₹1 lakh but close it after 1 year. The 1-year rate is 6.25%, so you get 6.25% − 0.5% = **5.75%**. Interest: about **₹5,875** instead of ₹6,398, about ₹523 less. Other banks have their own penalty rules, so check yours.\n\n## The other thing that eats your rent: rising prices\nRetail inflation was **6.09%** in October 2026, MoSPI data shows: on average, things cost 6.09% more than a year earlier. If your FD earns 6.25% and prices rise about 6.09%, your money barely grows in real terms. ₹1,06,398 next year would buy roughly what **₹1,00,290** buys today. (This assumes inflation stays at about this level for the year.)\n\n## Who gains and who loses\n- **Savers gain** when FD rates rise, but only on new FDs and renewals.\n- **People who just locked in** a long FD before a rate rise stay at the older, lower rate. People who locked in before a rate cut keep the higher rate.\n- **Senior citizens** usually get a higher rate than others.\n- **Anyone who breaks an FD early** loses part of the interest.\n\n## What it means for you\n- **Check what's locked.** Tomorrow's RBI decision can change rates on new FDs. It does not change an FD you already have.\n- **Know the TDS rule.** If your FD interest from one bank crosses **₹50,000 a year (₹1 lakh if you are 60 or older)**, the bank cuts TDS (tax deducted at source, usually 10% with PAN). It isn't an extra tax: it is adjusted when you file your return. From 1 April 2026, **Form 121** replaces Forms 15G/15H for people whose income isn't taxable.\n- **Know your safety net.** Bank deposits are insured by DICGC up to **₹5 lakh per depositor per bank**, principal and interest together.\n- **Match the lease to your plans.** Choose a period you can stay for, so you don't pay the early-closure penalty.\n\nTry the **FD calculator** on wisecrest.in to see what your own deposit grows to, with quarterly compounding.\n\n*This is an explainer, not financial advice. Rates are examples from SBI's published table; check your bank's current rates before investing.*",
+    "sources": [
+     {
+      "name": "SBI: Interest rates on retail domestic term deposits (below ₹3 crore), revised w.e.f. 15 Dec 2025",
+      "url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits"
+     },
+     {
+      "name": "Business Today: SBI keeps retail FD rates unchanged (28 Aug 2026)",
+      "url": "https://www.businesstoday.in/personal-finance/story/sbi-new-fd-rates-bank-revises-bulk-deposit-interest-by-up-to-25-bps-keeps-retail-rates-unchanged-551906-2026-08-28"
+     },
+     {
+      "name": "SBI: Special Term Deposit (Reinvestment Plan): quarterly compounding, premature withdrawal",
+      "url": "https://sbi.bank.in/web/personal-banking/investments-deposits/deposits/reinvestment-plan"
+     },
+     {
+      "name": "SBI: Term deposit account terms (premature withdrawal penalty)",
+      "url": "https://sbi.bank.in/web/customer-care/general-terms-and-conditions-of-service/term-deposits-account"
+     },
+     {
+      "name": "Canara Bank: Method of calculation of interest on deposits",
+      "url": "https://canarabank.bank.in/method-of-calculation-of-interest-on-deposits"
+     },
+     {
+      "name": "Business Standard: RBI MPC hikes repo rate by 25 bps to 5.5% (7 Oct 2026)",
+      "url": "https://www.business-standard.com/finance/news/rbi-mpc-october-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126100700222_1.html"
+     },
+     {
+      "name": "MoSPI: CPI press release, October 2026 (12 Nov 2026)",
+      "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf"
+     },
+     {
+      "name": "ThePrint: October retail inflation breaches RBI's 6% ceiling; MPC 2–4 Dec",
+      "url": "https://theprint.in/economy/indias-october-retail-inflation-breaches-rbis-6-ceiling-odds-of-december-repo-rate-hike-rise/3097181/"
+     },
+     {
+      "name": "DICGC: FAQs on deposit insurance",
+      "url": "https://dicgc.org.in/FAQs"
+     },
+     {
+      "name": "Ujjivan SFB: TDS on FD and RD interest, Section 194A now 393(1) (8 Oct 2026)",
+      "url": "https://www.ujjivansfb.bank.in/banking-blogs/personal-finance/section-194a-tds-fd-rd-interest"
+     }
+    ]
+   }
   }
  ]
 }
