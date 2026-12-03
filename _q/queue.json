@@ -196,6 +196,32 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-03-news-goldloan",
+   "type": "Breaking news",
+   "when": "Thu 3 Dec, 21:15 IST",
+   "image": "/_q/img/2026-12-03-news-goldloan.png",
+   "parts": [
+    "🪙 Gold loan borrowers, take note: gold has fallen about 18% (in dollar terms) since September, pushing some gold loans above RBI's limits. Lenders have asked RBI for six months of relief so pledged jewellery isn't auctioned, Reuters reports.",
+    "What it means for you: on a ₹80,000 loan against gold worth ₹1 lakh, an 18% fall makes the loan 98% of the gold's value. To get back under 85% you'd need to repay about ₹10,300 or pledge more gold.\n\nIf your lender calls, ask what you owe and by when."
+   ],
+   "note": "Reuters (via ANI, 3 Dec), Business Today, Zee Business; Pradeep sent the CNBC-TV18 story. LTV tiers from RBI's June 2025 gold loan directions. Example maths: 1,00,000 × 0.82 = 82,000; 80,000/82,000 = 97.6%; 85% of 82,000 = 69,700 → repay 10,300. Post on X now; the community version is for TOMORROW (Indian Economy & Finance, followers OFF) because today's community slots are full.",
+   "community": [
+    {
+     "name": "Indian Economy & Finance",
+     "followers": false,
+     "text": "Have a gold loan? Gold's ~18% fall since September has pushed some loans past RBI limits, and lenders want 6 months before auctions 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ],
+   "web": {
+    "kind": "news",
+    "topic": "gold",
+    "date": "2026-12-03",
+    "title": "Gold price fall: lenders ask RBI for six months' relief before auctioning pledged gold",
+    "summary": "Gold has fallen about 18% in dollar terms since September, pushing some gold loans above RBI's 75–85% loan-to-value limits. Lenders have asked RBI for six months of relief to avoid auctions, Reuters reported on 3 December 2026.",
+    "body": "## What happened\nBanks and NBFCs that give gold loans have asked the Reserve Bank of India for **six months of regulatory relief**, Reuters reported on 3 December 2026, citing two sources. Gold prices have fallen about **18% in dollar terms since September**, which has pushed some gold loans above the allowed **loan-to-value (LTV)** limit. Lenders say they don't want to auction customers' jewellery and want to give borrowers more time to pay.\n\nIndia's gold loan market has roughly **doubled in two years to ₹23.3 lakh crore**. RBI is not reported to have decided anything yet.\n\n## The rule\nRBI caps a gold loan at a share of the gold's value, and lenders must keep checking it during the loan, not only on day one:\n\n| Loan amount | Maximum loan as % of gold value |\n| --- | --- |\n| Up to ₹2.5 lakh | 85% |\n| ₹2.5 lakh – ₹5 lakh | 80% |\n| Above ₹5 lakh | 75% |\n\nWhen gold prices fall, the same loan becomes a bigger share of the gold, and the lender can ask you to repay part of it or pledge more gold. If you don't, the gold can eventually be auctioned after notice.\n\n## What it means for you\n- **Example:** you borrowed ₹80,000 against gold worth ₹1,00,000. After an 18% fall the gold is worth ₹82,000, so the loan is now about **98%** of its value. To bring it back to 85% you'd need to repay about **₹10,300**, or add gold worth enough to cover the gap.\n- If your lender contacts you, ask exactly how much is due, by when, and whether a part-payment stops an auction.\n- Lenders must give notice before an auction. Keep your loan papers and the lender's messages.\n\n*Information only, not advice.*"
+   }
   }
  ]
 }
