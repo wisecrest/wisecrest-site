@@ -1087,6 +1087,96 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-03-comm-rbi-emi",
+   "type": "Community post",
+   "when": "Thu 3 Dec, evening",
+   "image": "/_q/img/2026-12-03-comm-rbi-emi.png",
+   "parts": [
+    "RBI decides tomorrow at 10 am. If repo goes up, here's roughly what your home loan EMI changes by (20 years, 8.5%):\n\n₹20 lakh: +₹318 (25 bps) / +₹638 (50 bps)\n₹30 lakh: +₹477 / +₹957\n₹50 lakh: +₹794 / +₹1,595\n\nFloating-rate loans change at the next reset, not overnight."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Post this from the Community tab → Indian Economy & Finance. EMIs worked out at 8.50% → 8.75% / 9.00%, 240 months.",
+   "community": [
+    {
+     "name": "Indian Economy & Finance",
+     "followers": true,
+     "text": "RBI decides tomorrow at 10 am. If repo goes up, here's roughly what changes on a 20-year home loan at 8.5% 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-comm-dicgc",
+   "type": "Community post",
+   "when": "Thu 3 Dec, evening",
+   "image": "/_q/img/2026-12-03-comm-dicgc.png",
+   "parts": [
+    "Is your FD insured?\n\nBank deposits (savings, current, FD, RD) are insured by DICGC up to ₹5 lakh per depositor, per bank, principal + interest together.\n\nNBFC FDs like Bajaj Finance or Shriram are not covered. Another branch of the same bank doesn't add cover."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Post this from the Community tab → Indian Investment Community. DICGC limit ₹5 lakh per depositor per bank incl. interest (DICGC newsletters 2026, DICGC guide). Govt has been considering a higher limit; not changed as of today.",
+   "community": [
+    {
+     "name": "Indian Investment Community",
+     "followers": true,
+     "text": "Is your FD actually insured? Bank FDs: up to ₹5 lakh per bank, interest included. NBFC FDs: not at all 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-comm-tds-form121",
+   "type": "Community post",
+   "when": "Thu 3 Dec, afternoon",
+   "image": "/_q/img/2026-12-03-comm-tds-form121.png",
+   "parts": [
+    "FD holders, one change many missed: from 1 April 2026, Form 121 replaces Form 15G and 15H to avoid TDS on FD interest.\n\nTDS starts above ₹50,000 interest a year per bank (₹1 lakh if 60+). For NBFC FDs it's just ₹10,000.\n\nTDS isn't extra tax: it's adjusted in your return."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Post this from the Community tab → India Investing. India Investing bans self-promotion: NO follow line in that community. Thresholds: ₹50,000 / ₹1 lakh seniors (banks, post office), ₹10,000 others; Form 121 replaces 15G/15H from 1 Apr 2026 (Income-tax Act 2025; Taxguru, Dhanam, Stable Money).",
+   "community": [
+    {
+     "name": "India Investing",
+     "followers": true,
+     "text": "FD holders, one change many people missed: from 1 April 2026, Form 121 replaces Form 15G and 15H for avoiding TDS on FD interest.\n\nTDS limits per bank a year: ₹50,000 interest (₹1 lakh if 60+). For NBFC FDs it's only ₹10,000."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-comm-gold-jewellery",
+   "type": "Community post",
+   "when": "Thu 3 Dec, evening",
+   "image": "/_q/img/2026-12-03-comm-gold-jewellery.png",
+   "parts": [
+    "Buying jewellery as an investment? On ₹1 lakh of gold with a 12% making charge, you pay about ₹1,15,360 with 3% GST.\n\nSell later and you usually get only the gold value, so gold must rise ~15% to break even. Gold ETFs have no making charge or GST."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Post this from the Community tab → India Investing. India Investing bans self-promotion: NO follow line there. Maths: 1,00,000 + 12% making = 1,12,000; + 3% GST = 1,15,360; break-even +15.4%.",
+   "community": [
+    {
+     "name": "India Investing",
+     "followers": true,
+     "text": "Buying gold jewellery as an investment? On ₹1 lakh of gold with a 12% making charge, you pay about ₹1,15,360 with 3% GST.\n\nWhen you sell, you usually get only the gold value, so gold must rise ~15% just to get your money back. Gold ETFs have no making charge or GST."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-comm-prepay",
+   "type": "Community post",
+   "when": "Fri 4 Dec, after the RBI post",
+   "image": "/_q/img/2026-12-04-comm-prepay.png",
+   "parts": [
+    "Rates going up? On a ₹30 lakh, 20-year home loan at 8.5%, a one-time ₹1 lakh prepayment early on (same EMI) ends the loan about 20 months sooner and saves roughly ₹4 lakh of interest.\n\nBanks can't charge a prepayment fee on floating-rate home loans for individuals."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Post this from the Community tab → Indian Investment Community. Worked out: EMI ₹26,035; after ₹1 lakh prepayment at start, tenure 220 months; interest saved ≈ ₹4.09 lakh. Post tomorrow (Fri), after the RBI news, in Indian Investment Community.",
+   "community": [
+    {
+     "name": "Indian Investment Community",
+     "followers": true,
+     "text": "Rates going up? A ₹1 lakh prepayment on a ₹30 lakh home loan can end it 20 months early and save ~₹4 lakh of interest 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ]
   }
  ]
 }
