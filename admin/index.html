@@ -336,7 +336,8 @@ function render() {
     b.classList.toggle("on", b.dataset.plat === PLAT);
   });
   const list = POSTS.filter((p) => relevant(p, PLAT) && (FILTER === "all" || pStatus(p, PLAT) === FILTER))
-    .sort((a, b) => String(a.when || "").localeCompare(String(b.when || "")));
+    // Newest first. (Before, cards were sorted by the "when" text, i.e. alphabetically by weekday, which mixed up the days.)
+    .sort((a, b) => String(b.id).localeCompare(String(a.id)));
   if (!list.length) { $("list").innerHTML = `<div class="empty">${FILTER === "pending" ? "Nothing waiting here." : "Nothing here yet."}</div>`; return; }
   $("list").innerHTML = list.map((p) => PLAT === "c" ? commCard(p) : PLAT === "wa" ? waCard(p) : xCard(p)).join("");
   document.querySelectorAll(".post textarea").forEach(count);

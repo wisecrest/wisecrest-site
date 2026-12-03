@@ -978,23 +978,6 @@
    }
   },
   {
-   "id": "2026-12-02-community-test",
-   "type": "Community post (test)",
-   "when": "Wed 2 Dec",
-   "image": "/_q/img/2026-12-01-news-2.png",
-   "parts": [
-    "🏭 Factory activity in India hit a 9-month high in November (HSBC PMI 55.7). More orders and hiring usually mean more factory jobs."
-   ],
-   "note": "TEST of the new community button. This story is already on your profile, so “Share with followers” is OFF. Tap 📣 Share to Indian Economy & Finance below. Not going on the website.",
-   "community": [
-    {
-     "name": "Indian Economy & Finance",
-     "followers": false,
-     "text": "🏭 Factories in India just had their best month in 9 months (PMI 55.7). More orders and hiring usually mean more jobs.\n\nFollow @Bazaarbhav for daily Money Samjho: day-to-day finance explained the easy way, plus every big news story and its impact on local people."
-    }
-   ]
-  },
-  {
    "id": "2026-12-02-wa-samjho-1",
    "type": "WhatsApp · Money Samjho #1",
    "when": "Wed 2 Dec · WhatsApp",
