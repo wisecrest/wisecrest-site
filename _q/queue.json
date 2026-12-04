@@ -311,6 +311,40 @@
      "text": "Rates going up? A ₹1 lakh prepayment on a ₹30 lakh home loan can end it 20 months early and save ~₹4 lakh of interest 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
    ]
+  },
+  {
+   "id": "2026-12-04-news-goldloan-rbi",
+   "type": "Breaking news",
+   "when": "Fri 4 Dec, ~18:30 IST",
+   "image": "/_q/img/2026-12-04-news-goldloan-rbi.png",
+   "parts": [
+    "🪙 Gold loans: RBI says there is \"no risk or concern\" at the system level, even after the fall in gold prices.\n\nBanks hold about 75–80% of all gold loans, and Governor Malhotra said their LTV levels and loan quality are comfortable (data to end-November).",
+    "Deputy Governor Swaminathan J: auctioning pledged jewellery should be \"the last option\".\n\nRBI flagged a few NBFCs that grew gold lending aggressively and asked them to watch their loans closely. No relief or extra time for borrowers was reported.",
+    "What it means for you: ₹2 lakh loan on gold worth ₹2.5 lakh = 80% LTV. If that gold is valued 10% lower (₹2.25 lakh), LTV is 88.9%, above the 85% cap. Getting back to 85% needs ₹8,750.\n\nCheck your gold's current value, your loan's LTV and any lender notice."
+   ],
+   "note": "Post-policy press conference, 4 Dec. Sources opened this run: Business Today (12:26 IST, quotes Malhotra 'no risk or concern' and Swaminathan 'Auction is the last option'); IANS via IBTimes India (14:35) and Punjab Kesari (13:32): same quote, banks 75–80%, data to end-Nov, LTV slabs 85/80/75%. No relief/forbearance mentioned in any report (follows yesterday's 'lenders seek 6-month relief' post). Example maths (Python): 2,00,000/2,50,000 = 80%; gold −10% → 2,25,000 → 88.89%; 2,00,000 − 0.85×2,25,000 = 8,750. Example is illustrative. No community version: today's queue already has 1 post per community and tonight's Finance Made Easy needs the second slot in both. LEFT OUT: Indian Bank RBLR 8.20%→8.70% from 5 Dec (only Business Upturn, citing an NSE filing I couldn't open); no other bank had announced loan/FD changes. Rupee closed only 3 paise weaker at 93 (not a big move).",
+   "web": {
+    "kind": "news",
+    "topic": "gold",
+    "date": "2026-12-04",
+    "title": "RBI sees no system-wide risk from gold loans; says auction should be the last option",
+    "summary": "At the 4 December post-policy press conference, RBI said gold loans pose no risk at the system level and that lenders should auction pledged jewellery only as a last resort. Here is how a fall in gold prices affects your loan's LTV.",
+    "body": "## What RBI said\nAt the press conference after the monetary policy decision on Friday, 4 December 2026, RBI addressed worries about gold loans after the recent fall in gold prices.\n\n- **Governor Sanjay Malhotra** said that at the level of the whole system there is no risk or concern from gold loans. Banks hold about **75–80%** of all gold loans, and he said their loan-to-value (LTV) levels and asset quality are comfortable, based on data up to the end of November.\n- He added that a few NBFCs (non-bank lenders) that grew gold lending aggressively could come under pressure, and that RBI is watching individual lenders.\n- **Deputy Governor Swaminathan J** said auctioning pledged jewellery should be the last option, and that RBI is asking those NBFCs to monitor their gold-loan books proactively.\n\nNeither report we checked mentions any relief, extra time or change in rules for gold-loan borrowers. On Thursday, lenders had been reported to be seeking six months of relief from RBI.\n\n## What is LTV?\nLTV (loan-to-value) is your loan as a share of the value of the gold you pledged. RBI caps it for gold loans taken for personal use:\n\n| Loan amount | Maximum LTV |\n| --- | --- |\n| Up to ₹2.5 lakh | 85% |\n| Above ₹2.5 lakh up to ₹5 lakh | 80% |\n| Above ₹5 lakh | 75% |\n\nWhen gold prices fall, your gold is worth less but the loan stays the same, so the LTV goes up.\n\n## What it means for you\nExample (illustrative): you borrowed **₹2 lakh** against jewellery valued at **₹2.5 lakh**, an LTV of 80%.\n\n| Gold value | LTV | Above 85% cap? |\n| --- | --- | --- |\n| ₹2,50,000 (start) | 80.0% | No |\n| ₹2,37,500 (5% lower) | 84.2% | No |\n| ₹2,25,000 (10% lower) | 88.9% | Yes |\n\nAt a 10% lower value, bringing the LTV back to 85% would need a part-payment of **₹8,750** (₹2,00,000 − 85% of ₹2,25,000), or more gold pledged.\n\n**What to check**\n- What your gold is valued at today and your loan's current LTV.\n- What your loan agreement says happens if the gold's value falls.\n- Read any notice from your lender carefully and reply before the date it gives. If you get an auction notice you don't understand, talk to the branch and keep a written record.\n- Use the gold calculator on wisecrest.in to see what your jewellery is worth at today's rate.\n\n*Information only, not advice.*",
+    "sources": [
+     {
+      "name": "Business Today: 'Auction is the last option': RBI flags aggressive gold lending by some NBFCs",
+      "url": "https://www.businesstoday.in/latest/corporate/story/auction-is-the-last-option-rbi-flags-aggressive-gold-lending-by-some-nbfcs-rules-out-systemic-risk-571242-2026-12-04"
+     },
+     {
+      "name": "IBTimes India (IANS): RBI says no systemic risk from gold loans",
+      "url": "https://www.ibtimes.co.in/rbi-says-no-systemic-risk-gold-loans-what-it-means-gold-prices-borrowers-908898"
+     },
+     {
+      "name": "Punjab Kesari (IANS): No systemic risk from gold loans: RBI Governor",
+      "url": "https://english.punjabkesari.com/business/no-systemic-risk-from-gold-loans-rbi-governor"
+     }
+    ]
+   }
   }
  ]
 }
