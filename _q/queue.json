@@ -248,6 +248,69 @@
     "summary": "From 3 December 2026, a small finance bank needs average assets of ₹50,000 crore over four quarters, plus ₹1,000 crore net worth, to apply to become a universal bank. Depositors are not affected: DICGC still insures up to ₹5 lakh per bank.",
     "body": "## What happened\nOn 3 December 2026 the Reserve Bank of India issued the **Universal Banks – Licensing Amendment Guidelines, 2026**, with immediate effect. A small finance bank (SFB) that wants to become a full, \"universal\" bank must now have:\n\n- **average total assets of ₹50,000 crore or more** over the previous four quarters (new), and\n- **a minimum net worth of ₹1,000 crore** (as before).\n\nThe existing conditions on profits, capital and bad loans stay. Business Standard reports that most SFBs are now ineligible. AU Small Finance Bank, Ujjivan Small Finance Bank and Jana Small Finance Bank had applied under the earlier rules; RBI returned Jana's application in 2025.\n\n## What it means for you\n- **Nothing changes for depositors.** Small finance banks are regulated banks. Your savings account, FDs and RDs in an SFB are covered by **DICGC deposit insurance up to ₹5 lakh per depositor, per bank**, principal and interest together.\n- SFBs often pay higher FD rates than large banks. These rules don't change that.\n- If you keep more than ₹5 lakh in one SFB, the amount above ₹5 lakh is not insured, as with any bank.\n\n*Information only, not advice.*"
    }
+  },
+  {
+   "id": "2026-12-04-news-rbi",
+   "type": "Breaking news",
+   "when": "Fri 4 Dec, ~10:45 IST",
+   "image": "/_q/img/2026-12-04-news-rbi.png",
+   "parts": [
+    "🏦 RBI raises the repo rate by 0.50% to 6.00% (from 5.50%), its second hike in a row. The stance stays \"calibrated tightening\".\n\nSDF now 5.75%, MSF and Bank Rate 6.25%. RBI now projects 2026-27 GDP growth at 7.5%.",
+    "What it means for you: on a ₹30 lakh, 20-year home loan at 8.5%, a full 0.50% rise takes the EMI from ₹26,035 to ₹26,992 (+₹957 a month). Keep the old EMI instead and the loan runs about 27 months longer.\n\nRepo-linked loans change at their next reset date.",
+    "FDs: an FD you already have keeps the rate you booked. Banks set new FD rates themselves; none had announced changes when we wrote this.\n\nWorth checking: is your loan repo-linked or MCLR-linked, and when does it reset?"
+   ],
+   "note": "Decision confirmed by Business Standard (10:04 IST), Business Today (10:05) and Business Upturn (10:18): repo 6.00% from 5.50%, stance retained, SDF 5.75%, MSF/Bank Rate 6.25%, FY27 GDP 7.5% (Q3 7.5, Q4 7.1, Q1 FY28 7.2, Q2 7.3). rbi.org.in could not be opened from here. LEFT OUT (not confirmed by 2 sources): new CPI inflation projection (Goodreturns said 5.2%, but its page contradicts itself), previous GDP projection, CRR (no change reported anywhere), vote count. No regulatory measures for ordinary people found in today's coverage, so no extra drafts. EMI maths (Python): 30,00,000 at 8.5%/240m = 26,034.70; at 9.0% = 26,991.78; diff 957.08; same EMI at 9% → 267.2 months. 8.5% is an example rate. Community: Indian Economy & Finance, followers ON. Post the held prepayment community post after this one.",
+   "community": [
+    {
+     "name": "Indian Economy & Finance",
+     "followers": true,
+     "text": "RBI just raised the repo rate to 6.00%, a 0.50% jump. On a ₹30 lakh home loan that's about ₹957 more EMI a month 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ],
+   "web": {
+    "kind": "news",
+    "topic": "rates",
+    "date": "2026-12-04",
+    "title": "RBI raises repo rate by 0.50% to 6.00%: what it means for your EMI and FD",
+    "summary": "RBI's Monetary Policy Committee raised the repo rate from 5.50% to 6.00% on 4 December 2026 and kept its 'calibrated tightening' stance. On a ₹30 lakh, 20-year home loan, a full pass-through adds about ₹957 to the monthly EMI.",
+    "body": "## What RBI decided\nThe Reserve Bank of India's Monetary Policy Committee **raised the repo rate by 0.50 percentage points to 6.00%** on Friday, 4 December 2026, up from 5.50%. It is the second hike in a row, after a 0.25-point rise in October. Business Standard reported the decision as unanimous. The policy stance stays **\"calibrated tightening\"**.\n\n| Rate | New level |\n| --- | --- |\n| Repo rate | 6.00% (was 5.50%) |\n| Standing Deposit Facility (SDF) | 5.75% |\n| Marginal Standing Facility (MSF) | 6.25% |\n| Bank Rate | 6.25% |\n\nThe repo rate is the rate at which RBI lends to banks. When it rises, borrowing costs across the economy tend to follow.\n\n## Why\nReports of Governor Sanjay Malhotra's statement point to rising inflation, high crude oil prices and a volatile rupee, against a global backdrop he described as challenging, with markets swinging between hopes of a lasting end to the conflict and fears of fresh disruption.\n\n## Growth forecast\nRBI projects real GDP growth of **7.5% for 2026-27**.\n\n| Quarter | GDP growth projection |\n| --- | --- |\n| Oct–Dec 2026 (Q3 FY27) | 7.5% |\n| Jan–Mar 2027 (Q4 FY27) | 7.1% |\n| Apr–Jun 2027 (Q1 FY28) | 7.2% |\n| Jul–Sep 2027 (Q2 FY28) | 7.3% |\n\n## What it means for you\n**Home loans.** Most new floating-rate home loans are linked to the repo rate. They change at the loan's next reset date, not overnight. Loans linked to MCLR follow more slowly.\n\nExample: a **₹30 lakh, 20-year home loan** at 8.5%. If the bank passes on the full 0.50%:\n\n| | Rate | Monthly EMI |\n| --- | --- | --- |\n| Before | 8.5% | ₹26,035 |\n| After | 9.0% | ₹26,992 |\n| Difference | +0.50% | **+₹957 a month** |\n\nIf you keep paying ₹26,035 instead, the loan runs about **27 months longer** (roughly 267 months instead of 240). Banks often extend the tenure by default, so check which one your bank has done.\n\n**Fixed deposits.** An FD you already hold keeps the rate you booked until it matures. Banks set new FD rates themselves; none had announced changes when this was written.\n\n**What to check**\n- Is your loan linked to the repo rate (EBLR) or to MCLR, and when is the next reset?\n- Has your bank raised the EMI or extended the tenure?\n- Try the EMI calculator and the FD calculator on wisecrest.in with your own numbers.\n\n*Information only, not advice.*",
+    "sources": [
+     {
+      "name": "Business Standard: RBI hikes repo rate by 50 bps to 6%",
+      "url": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"
+     },
+     {
+      "name": "Business Today: RBI hikes repo rate by 50 bps, maintains calibrated tightening stance",
+      "url": "https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04"
+     },
+     {
+      "name": "Business Upturn: RBI raises FY27 GDP forecast to 7.5%",
+      "url": "https://businessupturn.com/nation/rbi-raises-fy27-gdp-forecast-to-7-5-as-inflation-crosses-6/"
+     },
+     {
+      "name": "Upstox: RBI hikes repo rate by 50 bps to 6%",
+      "url": "https://upstox.com/news/market-news/economy/rbi-hikes-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance/article-204469/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-comm-prepay",
+   "type": "Community post",
+   "when": "Fri 4 Dec, after the RBI post",
+   "image": "/_q/img/2026-12-04-comm-prepay.png",
+   "parts": [
+    "Rates going up? On a ₹30 lakh, 20-year home loan at 8.5%, a one-time ₹1 lakh prepayment early on (same EMI) ends the loan about 20 months sooner and saves roughly ₹4 lakh of interest.\n\nBanks can't charge a prepayment fee on floating-rate home loans for individuals."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Post this from the Community tab → Indian Investment Community. Worked out: EMI ₹26,035; after ₹1 lakh prepayment at start, tenure 220 months; interest saved ≈ ₹4.09 lakh. Post tomorrow (Fri), after the RBI news, in Indian Investment Community.",
+   "community": [
+    {
+     "name": "Indian Investment Community",
+     "followers": true,
+     "text": "Rates going up? A ₹1 lakh prepayment on a ₹30 lakh home loan can end it 20 months early and save ~₹4 lakh of interest 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ]
   }
  ]
 }
