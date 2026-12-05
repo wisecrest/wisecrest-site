@@ -1,24 +1,6 @@
 {
  "posts": [
   {
-   "id": "2026-12-03-comm-rbi-emi",
-   "type": "Community post",
-   "when": "Thu 3 Dec, evening",
-   "image": "/_q/img/2026-12-03-comm-rbi-emi.png",
-   "parts": [
-    "RBI decides tomorrow at 10 am. If repo goes up, here's roughly what your home loan EMI changes by (20 years, 8.5%):\n\n₹20 lakh: +₹318 (25 bps) / +₹638 (50 bps)\n₹30 lakh: +₹477 / +₹957\n₹50 lakh: +₹794 / +₹1,595\n\nFloating-rate loans change at the next reset, not overnight."
-   ],
-   "showOnWeb": false,
-   "note": "👥 Post this from the Community tab → Indian Economy & Finance. EMIs worked out at 8.50% → 8.75% / 9.00%, 240 months.",
-   "community": [
-    {
-     "name": "Indian Economy & Finance",
-     "followers": true,
-     "text": "RBI decides tomorrow at 10 am. If repo goes up, here's roughly what changes on a 20-year home loan at 8.5% 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
-    }
-   ]
-  },
-  {
    "id": "2026-12-03-comm-dicgc",
    "type": "Community post",
    "when": "Thu 3 Dec, evening",
@@ -345,6 +327,60 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-05-post-emi",
+   "type": "Post",
+   "when": "Sat 5 Dec, morning",
+   "image": "/_q/img/2026-12-05-post-emi.png",
+   "parts": [
+    "RBI took repo to 6.00% yesterday (+0.50%). If your home loan rate rises by the full 0.50% (8.5% → 9.0%, 20 years):\n\n₹20 lakh: +₹638 a month\n₹30 lakh: +₹957\n₹50 lakh: +₹1,595\n\nIf the bank keeps your EMI the same instead, the loan runs about 27 months longer."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Community: Indian Economy & Finance (Share with followers ON, so this is also your X post). EMI maths at 8.50% → 9.00%, 240 months: 17,356→17,994; 26,035→26,992; 43,391→44,986. Tenure if EMI kept: 267.2 months (+27). Repo 6.00% from yesterday's confirmed RBI post.",
+   "community": [
+    {
+     "name": "Indian Economy & Finance",
+     "followers": true,
+     "text": "RBI took repo to 6.00% yesterday. Here's what a full 0.50% rise means for your home loan EMI 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-post-reset",
+   "type": "Post",
+   "when": "Sat 5 Dec, afternoon",
+   "image": "/_q/img/2026-12-05-post-reset.png",
+   "parts": [
+    "When does RBI's hike reach your EMI?\n\nRepo-linked (EBLR/RLLR): reset at least every 3 months.\nMCLR: on the reset date in your agreement, often every 6 or 12 months.\nFixed rate: no change for the fixed period.\n\nYour loan statement shows the type and reset date."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Community: Indian Investment Community (Share with followers ON, so this is also your X post). RBI rules: external-benchmark (repo-linked) loan rates must be reset at least once in three months; MCLR loans reset per the reset period in the agreement (commonly 6 or 12 months).",
+   "community": [
+    {
+     "name": "Indian Investment Community",
+     "followers": true,
+     "text": "After RBI's hike, when does YOUR EMI actually change? Repo-linked loans: within 3 months. MCLR loans: on your reset date 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-post-emi-vs-tenure",
+   "type": "Post",
+   "when": "Sat 5 Dec, evening",
+   "image": "/_q/img/2026-12-05-post-emi-vs-tenure.png",
+   "parts": [
+    "Pay more EMI or pay longer? After a rate hike, banks often keep the EMI and stretch the loan unless you ask.\n\n₹30 lakh, 20 years, 8.5% → 9.0%:\nEMI +₹957 → total paid ₹64.8 lakh\nSame EMI, +27 months → total ₹69.6 lakh\n\nThat's about ₹4.8 lakh more."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Community: India Investing (Share with followers ON, so this is also your X post). India Investing bans self-promotion: NO follow line there. Maths: EMI 26,035 → 26,992; option 1 total 26,992×240 = 64,78,027; option 2 tenure 267.2 months × 26,035 = 69,57,447; difference 4,79,420.",
+   "community": [
+    {
+     "name": "India Investing",
+     "followers": true,
+     "text": "After a rate hike, banks often keep your EMI the same and stretch the loan instead.\n\n₹30 lakh, 20 years, 8.5% → 9.0%: paying ₹957 more a month costs ₹64.8 lakh in total. Keeping the EMI adds about 27 months and costs ₹69.6 lakh, roughly ₹4.8 lakh more."
+    }
+   ]
   }
  ]
 }
