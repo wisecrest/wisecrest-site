@@ -401,6 +401,54 @@
      "text": "Save this: what a 0.5% rate rise costs per ₹10 lakh of home loan, for any tenure. Multiply by your loan amount 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
    ]
+  },
+  {
+   "id": "2026-12-05-weekly",
+   "type": "Weekly wrap",
+   "when": "Sat 5 Dec, 9:00",
+   "image": "/_q/img/2026-12-05-weekly.png",
+   "parts": [
+    "Week in markets | 30 Nov–4 Dec\n\nNifty 50: 25,698.90 ▲0.36%\nSensex: 83,796.94 ▲0.55%\n₹/$: 93.00 (▲2 paise, rupee weaker)\n₹/AED: 25.32\n\nFriday close vs previous Friday. Gold, silver, Brent, €, £, Bank Nifty and VIX left out: closing values not confirmed."
+   ],
+   "note": "Values only. Nifty 25,698.90 (+50.40, +0.20% on Fri) and Sensex 83,796.94 (+429.57, +0.52%): The Week and NationPress agree; both tie exactly to Thursday's 25,648.50 / 83,367.37. 27 Nov: Nifty 25,607.20, Sensex 83,339.26 – Upstox, Kotak Neo and PTI (HDFC Sky) agree. Week: +0.36% / +0.55% (The Week rounds to 0.4/0.6). Rupee: PTI 93.00 (4 Dec) vs PTI 92.98 (27 Nov); Reuters 92.97 vs its 92.96 Thu, 'nearly flat on the week'. RBI: repo +50 bps to 6% (Reuters via Business Recorder, PTI via HDFC Sky, NationPress). LEFT OUT: IBJA gold/silver – Dainik Jagran says 4 Dec ₹1,25,747 / ₹1,51,276 vs 27 Nov ₹1,26,299 / ₹1,54,300 (gold −₹552, silver −₹3,024), but an Open Press report quoted a 4 Dec 'evening' IBJA gold of ₹1,27,695 and no session was stated; ibjarates.com could not be opened. Add gold/silver if you can confirm on ibjarates.com. Bank Nifty: 4 Dec close not found (only intraday / +1.33%). VIX: 4 Dec 15.01 (HDFC Sky only) but 27 Nov conflicting (16.66 Upstox vs 16.545 Liquide). Brent: 27 Nov $95.40 (Liquide) but no 4 Dec settle opened (reports ~$91). €/£: ECB page values only via extraction summary (EUR/INR 100.4270 vs 101.9040), not verified verbatim – left out. No 10-yr yield source.",
+   "web": {
+    "kind": "weekly",
+    "topic": "market",
+    "date": "2026-12-05",
+    "title": "Week in markets, 30 Nov–4 Dec: Sensex and Nifty edge up as RBI raises repo rate to 6%",
+    "summary": "Nifty 50 closed the week at 25,698.90 (+0.36%) and Sensex at 83,796.94 (+0.55%) after Friday's bank-led rise; the rupee ended at 93.00 per dollar, 2 paise weaker than a week earlier.",
+    "body": "## Closing values\nFriday 4 Dec 2026 close compared with Friday 27 Nov 2026 close.\n\n| Market | 4 Dec | 27 Nov | Change | % |\n|---|---|---|---|---|\n| Nifty 50 | 25,698.90 | 25,607.20 | +91.70 | +0.36% |\n| Sensex | 83,796.94 | 83,339.26 | +457.68 | +0.55% |\n| ₹ per US$ | 93.00 | 92.98 | +0.02 | rupee 0.02% weaker |\n| ₹ per UAE dirham | 25.32 | 25.32 | +0.01 | rupee 0.02% weaker |\n\nRupee closes are PTI's provisional figures. Reuters put Friday's close at 92.97 and called the rupee nearly flat for the week. The ₹/AED rate is worked out from ₹/$ using the fixed peg of 3.6725 dirhams per dollar.\n\n## What stood out\n- **RBI raised the repo rate by 0.50 percentage point to 6% on Friday 4 Dec.** Many in the market had expected a smaller 0.25-point rise. Floating-rate home and car loan EMIs are linked to this rate, so check how your bank passes it on. Try the EMI calculator to see what a higher rate does to your loan.\n- **Stocks ended a three-day slide on Friday.** Sensex rose 429.57 points (0.52%) and Nifty 50 gained 50.40 points (0.20%) on the day, with bank shares in front: the Nifty Bank index added 1.33%. For the week, both indices finished a little higher.\n- **The rupee hardly moved over the week**, ending at 93.00 per dollar against 92.98 a week earlier, even as the US dollar climbed to a 21-month high against other major currencies on Friday.\n\n## Coming up\n- RBI did not say how many more rate rises may follow; it said the size and length of the hiking cycle are not known yet. Watch for banks announcing new loan and FD rates in the coming days.\n- Our Monday \"This week\" post will list the key dates for 7–13 Dec.\n\n## Not included this week\n- **Gold and silver (IBJA):** reports gave different 4 Dec IBJA figures and none named the session, so they are left out.\n- **Bank Nifty, India VIX, Brent crude:** a confirmed closing value for one of the two Fridays was not available.\n- **₹/€, ₹/£ and the 10-year bond yield:** no reference rate or closing figure could be confirmed.\n\nValues only. This is not investment advice.",
+    "sources": [
+     {
+      "name": "The Week: Why Sensex, Nifty shrugged off the MPC rate hike",
+      "url": "https://www.theweek.in/news/biz-tech/2026/12/04/why-sensex-nifty-shrugged-off-the-mpc-rate-hike-to-snap-a-three-day-slide.html"
+     },
+     {
+      "name": "NationPress: Sensex rises 430 points as RBI's 50 bps hike lifts bank stocks",
+      "url": "https://www.nationpress.com/business/sensex-gains-430-as-rbi-hike-lifts-banks"
+     },
+     {
+      "name": "Upstox: Market wrap, 27 Nov",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-nov-27-sensex-tanks-989-pts-nifty-50-ends-at-25-607-as-it-stock-drag-shriram-finance-top-loser/article-204099/"
+     },
+     {
+      "name": "Kotak Neo: Closing Bell, 27 November 2026",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-and-nifty-fall-amid-domestic-and-global-headwinds"
+     },
+     {
+      "name": "PTI: Rupee settles at 92.98 (via HDFC Sky), 27 Nov",
+      "url": "https://hdfcsky.com/news/rupee-nosedives-60-paise-to-settle-at-92-98-against-us-dollar"
+     },
+     {
+      "name": "PTI: Rupee slips 3 paise to 93.00 (via HDFC Sky), 4 Dec",
+      "url": "https://hdfcsky.com/news/rupee-slips-3-paise-to-93-00-as-rbis-50-bps-hike-fails-to-offset-dollars-21-month-high"
+     },
+     {
+      "name": "Reuters: Outsized RBI rate hike helps rupee hold ground (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
+     }
+    ]
+   }
   }
  ]
 }
