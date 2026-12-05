@@ -381,6 +381,25 @@
      "text": "After a rate hike, banks often keep your EMI the same and stretch the loan instead.\n\n₹30 lakh, 20 years, 8.5% → 9.0%: paying ₹957 more a month costs ₹64.8 lakh in total. Keeping the EMI adds about 27 months and costs ₹69.6 lakh, roughly ₹4.8 lakh more."
     }
    ]
+  },
+  {
+   "id": "2026-12-05-post-reckoner",
+   "type": "Post",
+   "when": "Sat 5 Dec, any time",
+   "image": "/_q/img/2026-12-05-post-reckoner.png",
+   "parts": [
+    "Save this 📌 What a 0.5% home loan rate rise (8.5% → 9.0%) costs per ₹10 lakh of loan left:\n\n5 yrs left: +₹242 EMI, or +1 month\n10 yrs: +₹269, or +4 months\n15 yrs: +₹295, or +12 months\n20 yrs: +₹319, or +27 months\n25 yrs: +₹340, or +59 months\n30 yrs: +₹357, or +136 months",
+    "How to use it: multiply the ₹ by (your loan left ÷ ₹10 lakh). The months stay the same for any amount.\n\nExample: ₹30 lakh, 20 years left → EMI +₹957. Keep the old EMI and you pay about ₹4.8 lakh more over the loan.\n\nThe longer the loan, the bigger that gap."
+   ],
+   "showOnWeb": false,
+   "note": "👥 Community: Indian Investment Community (Share with followers ON). Ready reckoner, worked out in Python at 8.50% → 9.00%, per ₹10,00,000: extra EMI 242/269/295/319/340/357 for 5–30 years; months longer if EMI unchanged 0.9/4.3/11.9/27.2/58.6/135.9; extra paid vs raising EMI 3,860/20,811/64,063/1,59,807/3,70,178/9,16,124. Good one to pin and to send to WhatsApp.",
+   "community": [
+    {
+     "name": "Indian Investment Community",
+     "followers": true,
+     "text": "Save this: what a 0.5% rate rise costs per ₹10 lakh of home loan, for any tenure. Multiply by your loan amount 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ]
   }
  ]
 }
