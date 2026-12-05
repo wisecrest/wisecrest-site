@@ -389,7 +389,8 @@
    "image": "/_q/img/2026-12-05-post-reckoner-v2.png",
    "parts": [
     "Save this 📌 What a 0.5% home loan rate rise (7.6% → 8.1%) costs per ₹10 lakh of loan left:\n\n5 yrs left: +₹239 EMI, or +1 month\n10 yrs: +₹263, or +4 months\n15 yrs: +₹287, or +11 months\n20 yrs: +₹310, or +25 months\n25 yrs: +₹329, or +51 months\n30 yrs: +₹347, or +104 months",
-    "How to use it: multiply the ₹ by (your loan left ÷ ₹10 lakh). The months stay the same for any amount.\n\nExample: ₹30 lakh, 20 years left → EMI +₹929. Keep the old EMI and you pay about ₹3.8 lakh more over the loan.\n\nThe longer the loan, the bigger that gap."
+    "How to use it: multiply the ₹ by (your loan left ÷ ₹10 lakh). The months stay the same for any amount.\n\nExample: ₹30 lakh, 20 years left → EMI +₹929. Keep the old EMI and you pay about ₹3.8 lakh more over the loan.\n\nThe longer the loan, the bigger that gap.",
+    "Follow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people. 🙏"
    ],
    "showOnWeb": false,
    "note": "👥 Community: Indian Investment Community (Share with followers ON). Ready reckoner, worked out in Python at 7.60% → 8.10%, per ₹10,00,000: extra EMI 239/263/287/310/329/347 for 5–30 years; months longer if EMI unchanged 0.9/4.1/11.2/24.8/50.6/104.3; extra paid vs raising EMI 3,376/17,681/52,766/1,26,811/2,78,107/6,11,436. ₹30 lakh/20 yrs: 24,352 → 25,280 (+928.6). Good one to pin and to send to WhatsApp.",
