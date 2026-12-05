@@ -88,5 +88,10 @@
   ],
   "skip_dates": [
     "2026-11-30"
-  ]
+  ],
+  "override": {
+    "for_date": "2026-12-05",
+    "topic": "One Nation One KYC: your 14-digit CKYC number",
+    "brief": "Explain like to a beginner: what KYC is and why you repeat it at every bank, insurer and fund; what the Central KYC registry (CKYCRR, run by CERSAI) is; the 14-digit CKYC number (KIN) and how to find it (bank/MF statements, CKYC search with consent); CKYC 2.0 rolled out from August 2026 (banks and insurers first, mutual funds/brokers later in 2026); institutions need your OTP consent to pull your record; SEBI's revised investor KYC circular takes effect 24 Dec 2026; FM Sitharaman's April 2026 call for 'One Nation, One KYC'. What it means for you: fewer documents when opening accounts, keep mobile/address updated in one place, never share the OTP for KYC with callers (fraud angle). Verify every fact and date against sources you open in this run; drop anything you can't confirm. Cartoon images as usual. Community version as WRITER.md says."
+  }
 }
