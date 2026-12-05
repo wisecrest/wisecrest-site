@@ -531,6 +531,84 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-05-samjho",
+   "type": "Finance Made Easy #6",
+   "when": "Sat 5 Dec · post around 9:00 pm India time (3:30 pm Irish); community shares after midnight IST (6 Dec)",
+   "image": "/_q/img/2026-12-05-samjho.png",
+   "parts": [
+    "Finance Made Easy #6 📘\nEvery day, one finance topic: how it works and what it means for you.\n\nToday: Why does every bank, insurer and fund ask for your KYC papers again, and what is the 14-digit CKYC number that could end that? 🧵\n\n#FinanceMadeEasy",
+    "KYC means Know Your Customer. Before you open an account, the law says the firm must check who you are and where you live: PAN, address proof, a photo.\n\nToday each new bank, insurer or fund often does it from scratch. Same photocopies, new counter, every time.",
+    "Now imagine one locker that holds your KYC papers.\n\nThat locker exists: the Central KYC Registry, run by CERSAI, a government body. Once your KYC is in it, CERSAI sends you a 14-digit locker number by SMS or email. That's your CKYC number (KIN).",
+    "So why do you still repeat KYC? Many old records are messy, so firms don't fully trust them.\n\nCKYC 2.0 is the upgrade: cleaner records, and a new firm can open your locker only after you give an OTP. Banks and insurers go first, funds later. It is still being rolled out.",
+    "Example: in one year Meera opens a bank account, health insurance, a mutual fund and a demat account.\n\nOld way: 4 × 3 documents = 12 uploads\nWith her CKYC number: 3 documents once + 3 OTP approvals\n\n75% fewer uploads. Moves house? Update once, not 4 times.",
+    "Also coming: SEBI's new investor KYC rules start 24 Dec. Brokers and funds must add your CKYC number to your KYC record, and can skip re-checking a mobile number already verified and Aadhaar-linked.\n\nThe goal, in FM Sitharaman's words: \"One Nation, One KYC\".",
+    "Things to check:\n• Find your 14-digit CKYC number in your bank app's profile, or on a loan or credit card statement\n• Keep your mobile and address up to date with your bank\n• A KYC OTP is your locker key. Never share it with a caller\n\nFull guide: wisecrest.in/#learn"
+   ],
+   "note": "Topic: override for 5 Dec (One Nation One KYC). BRIEF CORRECTED: the brief said CKYC 2.0 'rolled out from August 2026' with funds/brokers later in 2026. I could NOT confirm it went live: Reuters (24 Jul) said banks and insurers would start in August and fund houses later; but Business Standard (2 Dec 2026) says a Finance Ministry workshop listed 'launching CKYCRR 2.0' as a priority. So posts say it is 'still being rolled out', without a go-live date. FM quote: 'One Nation, One KYC' tied to Sitharaman at SEBI's Foundation Day 25 Apr 2026 (Mondaq/Ikigai Law; Outlook Money quotes her on common KYC norms) and at FSDC 23 Oct 2026 (Business Standard). Part 6 puts the phrase in quotes as the goal 'in her words' per Mondaq; reword if you prefer. Opened this run: IDFC First CKYC page (CERSAI authorised by GoI notification 26 Nov 2015; 14-digit KIN; SMS/email from CERSAI; KIN on loan/card statements and in app profile; OTPs for consent when CKYC data is accessed; since 2024 rules, CKYCR notifies other institutions of updates); SBI Card CKYC FAQ; Ujjivan CKYC guide; Reuters via The Star (OTP consent in CKYC 2.0, ~1.2 bn records); Upstox (SEBI KYC circular effective 24 Dec 2026: CKYC ID upload to KRAs, Aadhaar-seeded verified mobile = verification optional); Business Standard 2 Dec; Outlook Money; Mondaq; Zee Business. Could not open the SEBI circular itself or a CERSAI page. Example maths (Python): 4 accounts × 3 documents (PAN, address proof, photo) = 12; with CKYC 3 once + 3 OTP approvals; (12−3)/12 = 75%; 1.2 bn records = 120 crore. Illustrative example, not an official count. Image: standard samjho template (bb_images.py has no cartoon option), topic govt. 👥 COMMUNITY LIMIT: 5 Dec already has 2 posts each in Indian Investment Community (post-reset, post-reckoner) and Indian Economy & Finance (post-emi, news-bankrates). Please post the thread tonight as a normal post, and share the community versions only after midnight IST (Sun 6 Dec), where they use one of 6 Dec's 2 slots in each community.",
+   "community": [
+    {
+     "name": "Indian Investment Community",
+     "followers": true,
+     "text": "Finance Made Easy #6: what is your 14-digit CKYC number, and could it end repeating KYC at every bank, insurer and fund? 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    },
+    {
+     "name": "Indian Economy & Finance",
+     "followers": false,
+     "text": "\"One Nation, One KYC\" explained: Finance Made Easy #6 on India's central KYC registry, CKYC 2.0 and SEBI's 24 Dec KYC change 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ],
+   "web": {
+    "kind": "samjho",
+    "topic": "govt",
+    "date": "2026-12-05",
+    "samjho": {
+     "n": 6,
+     "slug": "ckyc-number-one-nation-one-kyc"
+    },
+    "title": "Finance Made Easy #6: One Nation, One KYC and your 14-digit CKYC number, explained simply",
+    "summary": "Why you repeat KYC at every bank, insurer and fund, how India's central KYC registry and your 14-digit CKYC number can end that, what CKYC 2.0 and SEBI's 24 December change add, and how to keep your KYC OTP safe.",
+    "body": "## The short answer\nEvery time you open a bank account, buy insurance or start a mutual fund, the firm has to check who you are. That check is called **KYC**. India already has one central place that stores your checked KYC: the **Central KYC Registry**, run by a government body called **CERSAI**. When your KYC goes in, you get a **14-digit CKYC number**. The idea behind \"One Nation, One KYC\" is simple: do KYC properly once, and let other firms use it, but only with your permission.\n\n## Think of it as one locker for your KYC papers\nImagine you had to hand a fresh set of photocopies to every shop counter you visit. Tiring, and your copies end up in many drawers.\n\nNow imagine one safe locker that holds your papers:\n- **The locker** is the Central KYC Registry.\n- **The locker number** is your 14-digit CKYC number (also called KIN, the KYC Identification Number).\n- **The locker keeper** is CERSAI.\n- **The key** is an OTP (one-time password) sent to your phone. A new firm needs it before it can open your locker.\n\nKeep this picture in mind. The rest is just details.\n\n## What is KYC, and why do you repeat it?\nKYC means **Know Your Customer**. Anti-money-laundering law says banks, insurers, fund houses and brokers must know who their customers are. So they ask for your PAN, an address proof such as Aadhaar or a passport, and a photo.\n\nThe trouble is that each firm, and each regulator's rule book, has often treated KYC as its own job. So the same person shows the same documents again and again. Many older records in the central registry are also incomplete or messy, so firms don't always trust them and ask you to start over.\n\n## Who runs the registry?\nThe government named **CERSAI** (Central Registry of Securitisation Asset Reconstruction and Security Interest of India) as the Central KYC Records Registry through a notification dated **26 November 2015**. Banks, insurers, fund houses and other regulated firms upload the KYC they collect.\n\nOnce your record is created or updated, CERSAI sends an **SMS or email** to your registered mobile or email with your CKYC number. According to Reuters, the registry holds about **1.2 billion records** (about 120 crore).\n\nSince 2024 rule changes, when you update details like your address with one firm, it uploads the change and the registry informs the other firms that hold your record. That is the \"update once\" part.\n\n## What is CKYC 2.0?\nCKYC 2.0 is the upgrade of this registry. The aim is cleaner, trusted records that firms can actually rely on, instead of asking for documents again.\n\n- **Your OTP is the key.** In the new system, a firm has to get your consent through an OTP before it can pull your verified record, Reuters reported from the operating guidelines.\n- **Who goes first.** In July, Reuters reported that banks and insurers would start first, from August, with mutual funds and brokers following later.\n- **Where it stands.** It is still being rolled out. On 2 December 2026, a Finance Ministry workshop listed launching CKYCRR 2.0 as a priority, along with easier digital KYC for NRIs, Business Standard reported.\n\nFinance Minister Nirmala Sitharaman has pushed for **\"One Nation, One KYC\"**: at SEBI's Foundation Day on 25 April 2026, and again at the Financial Stability and Development Council meeting on 23 October 2026.\n\n## SEBI's change from 24 December\nFor investors, SEBI has revised its KYC rules, which take effect from **24 December 2026**. Among the changes:\n- Brokers and fund houses must add your **CKYC number** to your KYC record with the KYC Registration Agencies (KRAs).\n- If your mobile number is already verified and linked to Aadhaar in the KRA system, the broker or fund **may skip checking it again**.\n- Updates from KRAs and the central registry flow back to the firms, and you get options to confirm them.\n\n## Worked example: Meera opens four accounts\nMeera, 30, opens a new bank account, buys health insurance, starts a mutual fund and opens a demat account in the same year. Each asks for 3 documents: PAN, address proof and a photo.\n\n| | Old way | With her CKYC number |\n|---|---|---|\n| Documents uploaded | 4 × 3 = **12** | **3** (once) |\n| OTP approvals | 0 | **3** (one for each new firm) |\n| Places to update a new address | **4** | **1** |\n\nThat is **75% fewer uploads** ((12 − 3) ÷ 12). This is an illustration of how the system is meant to work. Some firms may still ask for extra details, such as income or nominee information, that are not part of KYC.\n\n## Who gains and who needs to be careful\n- **You gain** less paperwork and faster account opening, and one place to keep your details fresh.\n- **Firms gain** lower cost and trusted records, which helps them spot fake identities.\n- **Fraudsters target the OTP.** Because the OTP is the key to your locker, scammers may call pretending to be your bank and ask for a \"KYC OTP\". Never share it. A real firm asks for it only when **you** are opening something with them.\n- **Stale details hurt.** If your registry record has an old mobile number, you won't get the OTP or the alerts.\n\n## What it means for you\n- **Find your CKYC number.** Check your bank app or net banking profile, your loan or credit card statement (look for \"CKYC ID\" or \"KIN\"), or the SMS/email from CERSAI. Mutual fund investors can also check with CAMS or KFintech.\n- **Keep your mobile and address current** with your bank, so updates reach the registry.\n- **Give your CKYC number** when you open a new account. It can save you uploading everything again.\n- **Guard the OTP.** No genuine bank calls you to ask for it.\n\n*This is an explainer, not financial advice. Rules are still being rolled out; check with your bank or fund house for its current process.*",
+    "sources": [
+     {
+      "name": "IDFC FIRST Bank: Central KYC Records Registry (CERSAI notification 26 Nov 2015, 14-digit KIN, SMS/email from CERSAI, OTP consent, update intimations)",
+      "url": "https://www.idfcfirst.bank.in/CentralKYCRecordsRegistry"
+     },
+     {
+      "name": "SBI Card: CKYC FAQ (14-digit KIN, how to view it, CKYC update intimation)",
+      "url": "https://www.sbicard.com/en/faq/ckyc-faq.page"
+     },
+     {
+      "name": "Ujjivan SFB: Complete guide to CKYC (finding your CKYC number, CAMS/KFintech look-up)",
+      "url": "https://www.ujjivansfb.bank.in/banking-blogs/banking-services/complete-guide-to-ckyc"
+     },
+     {
+      "name": "Reuters via The Star: India to roll out common customer ID for banks, insurers; mutual funds to follow (24 Jul 2026)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/07/24/india-to-roll-out-common-customer-id-for-banks-insurers-mutual-funds-to-follow-sources-say"
+     },
+     {
+      "name": "Business Standard: Govt sets roadmap for digital KYC of NRIs, FPIs; plans CKYCRR 2.0 (2 Dec 2026)",
+      "url": "https://www.business-standard.com/economy/news/govt-sets-roadmap-for-digital-kyc-of-nris-fpis-plans-ckycrr-2-0-126120201300_1.html"
+     },
+     {
+      "name": "Upstox: SEBI overhauls investor KYC process, effective 24 Dec 2026 (26 Nov 2026)",
+      "url": "https://upstox.com/news/personal-finance/financial-regulations/sebi-overhauls-investor-kyc-process-aims-to-cut-paperwork-and-simplify-onboarding/article-203997/"
+     },
+     {
+      "name": "Outlook Money: SEBI chief on C-KYC 2.0; FM Sitharaman at SEBI's Foundation Day, 25 Apr 2026 (5 May 2026)",
+      "url": "https://www.outlookmoney.com/invest/sebi-ckyc-2-launch-date-july-tuhin-kanta-pandey"
+     },
+     {
+      "name": "Ikigai Law via Mondaq: FinTales Edition 46, Unified KYC (25 May 2026)",
+      "url": "https://www.mondaq.com/india/new-technology/1791590/fintales-edition-46-unified-kyc-ppi-playbook-outward-remittance-reset"
+     },
+     {
+      "name": "Zee Business: CKYC 2.0 a work in progress, to prevent KYC-related fraud",
+      "url": "https://zeebiz.com/personal-finance/banking/news-what-is-cykyc-20-latest-news-updates-on-new-ckyc-central-kyc-records-registry-20-ckycrr-20-296683"
+     }
+    ]
+   }
   }
  ]
 }
