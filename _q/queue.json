@@ -449,6 +449,88 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-05-news-bankrates",
+   "type": "Breaking news",
+   "when": "Sat 5 Dec, ~17:30 IST",
+   "image": "/_q/img/2026-12-05-news-bankrates.png",
+   "parts": [
+    "🏦 Five public sector banks have passed on RBI's 0.50% repo hike. Their repo-linked lending rates, mostly from today (5 Dec):\n\nBank of Baroda: 8.15% → 8.65%\nPNB: 8.35% → 8.85%\nBank of India: 8.35% → 8.85%\nIndian Overseas Bank: 8.35% → 8.85%\nIndian Bank: 8.20% → 8.70%",
+    "What it means for you: if your home loan is linked to one of these, your rate rises at its next reset.\n\n₹30 lakh, 20 years: 8.35% → 8.85% takes the EMI from ₹25,751 to ₹26,703 (+₹952 a month). Keep the old EMI and the loan runs about 27 months longer.",
+    "Savers: Bank of Maharashtra raised FD rates by up to 1.25% from today. Its 3–5 year FD goes from 5.00% to 6.25%.\n\nWorth checking: which benchmark your loan uses, its reset date, and whether your bank raised the EMI or quietly extended the tenure."
+   ],
+   "note": "Sources opened this run: PTI via Siasat (4 Dec, 20:48 IST: BoB 8.15→8.65, Indian Bank 8.20→8.70 'regulatory filing', IOB 8.35→8.85, BoI 8.35→8.85 'immediate effect', BoM FD 'in a statement'); IANS via Punjab Kesari (5 Dec, adds PNB 8.85 from 8.35); Equitybulls (PNB RLLR 8.35→8.85 from 5 Dec; Indian Bank filing text); Angel One (BoI/IOB filings, BoI effective 4 Dec); Sarkaritel (BoB filing); Inshorts/PTI. Every lending rate confirmed by 2+ outlets. BoM FD numbers are PTI only (BoM statement) - Inshorts confirms 'up to 125 bps'. LEFT OUT: BoM 400-day scheme and senior rates (one source), PNB BSP detail (doesn't reconcile). No private bank (SBI/HDFC/ICICI) changes found. EMI maths (Python): 30,00,000/240m at 8.35% = 25,750.59; at 8.85% = 26,703.05; diff 952.46; same EMI at 8.85% → 266.8 months. Example assumes loan rate = RLLR (most borrowers pay a spread on top). Community: Indian Economy & Finance (its 2nd and last slot today); Indian Investment Community already has 2 today.",
+   "community": [
+    {
+     "name": "Indian Economy & Finance",
+     "followers": true,
+     "text": "RBI's hike hits loans: PNB, BoB, BoI, IOB and Indian Bank are up 0.50%. ₹30 lakh loan: about ₹952 more EMI a month 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+    }
+   ],
+   "web": {
+    "kind": "news",
+    "topic": "rates",
+    "date": "2026-12-05",
+    "title": "Five public sector banks raise repo-linked loan rates by 0.50% after RBI hike",
+    "summary": "Bank of Baroda, Punjab National Bank, Bank of India, Indian Overseas Bank and Indian Bank raised their repo-linked lending rates by 0.50 percentage points, mostly from 5 December 2026, after RBI took the repo rate to 6.00%. Bank of Maharashtra raised FD rates by up to 1.25 points.",
+    "body": "## What changed\nA day after RBI raised the repo rate from 5.50% to 6.00% on 4 December 2026, five public sector banks passed the full 0.50 percentage point rise on to their **repo-linked lending rates**, the benchmark behind most new floating-rate home loans. The banks told the stock exchanges in regulatory filings.\n\n| Bank | Old rate | New rate | From |\n| --- | --- | --- | --- |\n| Bank of Baroda (BRLLR) | 8.15% | 8.65% | 5 Dec |\n| Punjab National Bank (RLLR) | 8.35% | 8.85% | 5 Dec |\n| Bank of India (RBLR) | 8.35% | 8.85% | 4 Dec (immediate effect) |\n| Indian Overseas Bank (RLLR) | 8.35% | 8.85% | 5 Dec |\n| Indian Bank (RBLR) | 8.20% | 8.70% | 5 Dec |\n\nNo changes from the large private banks or SBI had been reported when this was written.\n\n## Better news for savers\nBank of Maharashtra raised fixed deposit rates by up to 1.25 percentage points from 5 December, PTI reported, citing the bank's statement.\n\n| Bank of Maharashtra FD | Old | New |\n| --- | --- | --- |\n| 2–3 years | 5.25% | 6.35% |\n| 3–5 years | 5.00% | 6.25% |\n| Above 5 years | 5.00% | 6.15% |\n\n## What it means for you\n**Home loans.** Your bank adds its own spread on top of the benchmark, so your rate is usually a bit higher than the figures above. The rise reaches you at your loan's next reset date (at least once every three months for repo-linked loans).\n\nExample: a **₹30 lakh, 20-year home loan** where the rate moves from 8.35% to 8.85%:\n\n| | Rate | Monthly EMI |\n| --- | --- | --- |\n| Before | 8.35% | ₹25,751 |\n| After | 8.85% | ₹26,703 |\n| Difference | +0.50% | **+₹952 a month** |\n\nIf the bank keeps your EMI at ₹25,751 and stretches the loan instead, it runs about **27 months longer** (roughly 267 months instead of 240).\n\n**Fixed deposits.** An FD you already hold keeps its booked rate until maturity. New deposits get the new rate.\n\n**What to check**\n- Is your loan linked to the repo rate (RLLR/EBLR) or to MCLR? MCLR loans move more slowly.\n- When is your next reset date?\n- Has your bank raised the EMI or extended the tenure? You can usually ask for either.\n- Try the EMI calculator and FD calculator on wisecrest.in with your own numbers.\n\n*Information only, not advice.*",
+    "sources": [
+     {
+      "name": "PTI via Siasat: Many banks raise lending rates after RBI's 50 bps hike",
+      "url": "https://www.siasat.com/many-banks-raise-lending-rates-after-rbis-50-bps-hike-3593615/"
+     },
+     {
+      "name": "IANS via Punjab Kesari: 5 public sector banks hike lending rates",
+      "url": "https://english.punjabkesari.com/business/5-public-sector-banks-hike-lending-rates-following-rbi-policy-move"
+     },
+     {
+      "name": "Equitybulls: PNB raises RLLR to 8.85%",
+      "url": "https://www.equitybulls.com/news/380180/punjab-national-bank-raises-rllr-8-85-december"
+     },
+     {
+      "name": "Equitybulls: Indian Bank raises repo-linked benchmark rates",
+      "url": "https://www.equitybulls.com/news/380151/indian-bank-raises-repo-linked-benchmark-rates-50"
+     },
+     {
+      "name": "Angel One: Bank of India and IOB adjust lending rates",
+      "url": "https://www.angelone.in/news/market-updates/bank-of-india-and-indian-overseas-bank-adjust-lending-rates-by-50-bps"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-05-news-forex",
+   "type": "Breaking news",
+   "when": "Sat 5 Dec, ~18:30 IST",
+   "image": "/_q/img/2026-12-05-news-forex.png",
+   "parts": [
+    "India's forex reserves fell $1.51 bn to $699.39 bn in the week to 27 Nov (RBI data), just under $700 bn.\n\nGold did the damage: its value fell $3.33 bn to $91.19 bn. Foreign currency assets actually rose $1.86 bn to $585.04 bn.",
+    "What it means for you: nothing changes in your wallet directly. Reserves are RBI's cushion. It can sell dollars to steady the rupee, which matters for fuel, imported goods and fees abroad.\n\nThis dip came from lower gold prices, not from RBI spending its dollars."
+   ],
+   "note": "RBI Weekly Statistical Supplement released Fri 4 Dec (data to 27 Nov). Sources opened this run: ANI via MENAFN (4 Dec) and ANI via ChiniMandi (5 Dec), Lapaas Voice (4 Dec, 20:36 IST). All agree: total $699.39 bn (−$1.51 bn), FCA ~$585.04 bn (+$1.86 bn), gold $91.19 bn (−$3.33 bn). LEFT OUT (sources disagree or single source): SDR/IMF detail (SDR direction conflicts), change vs end-March (+8.28 vs −5.05), record high $785.71 bn (one source), Governor's import-cover figure (one source). rbi.org.in not opened. Released after the last news run; not covered by the weekly wrap. No community version: Indian Economy & Finance slot used by the bank-rate post. Post after the bank-rate post (lower priority).",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-12-05",
+    "title": "India's forex reserves slip to $699.39 billion as gold value falls",
+    "summary": "India's foreign exchange reserves fell by $1.51 billion to $699.39 billion in the week ended 27 November 2026, RBI data showed. The value of gold reserves dropped $3.33 billion, while foreign currency assets rose $1.86 billion.",
+    "body": "## The numbers\nRBI's weekly data, released on Friday 4 December 2026, show India's foreign exchange reserves at **$699.39 billion** in the week ended 27 November, down **$1.51 billion** from the week before and just below the $700 billion mark.\n\n| Part of reserves | Level | Change in the week |\n| --- | --- | --- |\n| Total reserves | $699.39 bn | −$1.51 bn |\n| Foreign currency assets | $585.04 bn | +$1.86 bn |\n| Gold | $91.19 bn | −$3.33 bn |\n\nReserves were about $13.16 billion higher than a year earlier.\n\n## Why they fell\nThe whole fall came from gold. The value of RBI's gold holdings dropped by $3.33 billion, in line with the recent fall in world gold prices. Foreign currency assets, the biggest part of the reserves, rose during the week.\n\n## What it means for you\nForex reserves are RBI's savings in foreign currency and gold. When the rupee swings sharply, RBI can sell dollars from this pile to calm it. That matters for ordinary people because a weaker rupee makes imports such as petrol and diesel, electronics and fees for studying abroad more expensive.\n\nA small weekly dip like this one, driven by the price of gold rather than by RBI spending its dollars, does not change anything for your money directly.\n\n*Information only, not advice.*",
+    "sources": [
+     {
+      "name": "ANI via MENAFN: India forex reserves dip to USD 699 billion",
+      "url": "https://menafn.com/1112067143/India-Forex-Reserves-Dip-To-USD-699-Billion-Amid-Global-Uncertainty"
+     },
+     {
+      "name": "ANI via ChiniMandi: forex reserves at USD 699.39 billion",
+      "url": "https://www.chinimandi.com/indias-forex-reserves-rise-usd-13-16-billion-year-on-year-to-usd-699-39-billion-rbi/"
+     },
+     {
+      "name": "Lapaas Voice: RBI data, forex reserves decline $1.51 billion",
+      "url": "https://lapaasvoice.com/rbi-data-indias-forex-reserves-decline-1-51-billion-to-699-39-billion"
+     }
+    ]
+   }
   }
  ]
 }
