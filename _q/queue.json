@@ -3,7 +3,7 @@
   {
    "id": "2026-12-03-comm-dicgc",
    "type": "Community post",
-   "when": "Thu 3 Dec, evening",
+   "when": "Mon 7 Dec · evening",
    "image": "/_q/img/2026-12-03-comm-dicgc.png",
    "parts": [
     "Is your FD insured?\n\nBank deposits (savings, current, FD, RD) are insured by DICGC up to ₹5 lakh per depositor, per bank, principal + interest together.\n\nNBFC FDs like Bajaj Finance or Shriram are not covered. Another branch of the same bank doesn't add cover."
@@ -21,7 +21,7 @@
   {
    "id": "2026-12-03-comm-tds-form121",
    "type": "Community post",
-   "when": "Thu 3 Dec, afternoon",
+   "when": "Mon 7 Dec · evening",
    "image": "/_q/img/2026-12-03-comm-tds-form121.png",
    "parts": [
     "FD holders, one change many missed: from 1 April 2026, Form 121 replaces Form 15G and 15H to avoid TDS on FD interest.\n\nTDS starts above ₹50,000 interest a year per bank (₹1 lakh if 60+). For NBFC FDs it's just ₹10,000.\n\nTDS isn't extra tax: it's adjusted in your return."
@@ -39,7 +39,7 @@
   {
    "id": "2026-12-03-comm-gold-jewellery",
    "type": "Community post",
-   "when": "Thu 3 Dec, evening",
+   "when": "Mon 7 Dec · evening",
    "image": "/_q/img/2026-12-03-comm-gold-jewellery.png",
    "parts": [
     "Buying jewellery as an investment? On ₹1 lakh of gold with a 12% making charge, you pay about ₹1,15,360 with 3% GST.\n\nSell later and you usually get only the gold value, so gold must rise ~15% to break even. Gold ETFs have no making charge or GST."
@@ -55,61 +55,18 @@
    ]
   },
   {
-   "id": "2026-12-03-close",
-   "type": "Market close",
-   "when": "Thu 3 Dec, 17:10 IST",
-   "image": "/_q/img/2026-12-03-close.png",
-   "parts": [
-    "Market close | Thu 3 Dec\n\nNifty 50: 25,648.50 ▼0.08%\nSensex: 83,367.37 ▼0.31%\nBank Nifty: 63,275.70 ▼0.80%\n₹/$: 92.97 (▲2 paise, rupee weaker)\n₹/AED: 25.32\n\nGold and silver: IBJA PM rates for today not confirmed yet."
-   ],
-   "community": [
-    {
-     "name": "Stock Market India",
-     "followers": true,
-     "text": "Thursday close: Nifty 50 25,648.50 (−0.08%), Sensex 83,367.37 (−0.31%), Bank Nifty 63,275.70 (−0.80%). Down for a 3rd day.\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
-    }
-   ],
-   "note": "Values only. Nifty/Sensex: IANS (Social News XYZ), PTI (DT Next) and Liquide all agree 25,648.50 −21.50 (−0.08%) / 83,367.37 −263.32 (−0.31%); both tie exactly to Wednesday's closes. Industry Wired (15:30 IST 'Closing Bell') gave 83,024.80 / 25,494.05 – conflicts with all others, ignored. Bank Nifty 63,275.70 −509.85 (−0.80%) from Liquide only; ties exactly to Wednesday's 63,785.55. Rupee: PTI 92.97 provisional, −2 paise vs Wednesday final 92.95 (PTI revised from 92.97). Reuters: 92.96 vs its 92.98. LEFT OUT: gold/silver (ibjarates.com could not be opened this run; the 17:40 rates job may catch PM), €/£ (no FBIL/ECB 3 Dec rate yet), Brent (PTI $93.79 futures vs HDFC Sky $94.36 at 2:34 pm vs Liquide $96.60), India VIX (only HDFC Sky: 15.31 −4.91%), 10-yr yield (no source). No ≥1.5% move, so no extra news post. RBI policy decision is due Friday 10 am.",
-   "web": {
-    "kind": "market",
-    "topic": "market",
-    "date": "2026-12-03",
-    "title": "Market close, 3 Dec: Nifty and Sensex slip for a third day, rupee at 92.97",
-    "summary": "Nifty 50 closed at 25,648.50 (−0.08%) and Sensex at 83,367.37 (−0.31%); Bank Nifty fell 0.80% and the rupee eased 2 paise to 92.97 per dollar.",
-    "body": "## Closing values\nThursday 3 Dec 2026 close compared with Wednesday 2 Dec.\n\n| Market | 3 Dec | Change | % |\n|---|---|---|---|\n| Nifty 50 | 25,648.50 | −21.50 | −0.08% |\n| Sensex | 83,367.37 | −263.32 | −0.31% |\n| Bank Nifty | 63,275.70 | −509.85 | −0.80% |\n| ₹ per US$ | 92.97 | +0.02 | rupee 0.02% weaker |\n| ₹ per UAE dirham | 25.32 | +0.01 | rupee 0.02% weaker |\n\nThe rupee close is PTI's provisional figure (Wednesday's close: 92.95). Reuters put the close at 92.96. The ₹/AED rate is worked out from ₹/$ using the fixed peg of 3.6725 dirhams per dollar.\n\n## Not included today\n- **Gold and silver:** IBJA's 3 Dec PM rates could not be confirmed when this was written.\n- **₹/€ and ₹/£:** no reference rate for 3 Dec was available yet.\n- **Brent crude, India VIX and the 10-year bond yield:** sources gave different or unconfirmed closing figures, so they are left out.\n\nValues only. This is not investment advice.",
-    "sources": [
-     {
-      "name": "IANS: Sensex, Nifty fall for 3rd straight session (via Social News XYZ)",
-      "url": "https://www.socialnews.xyz/2026/12/03/sensex-nifty-fall-for-3rd-straight-session-ahead-of-rbi-policy-outcome"
-     },
-     {
-      "name": "PTI: Rupee falls 2 paise to close at 92.97 (via DT Next)",
-      "url": "https://www.dtnext.in/news/business/rupee-falls-2-paise-to-close-at-9297-against-us-dollar"
-     },
-     {
-      "name": "Liquide: Share market today, 3 Dec 2026 (Bank Nifty)",
-      "url": "https://blog.liquide.life/share-market-today-nifty-slips-22-points-to-25-648-sensex-drops-263-points-as-banking-it-and-metal-stocks-drag-markets/"
-     },
-     {
-      "name": "Reuters: Indian rupee ends choppy day flat (via Business Recorder)",
-      "url": "https://www.brecorder.com/news/40451919/indian-rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome"
-     }
-    ]
-   }
-  },
-  {
    "id": "2026-12-03-samjho",
    "type": "Finance Made Easy #5",
-   "when": "Thu 3 Dec · post around 9:00 pm India time (3:30 pm Irish)",
+   "when": "Mon 7 Dec · 4:00 pm Irish (Finance Made Easy #5, FDs)",
    "image": "/_q/img/2026-12-03-samjho.png",
    "parts": [
     "Finance Made Easy #5 📘\nEvery day, one finance topic: how it works and what it means for you.\n\nToday: You put ₹1 lakh in a fixed deposit (FD). How does the bank work out your interest, and why do you get a bit more than the rate says? 🧵\n\n#FinanceMadeEasy",
     "Think of an FD as renting out your money.\n\nYou hand the bank ₹1 lakh for a fixed time, say 1 year. The bank lends it to others and pays you rent for using it. That rent is your interest.\n\nThe rent rate is locked the day you open the FD and stays the same till the end.",
-    "Who sets the rent? Each bank, on its own.\n\nBut RBI's repo rate (the rate banks pay to borrow from RBI) sets the mood. RBI raised it to 5.50% on 7 Oct. When borrowing gets dearer for banks, they often offer more on deposits too.\n\nRBI's next decision: tomorrow, 4 Dec.",
+    "Who sets the rent? Each bank, on its own.\n\nBut RBI's repo rate (the rate banks pay to borrow from RBI) sets the mood. RBI raised it to 5.50% on 7 Oct. When borrowing gets dearer for banks, they often offer more on deposits too.\n\nOn 4 Dec RBI raised it again, to 6.00%.",
     "Why you get more than the rate says: rent on rent.\n\nBanks work out FD interest every 3 months. In a reinvestment FD, that interest is added to your deposit, so next time you earn interest on it too. This is called compounding.\n\nSo 6.25% a year really works out to 6.40%.",
     "₹1 lakh in an SBI FD, interest left to grow:\n\n1 year at 6.25% → ₹1,06,398\n5 years at 6.05% → ₹1,35,018\nSame 5 years without compounding → ₹1,30,250\n\nSenior citizens get a higher rate: ₹1,41,826 after 5 years at 7.05%.",
     "Break the lease early and you pay a fine.\n\nClose a 2-year SBI FD after 1 year: you get the 1-year rate minus 0.5%, so 5.75%. Interest ₹5,875 instead of ₹6,398.\n\nAlso, prices rose 6.09% in a year (Oct CPI). So ₹1,06,398 next year buys about what ₹1,00,290 buys now.",
-    "Things to check:\n• Your FD's rate is locked, so tomorrow's RBI decision won't change an FD you already have\n• TDS is cut if interest crosses ₹50,000 a year per bank (₹1 lakh if 60+)\n• Bank FDs are insured up to ₹5 lakh per bank (DICGC)\n\nFull guide: wisecrest.in/#learn"
+    "Things to check:\n• Your FD's rate is locked, so RBI's 4 Dec hike won't change an FD you already have\n• TDS is cut if interest crosses ₹50,000 a year per bank (₹1 lakh if 60+)\n• Bank FDs are insured up to ₹5 lakh per bank (DICGC)\n\nFull guide: wisecrest.in/#learn"
    ],
    "note": "Topic: Fixed deposits, how FD interest really works (next plan item that wasn't covered; inflation was done in #2). Linked to RBI's decision tomorrow (MPC 2–4 Dec). Opened this run: SBI retail FD table (sbi.bank.in, latest revision w.e.f. 15 Dec 2025: 1 yr 6.25%/6.75% senior, 2–3 yr 6.40%, 5–10 yr 6.05%/7.05% senior incl. We-care); Business Today 28 Aug 2026 says SBI retail rates unchanged; I couldn't find a newer SBI retail revision, so please check the SBI page before posting. SBI Reinvestment Plan: compounded quarterly; SBI premature penalty 0.5% up to ₹5 lakh / 1% above, on the rate for the period actually run or the contracted rate, whichever is lower. Repo 5.25%→5.50% on 7 Oct 2026 (Business Standard; CorpLawUpdates). CPI Oct 2026 6.09% (MoSPI PDF). DICGC ₹5 lakh principal + interest per bank (DICGC FAQ). TDS ₹50,000 / ₹1 lakh seniors (Ujjivan SFB bank blog, Oct 2026). All numbers computed in Python: 1L×(1+6.25/400)^4=1,06,398.02; 5y at 6.05%=1,35,017.63; simple 5y=1,30,250; 5y senior 7.05%=1,41,825.84; effective 6.398%; break at 5.75% for 1y=1,05,875.18 (₹523 less); 1,06,398/1.0609=1,00,290.",
    "community": [
@@ -121,7 +78,7 @@
     {
      "name": "Indian Economy & Finance",
      "followers": false,
-     "text": "RBI decides on rates tomorrow. Finance Made Easy #5: how FD interest works, from repo rate to compounding 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+     "text": "RBI just raised rates. Finance Made Easy #5: how FD interest works, from repo rate to compounding 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
    ],
    "web": {
@@ -182,7 +139,7 @@
   {
    "id": "2026-12-03-news-goldloan",
    "type": "Breaking news",
-   "when": "Thu 3 Dec, 21:15 IST",
+   "when": "Mon 7 Dec · 2:00 pm Irish",
    "image": "/_q/img/2026-12-03-news-goldloan.png",
    "parts": [
     "🪙 Gold loan borrowers, take note: gold has fallen about 18% (in dollar terms) since September, pushing some gold loans above RBI's limits. Lenders have asked RBI for six months of relief so pledged jewellery isn't auctioned, Reuters reports.",
@@ -208,10 +165,10 @@
   {
    "id": "2026-12-03-news-sfb",
    "type": "Breaking news",
-   "when": "Thu 3 Dec, 21:30 IST",
+   "when": "Mon 7 Dec · 4:15 pm Irish",
    "image": "/_q/img/2026-12-03-news-sfb.png",
    "parts": [
-    "🏦 RBI has made it harder for small finance banks (AU, Ujjivan, Equitas and others) to become full \"universal\" banks. From today they need average assets of ₹50,000 crore over the last 4 quarters, on top of ₹1,000 crore net worth. Most SFBs don't qualify yet.",
+    "🏦 RBI has made it harder for small finance banks (AU, Ujjivan, Equitas and others) to become full \"universal\" banks. Since 3 Dec they need average assets of ₹50,000 crore over the last 4 quarters, on top of ₹1,000 crore net worth. Most SFBs don't qualify yet.",
     "What it means for you: nothing changes for your FD or account. A small finance bank is still a bank, so DICGC insurance covers up to ₹5 lakh per depositor in each one. Many SFBs pay higher FD rates than big banks, and that stays the same."
    ],
    "note": "RBI (Universal Banks – Licensing) Amendment Guidelines, 2026, RBI/DOR/2026-27/321, 3 Dec 2026, immediate effect; Business Standard, IANS/Punjab Kesari. Pradeep sent the ET story. Community version is for TOMORROW (Indian Investment Community, followers OFF).",
@@ -234,7 +191,7 @@
   {
    "id": "2026-12-04-news-rbi",
    "type": "Breaking news",
-   "when": "Fri 4 Dec, ~10:45 IST",
+   "when": "Mon 7 Dec · 12:30 pm Irish",
    "image": "/_q/img/2026-12-04-news-rbi.png",
    "parts": [
     "🏦 RBI raises the repo rate by 0.50% to 6.00% (from 5.50%), its second hike in a row. The stance stays \"calibrated tightening\".\n\nSDF now 5.75%, MSF and Bank Rate 6.25%. RBI now projects 2026-27 GDP growth at 7.5%.",
@@ -279,7 +236,7 @@
   {
    "id": "2026-12-04-comm-prepay",
    "type": "Community post",
-   "when": "Fri 4 Dec, after the RBI post",
+   "when": "Mon 7 Dec · 4:30 pm Irish",
    "image": "/_q/img/2026-12-04-comm-prepay.png",
    "parts": [
     "Rates going up? On a ₹30 lakh, 20-year home loan at 8.5%, a one-time ₹1 lakh prepayment early on (same EMI) ends the loan about 20 months sooner and saves roughly ₹4 lakh of interest.\n\nBanks can't charge a prepayment fee on floating-rate home loans for individuals."
@@ -297,7 +254,7 @@
   {
    "id": "2026-12-04-news-goldloan-rbi",
    "type": "Breaking news",
-   "when": "Fri 4 Dec, ~18:30 IST",
+   "when": "Mon 7 Dec · 2:15 pm Irish (right after the gold loan post)",
    "image": "/_q/img/2026-12-04-news-goldloan-rbi.png",
    "parts": [
     "🪙 Gold loans: RBI says there is \"no risk or concern\" at the system level, even after the fall in gold prices.\n\nBanks hold about 75–80% of all gold loans, and Governor Malhotra said their LTV levels and loan quality are comfortable (data to end-November).",
@@ -331,10 +288,10 @@
   {
    "id": "2026-12-05-post-emi",
    "type": "Post",
-   "when": "Sat 5 Dec, morning",
+   "when": "Mon 7 Dec · 1:45 pm Irish",
    "image": "/_q/img/2026-12-05-post-emi.png",
    "parts": [
-    "RBI took repo to 6.00% yesterday (+0.50%). If your home loan rate rises by the full 0.50% (8.5% → 9.0%, 20 years):\n\n₹20 lakh: +₹638 a month\n₹30 lakh: +₹957\n₹50 lakh: +₹1,595\n\nIf the bank keeps your EMI the same instead, the loan runs about 27 months longer."
+    "RBI took repo to 6.00% on 4 Dec (+0.50%). If your home loan rate rises by the full 0.50% (8.5% → 9.0%, 20 years):\n\n₹20 lakh: +₹638 a month\n₹30 lakh: +₹957\n₹50 lakh: +₹1,595\n\nIf the bank keeps your EMI the same instead, the loan runs about 27 months longer."
    ],
    "showOnWeb": false,
    "note": "👥 Community: Indian Economy & Finance (Share with followers ON, so this is also your X post). EMI maths at 8.50% → 9.00%, 240 months: 17,356→17,994; 26,035→26,992; 43,391→44,986. Tenure if EMI kept: 267.2 months (+27). Repo 6.00% from yesterday's confirmed RBI post.",
@@ -342,14 +299,14 @@
     {
      "name": "Indian Economy & Finance",
      "followers": true,
-     "text": "RBI took repo to 6.00% yesterday. Here's what a full 0.50% rise means for your home loan EMI 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
+     "text": "RBI took repo to 6.00% on 4 Dec. Here's what a full 0.50% rise means for your home loan EMI 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
    ]
   },
   {
    "id": "2026-12-05-post-reset",
    "type": "Post",
-   "when": "Sat 5 Dec, afternoon",
+   "when": "Mon 7 Dec · 2:30 pm Irish",
    "image": "/_q/img/2026-12-05-post-reset.png",
    "parts": [
     "When does RBI's hike reach your EMI?\n\nRepo-linked (EBLR/RLLR): reset at least every 3 months.\nMCLR: on the reset date in your agreement, often every 6 or 12 months.\nFixed rate: no change for the fixed period.\n\nYour loan statement shows the type and reset date."
@@ -367,7 +324,7 @@
   {
    "id": "2026-12-05-post-emi-vs-tenure",
    "type": "Post",
-   "when": "Sat 5 Dec, evening",
+   "when": "Mon 7 Dec · 3:30 pm Irish",
    "image": "/_q/img/2026-12-05-post-emi-vs-tenure.png",
    "parts": [
     "Pay more EMI or pay longer? After a rate hike, banks often keep the EMI and stretch the loan unless you ask.\n\n₹30 lakh, 20 years, 8.5% → 9.0%:\nEMI +₹957 → total paid ₹64.8 lakh\nSame EMI, +27 months → total ₹69.6 lakh\n\nThat's about ₹4.8 lakh more."
@@ -385,7 +342,7 @@
   {
    "id": "2026-12-05-post-reckoner",
    "type": "Post",
-   "when": "Sat 5 Dec, any time",
+   "when": "Mon 7 Dec · 1:30 pm Irish (best one – pin it)",
    "image": "/_q/img/2026-12-05-post-reckoner-v2.png",
    "parts": [
     "Save this 📌 What a 0.5% home loan rate rise (7.6% → 8.1%) costs per ₹10 lakh of loan left:\n\n5 yrs left: +₹239 EMI, or +1 month\n10 yrs: +₹263, or +4 months\n15 yrs: +₹287, or +11 months\n20 yrs: +₹310, or +25 months\n25 yrs: +₹329, or +51 months\n30 yrs: +₹347, or +104 months",
@@ -403,62 +360,14 @@
    ]
   },
   {
-   "id": "2026-12-05-weekly",
-   "type": "Weekly wrap",
-   "when": "Sat 5 Dec, 9:00",
-   "image": "/_q/img/2026-12-05-weekly.png",
-   "parts": [
-    "Week in markets | 30 Nov–4 Dec\n\nNifty 50: 25,698.90 ▲0.36%\nSensex: 83,796.94 ▲0.55%\n₹/$: 93.00 (▲2 paise, rupee weaker)\n₹/AED: 25.32\n\nFriday close vs previous Friday. Gold, silver, Brent, €, £, Bank Nifty and VIX left out: closing values not confirmed."
-   ],
-   "note": "Values only. Nifty 25,698.90 (+50.40, +0.20% on Fri) and Sensex 83,796.94 (+429.57, +0.52%): The Week and NationPress agree; both tie exactly to Thursday's 25,648.50 / 83,367.37. 27 Nov: Nifty 25,607.20, Sensex 83,339.26 – Upstox, Kotak Neo and PTI (HDFC Sky) agree. Week: +0.36% / +0.55% (The Week rounds to 0.4/0.6). Rupee: PTI 93.00 (4 Dec) vs PTI 92.98 (27 Nov); Reuters 92.97 vs its 92.96 Thu, 'nearly flat on the week'. RBI: repo +50 bps to 6% (Reuters via Business Recorder, PTI via HDFC Sky, NationPress). LEFT OUT: IBJA gold/silver – Dainik Jagran says 4 Dec ₹1,25,747 / ₹1,51,276 vs 27 Nov ₹1,26,299 / ₹1,54,300 (gold −₹552, silver −₹3,024), but an Open Press report quoted a 4 Dec 'evening' IBJA gold of ₹1,27,695 and no session was stated; ibjarates.com could not be opened. Add gold/silver if you can confirm on ibjarates.com. Bank Nifty: 4 Dec close not found (only intraday / +1.33%). VIX: 4 Dec 15.01 (HDFC Sky only) but 27 Nov conflicting (16.66 Upstox vs 16.545 Liquide). Brent: 27 Nov $95.40 (Liquide) but no 4 Dec settle opened (reports ~$91). €/£: ECB page values only via extraction summary (EUR/INR 100.4270 vs 101.9040), not verified verbatim – left out. No 10-yr yield source.",
-   "web": {
-    "kind": "weekly",
-    "topic": "market",
-    "date": "2026-12-05",
-    "title": "Week in markets, 30 Nov–4 Dec: Sensex and Nifty edge up as RBI raises repo rate to 6%",
-    "summary": "Nifty 50 closed the week at 25,698.90 (+0.36%) and Sensex at 83,796.94 (+0.55%) after Friday's bank-led rise; the rupee ended at 93.00 per dollar, 2 paise weaker than a week earlier.",
-    "body": "## Closing values\nFriday 4 Dec 2026 close compared with Friday 27 Nov 2026 close.\n\n| Market | 4 Dec | 27 Nov | Change | % |\n|---|---|---|---|---|\n| Nifty 50 | 25,698.90 | 25,607.20 | +91.70 | +0.36% |\n| Sensex | 83,796.94 | 83,339.26 | +457.68 | +0.55% |\n| ₹ per US$ | 93.00 | 92.98 | +0.02 | rupee 0.02% weaker |\n| ₹ per UAE dirham | 25.32 | 25.32 | +0.01 | rupee 0.02% weaker |\n\nRupee closes are PTI's provisional figures. Reuters put Friday's close at 92.97 and called the rupee nearly flat for the week. The ₹/AED rate is worked out from ₹/$ using the fixed peg of 3.6725 dirhams per dollar.\n\n## What stood out\n- **RBI raised the repo rate by 0.50 percentage point to 6% on Friday 4 Dec.** Many in the market had expected a smaller 0.25-point rise. Floating-rate home and car loan EMIs are linked to this rate, so check how your bank passes it on. Try the EMI calculator to see what a higher rate does to your loan.\n- **Stocks ended a three-day slide on Friday.** Sensex rose 429.57 points (0.52%) and Nifty 50 gained 50.40 points (0.20%) on the day, with bank shares in front: the Nifty Bank index added 1.33%. For the week, both indices finished a little higher.\n- **The rupee hardly moved over the week**, ending at 93.00 per dollar against 92.98 a week earlier, even as the US dollar climbed to a 21-month high against other major currencies on Friday.\n\n## Coming up\n- RBI did not say how many more rate rises may follow; it said the size and length of the hiking cycle are not known yet. Watch for banks announcing new loan and FD rates in the coming days.\n- Our Monday \"This week\" post will list the key dates for 7–13 Dec.\n\n## Not included this week\n- **Gold and silver (IBJA):** reports gave different 4 Dec IBJA figures and none named the session, so they are left out.\n- **Bank Nifty, India VIX, Brent crude:** a confirmed closing value for one of the two Fridays was not available.\n- **₹/€, ₹/£ and the 10-year bond yield:** no reference rate or closing figure could be confirmed.\n\nValues only. This is not investment advice.",
-    "sources": [
-     {
-      "name": "The Week: Why Sensex, Nifty shrugged off the MPC rate hike",
-      "url": "https://www.theweek.in/news/biz-tech/2026/12/04/why-sensex-nifty-shrugged-off-the-mpc-rate-hike-to-snap-a-three-day-slide.html"
-     },
-     {
-      "name": "NationPress: Sensex rises 430 points as RBI's 50 bps hike lifts bank stocks",
-      "url": "https://www.nationpress.com/business/sensex-gains-430-as-rbi-hike-lifts-banks"
-     },
-     {
-      "name": "Upstox: Market wrap, 27 Nov",
-      "url": "https://upstox.com/news/market-news/stocks/market-wrap-nov-27-sensex-tanks-989-pts-nifty-50-ends-at-25-607-as-it-stock-drag-shriram-finance-top-loser/article-204099/"
-     },
-     {
-      "name": "Kotak Neo: Closing Bell, 27 November 2026",
-      "url": "https://www.kotakneo.com/news/market-news/sensex-and-nifty-fall-amid-domestic-and-global-headwinds"
-     },
-     {
-      "name": "PTI: Rupee settles at 92.98 (via HDFC Sky), 27 Nov",
-      "url": "https://hdfcsky.com/news/rupee-nosedives-60-paise-to-settle-at-92-98-against-us-dollar"
-     },
-     {
-      "name": "PTI: Rupee slips 3 paise to 93.00 (via HDFC Sky), 4 Dec",
-      "url": "https://hdfcsky.com/news/rupee-slips-3-paise-to-93-00-as-rbis-50-bps-hike-fails-to-offset-dollars-21-month-high"
-     },
-     {
-      "name": "Reuters: Outsized RBI rate hike helps rupee hold ground (via Business Recorder)",
-      "url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
-     }
-    ]
-   }
-  },
-  {
    "id": "2026-12-05-news-bankrates",
    "type": "Breaking news",
-   "when": "Sat 5 Dec, ~17:30 IST",
+   "when": "Mon 7 Dec · 12:45 pm Irish",
    "image": "/_q/img/2026-12-05-news-bankrates.png",
    "parts": [
-    "🏦 Five public sector banks have passed on RBI's 0.50% repo hike. Their repo-linked lending rates, mostly from today (5 Dec):\n\nBank of Baroda: 8.15% → 8.65%\nPNB: 8.35% → 8.85%\nBank of India: 8.35% → 8.85%\nIndian Overseas Bank: 8.35% → 8.85%\nIndian Bank: 8.20% → 8.70%",
+    "🏦 Five public sector banks have passed on RBI's 0.50% repo hike. Their repo-linked lending rates, mostly from 5 Dec:\n\nBank of Baroda: 8.15% → 8.65%\nPNB: 8.35% → 8.85%\nBank of India: 8.35% → 8.85%\nIndian Overseas Bank: 8.35% → 8.85%\nIndian Bank: 8.20% → 8.70%",
     "What it means for you: if your home loan is linked to one of these, your rate rises at its next reset.\n\n₹30 lakh, 20 years: 8.35% → 8.85% takes the EMI from ₹25,751 to ₹26,703 (+₹952 a month). Keep the old EMI and the loan runs about 27 months longer.",
-    "Savers: Bank of Maharashtra raised FD rates by up to 1.25% from today. Its 3–5 year FD goes from 5.00% to 6.25%.\n\nWorth checking: which benchmark your loan uses, its reset date, and whether your bank raised the EMI or quietly extended the tenure."
+    "Savers: Bank of Maharashtra raised FD rates by up to 1.25% from 5 Dec. Its 3–5 year FD goes from 5.00% to 6.25%.\n\nWorth checking: which benchmark your loan uses, its reset date, and whether your bank raised the EMI or quietly extended the tenure."
    ],
    "note": "Sources opened this run: PTI via Siasat (4 Dec, 20:48 IST: BoB 8.15→8.65, Indian Bank 8.20→8.70 'regulatory filing', IOB 8.35→8.85, BoI 8.35→8.85 'immediate effect', BoM FD 'in a statement'); IANS via Punjab Kesari (5 Dec, adds PNB 8.85 from 8.35); Equitybulls (PNB RLLR 8.35→8.85 from 5 Dec; Indian Bank filing text); Angel One (BoI/IOB filings, BoI effective 4 Dec); Sarkaritel (BoB filing); Inshorts/PTI. Every lending rate confirmed by 2+ outlets. BoM FD numbers are PTI only (BoM statement) - Inshorts confirms 'up to 125 bps'. LEFT OUT: BoM 400-day scheme and senior rates (one source), PNB BSP detail (doesn't reconcile). No private bank (SBI/HDFC/ICICI) changes found. EMI maths (Python): 30,00,000/240m at 8.35% = 25,750.59; at 8.85% = 26,703.05; diff 952.46; same EMI at 8.85% → 266.8 months. Example assumes loan rate = RLLR (most borrowers pay a spread on top). Community: Indian Economy & Finance (its 2nd and last slot today); Indian Investment Community already has 2 today.",
    "community": [
@@ -500,42 +409,9 @@
    }
   },
   {
-   "id": "2026-12-05-news-forex",
-   "type": "Breaking news",
-   "when": "Sat 5 Dec, ~18:30 IST",
-   "image": "/_q/img/2026-12-05-news-forex.png",
-   "parts": [
-    "India's forex reserves fell $1.51 bn to $699.39 bn in the week to 27 Nov (RBI data), just under $700 bn.\n\nGold did the damage: its value fell $3.33 bn to $91.19 bn. Foreign currency assets actually rose $1.86 bn to $585.04 bn.",
-    "What it means for you: nothing changes in your wallet directly. Reserves are RBI's cushion. It can sell dollars to steady the rupee, which matters for fuel, imported goods and fees abroad.\n\nThis dip came from lower gold prices, not from RBI spending its dollars."
-   ],
-   "note": "RBI Weekly Statistical Supplement released Fri 4 Dec (data to 27 Nov). Sources opened this run: ANI via MENAFN (4 Dec) and ANI via ChiniMandi (5 Dec), Lapaas Voice (4 Dec, 20:36 IST). All agree: total $699.39 bn (−$1.51 bn), FCA ~$585.04 bn (+$1.86 bn), gold $91.19 bn (−$3.33 bn). LEFT OUT (sources disagree or single source): SDR/IMF detail (SDR direction conflicts), change vs end-March (+8.28 vs −5.05), record high $785.71 bn (one source), Governor's import-cover figure (one source). rbi.org.in not opened. Released after the last news run; not covered by the weekly wrap. No community version: Indian Economy & Finance slot used by the bank-rate post. Post after the bank-rate post (lower priority).",
-   "web": {
-    "kind": "news",
-    "topic": "market",
-    "date": "2026-12-05",
-    "title": "India's forex reserves slip to $699.39 billion as gold value falls",
-    "summary": "India's foreign exchange reserves fell by $1.51 billion to $699.39 billion in the week ended 27 November 2026, RBI data showed. The value of gold reserves dropped $3.33 billion, while foreign currency assets rose $1.86 billion.",
-    "body": "## The numbers\nRBI's weekly data, released on Friday 4 December 2026, show India's foreign exchange reserves at **$699.39 billion** in the week ended 27 November, down **$1.51 billion** from the week before and just below the $700 billion mark.\n\n| Part of reserves | Level | Change in the week |\n| --- | --- | --- |\n| Total reserves | $699.39 bn | −$1.51 bn |\n| Foreign currency assets | $585.04 bn | +$1.86 bn |\n| Gold | $91.19 bn | −$3.33 bn |\n\nReserves were about $13.16 billion higher than a year earlier.\n\n## Why they fell\nThe whole fall came from gold. The value of RBI's gold holdings dropped by $3.33 billion, in line with the recent fall in world gold prices. Foreign currency assets, the biggest part of the reserves, rose during the week.\n\n## What it means for you\nForex reserves are RBI's savings in foreign currency and gold. When the rupee swings sharply, RBI can sell dollars from this pile to calm it. That matters for ordinary people because a weaker rupee makes imports such as petrol and diesel, electronics and fees for studying abroad more expensive.\n\nA small weekly dip like this one, driven by the price of gold rather than by RBI spending its dollars, does not change anything for your money directly.\n\n*Information only, not advice.*",
-    "sources": [
-     {
-      "name": "ANI via MENAFN: India forex reserves dip to USD 699 billion",
-      "url": "https://menafn.com/1112067143/India-Forex-Reserves-Dip-To-USD-699-Billion-Amid-Global-Uncertainty"
-     },
-     {
-      "name": "ANI via ChiniMandi: forex reserves at USD 699.39 billion",
-      "url": "https://www.chinimandi.com/indias-forex-reserves-rise-usd-13-16-billion-year-on-year-to-usd-699-39-billion-rbi/"
-     },
-     {
-      "name": "Lapaas Voice: RBI data, forex reserves decline $1.51 billion",
-      "url": "https://lapaasvoice.com/rbi-data-indias-forex-reserves-decline-1-51-billion-to-699-39-billion"
-     }
-    ]
-   }
-  },
-  {
    "id": "2026-12-05-samjho",
    "type": "Finance Made Easy #6",
-   "when": "Sat 5 Dec · post around 9:00 pm India time (3:30 pm Irish); community shares after midnight IST (6 Dec)",
+   "when": "Mon 7 Dec · 3:00 pm Irish (Finance Made Easy #6, KYC)",
    "image": "/_q/img/2026-12-05-samjho.png",
    "parts": [
     "Finance Made Easy #6 📘\nEvery day, one finance topic: how it works and what it means for you.\n\nToday: Why does every bank, insurer and fund ask for your KYC papers again, and what is the 14-digit CKYC number that could end that? 🧵\n\n#FinanceMadeEasy",
@@ -613,7 +489,7 @@
   {
    "id": "2026-12-07-morning",
    "type": "Morning news",
-   "when": "Mon 7 Dec, 7:00",
+   "when": "Mon 7 Dec · now (morning)",
    "image": "/_q/img/2026-12-07-morning.png",
    "parts": [
     "📈 New closing hours on NSE from today (7 Dec):\n\nNormal trading: 9:15 am–3:30 pm (no change)\nClosing auction: 3:30–3:40 pm (was till 3:50)\nStock F&O and non-expiry index F&O: till 3:45 pm\nIndex F&O on its expiry day: stops at 3:30 pm",
@@ -650,7 +526,7 @@
   {
    "id": "2026-12-07-calendar",
    "type": "This week",
-   "when": "Mon 7 Dec, 7:00",
+   "when": "Mon 7 Dec · now (morning)",
    "image": "/_q/img/2026-12-07-calendar.png",
    "parts": [
     "🗓️ This week (7–13 Dec)\n\nMon 7: NSE's new 10-minute closing auction starts\nWed 9: US Fed rate decision (about 12:30 am Thu, India time)\nThu 10: US inflation for November, 7 pm IST\nSat 12: India's retail inflation (CPI) for November\n\nNo market holiday this week.",
