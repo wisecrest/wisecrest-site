@@ -303,6 +303,18 @@ async function pendingCount(env, url) {
   return (await loadQueue(env, url)).filter((p) => (p.status || "pending") === "pending").length;
 }
 
+// ---------- helper link ----------
+// A helper can see the posts and mark them done (X / community / WhatsApp) with a secret key in the link,
+// without the owner's passkey. Only the SHA-256 of the key is stored here. Helpers cannot edit text,
+// change website settings, approve rates, or reach any other admin function.
+const HELPER_KEY_HASH = "13caea3c1eb43917e2d08408d760fcfa6ea7d29d88fec99807e5262a544b528a";
+async function isHelper(request) {
+  const k = request.headers.get("x-helper-key") || "";
+  if (k.length < 20) return false;
+  const d = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(k)));
+  return [...d].map((b) => b.toString(16).padStart(2, "0")).join("") === HELPER_KEY_HASH;
+}
+
 // ---------- router ----------
 export async function onRequest({ request, env, params }) {
   if (!env.ADMIN) return json({ error: "Admin storage (KV binding ADMIN) is not set up yet." }, 500);
@@ -428,8 +440,30 @@ export async function onRequest({ request, env, params }) {
       return json({ ok: true }, 200, { "set-cookie": cookie("x", 0) });
     }
 
-    // --- everything below needs a logged-in session ---
-    if (!(await checkSession(request, env))) return json({ error: "Please log in." }, 401);
+    // --- helper link: see posts + mark done only ---
+    if (!(await checkSession(request, env)) ) {
+      if (!(await isHelper(request))) return json({ error: "Please log in." }, 401);
+      if (path === "posts" && method === "GET") {
+        return json({ helper: true, posts: (await loadQueue(env, url)).filter((p) => !p.rates) });
+      }
+      if (path === "posts/update" && method === "POST") {
+        const id = String(body.id || "");
+        const item = (await loadQueue(env, url)).find((p) => p.id === id);
+        if (!item || item.rates) return json({ error: "not allowed" }, 403);
+        const state = JSON.parse((await env.ADMIN.get("post-state")) || "{}");
+        const cur = state[id] || {};
+        if (["pending", "posted", "skipped"].includes(body.status)) { cur.status = body.status; cur.statusAt = new Date().toISOString(); cur.by = "helper"; }
+        if (body.done && typeof body.done === "object") {
+          cur.done = cur.done || {};
+          for (const [k, v] of Object.entries(body.done)) if (/^(wa|c|c[0-4])$/.test(k) && ["pending", "posted", "skipped"].includes(v)) cur.done[k] = v;
+        }
+        state[id] = cur;
+        await env.ADMIN.put("post-state", JSON.stringify(state));
+        const onWebsite = body.status !== undefined ? await syncWebsite(env, url, id) : undefined;
+        return json({ ok: true, onWebsite });
+      }
+      return json({ error: "Helper link can only view posts and mark them done." }, 403);
+    }
 
     if (path === "posts" && method === "GET") {
       return json({ posts: await loadQueue(env, url) });

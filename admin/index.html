@@ -42,6 +42,8 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
 .tabs button{width:auto;padding:8px 14px;border-radius:999px;background:var(--card);color:var(--mute);border:1px solid var(--line);font-size:14px;white-space:nowrap}
 .tabs button.on{color:#1a1200;background:var(--gold);border-color:var(--gold)}
 .ptabs button{font-size:15px;font-weight:700;flex:1}
+body.helper .sw, body.helper #notifBox{display:none!important}
+body.helper .post textarea{pointer-events:auto}
 .ptabs button.on{background:#fff;color:#111;border-color:#fff}
 .ptabs button i{font-style:normal;display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:9px;background:#e11d48;color:#fff;font-size:12px}
 .post{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:16px}
@@ -164,8 +166,12 @@ function show(id) {
   $("logoutBtn").style.display = id === "dash" ? "" : "none";
 }
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("on"), 2200); }
+// Helper link: wisecrest.in/admin/#k=<key> opens a view-and-mark-done screen without the passkey.
+let HELPER = "";
+try { const hm = location.hash.match(/(?:^#|&)k=([^&]+)/); if (hm) { HELPER = decodeURIComponent(hm[1]); localStorage.setItem("bbHelper", HELPER); history.replaceState(null, "", location.pathname); } else HELPER = localStorage.getItem("bbHelper") || ""; } catch (e) {}
 async function api(path, body) {
-  const r = await fetch(API + path, body ? { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), credentials: "same-origin" } : { credentials: "same-origin" });
+  const h = HELPER ? { "x-helper-key": HELPER } : {};
+  const r = await fetch(API + path, body ? { method: "POST", headers: { "content-type": "application/json", ...h }, body: JSON.stringify(body), credentials: "same-origin" } : { headers: h, credentials: "same-origin" });
   const d = await r.json().catch(() => ({}));
   if (!r.ok) { const e = new Error(d.error || "Something went wrong"); e.status = r.status; throw e; }
   return d;
@@ -284,7 +290,10 @@ async function openDash() {
   notifState().catch(() => {});
   try { if (navigator.clearAppBadge) navigator.clearAppBadge(); } catch (e) {}
   try { POSTS = (await api("posts")).posts || []; render(); }
-  catch (e) { if (e.status === 401) show("login"); else $("list").innerHTML = `<div class="empty">${esc(nice(e))}</div>`; }
+  catch (e) {
+    if (e.status === 401 && HELPER) { try { localStorage.removeItem("bbHelper"); } catch (x) {} HELPER = ""; $("list").innerHTML = `<div class="empty">This helper link is no longer valid. Ask Pradeep for a new one.</div>`; }
+    else if (e.status === 401) show("login"); else $("list").innerHTML = `<div class="empty">${esc(nice(e))}</div>`;
+  }
 }
 function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 // X counts every link as 23 characters and most emoji as 2
@@ -582,6 +591,11 @@ $("logoutBtn").onclick = async () => { await api("logout", {}).catch(() => {}); 
   try {
     const s = await api("status");
     if (s.loggedIn) return openDash();
+    if (HELPER) {
+      document.body.classList.add("helper");
+      $("sub").textContent = "Helper view · mark posts as done";
+      return openDash();
+    }
     if (!s.registered) return show(SETUP ? "setup" : "login");
     show("login");
   } catch (e) {
