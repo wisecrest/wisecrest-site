@@ -381,7 +381,8 @@ function render() {
   }).join("");
   const list = POSTS.filter((p) => relevant(p, PLAT) && (FILTER === "all" || pStatus(p, PLAT) === FILTER))
     // Newest first. (Before, cards were sorted by the "when" text, i.e. alphabetically by weekday, which mixed up the days.)
-    .sort((a, b) => String(b.id).localeCompare(String(a.id)));
+    // Posts with a planned "order" (catch-up days) come first in that order; everything else newest first.
+    .sort((a, b) => (a.order != null || b.order != null) ? ((a.order ?? 1e9) - (b.order ?? 1e9)) || String(b.id).localeCompare(String(a.id)) : String(b.id).localeCompare(String(a.id)));
   const head = howTo(PLAT);
   if (!list.length) { $("list").innerHTML = head + `<div class="empty">${FILTER === "pending" ? "Nothing waiting here." : "Nothing here yet."}</div>`; return; }
   $("list").innerHTML = head + list.map((p) => PLAT.startsWith("c:") ? commCard(p, PLAT.slice(2)) : PLAT === "wa" ? waCard(p) : xCard(p)).join("");

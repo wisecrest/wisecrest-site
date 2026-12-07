@@ -3,7 +3,7 @@
   {
    "id": "2026-12-03-comm-dicgc",
    "type": "Community post",
-   "when": "Mon 7 Dec · evening",
+   "when": "Tue 8 Dec · evening",
    "image": "/_q/img/2026-12-03-comm-dicgc.png",
    "parts": [
     "Is your FD insured?\n\nBank deposits (savings, current, FD, RD) are insured by DICGC up to ₹5 lakh per depositor, per bank, principal + interest together.\n\nNBFC FDs like Bajaj Finance or Shriram are not covered. Another branch of the same bank doesn't add cover."
@@ -16,12 +16,14 @@
      "followers": true,
      "text": "Is your FD actually insured? Bank FDs: up to ₹5 lakh per bank, interest included. NBFC FDs: not at all 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
-   ]
+   ],
+   "order": 13,
+   "day": "Tue 8 Dec"
   },
   {
    "id": "2026-12-03-comm-tds-form121",
    "type": "Community post",
-   "when": "Mon 7 Dec · evening",
+   "when": "Wed 9 Dec · afternoon",
    "image": "/_q/img/2026-12-03-comm-tds-form121.png",
    "parts": [
     "FD holders, one change many missed: from 1 April 2026, Form 121 replaces Form 15G and 15H to avoid TDS on FD interest.\n\nTDS starts above ₹50,000 interest a year per bank (₹1 lakh if 60+). For NBFC FDs it's just ₹10,000.\n\nTDS isn't extra tax: it's adjusted in your return."
@@ -34,12 +36,14 @@
      "followers": true,
      "text": "FD holders, one change many people missed: from 1 April 2026, Form 121 replaces Form 15G and 15H for avoiding TDS on FD interest.\n\nTDS limits per bank a year: ₹50,000 interest (₹1 lakh if 60+). For NBFC FDs it's only ₹10,000."
     }
-   ]
+   ],
+   "order": 15,
+   "day": "Wed 9 Dec"
   },
   {
    "id": "2026-12-03-comm-gold-jewellery",
    "type": "Community post",
-   "when": "Mon 7 Dec · evening",
+   "when": "Wed 9 Dec · evening",
    "image": "/_q/img/2026-12-03-comm-gold-jewellery.png",
    "parts": [
     "Buying jewellery as an investment? On ₹1 lakh of gold with a 12% making charge, you pay about ₹1,15,360 with 3% GST.\n\nSell later and you usually get only the gold value, so gold must rise ~15% to break even. Gold ETFs have no making charge or GST."
@@ -52,12 +56,14 @@
      "followers": true,
      "text": "Buying gold jewellery as an investment? On ₹1 lakh of gold with a 12% making charge, you pay about ₹1,15,360 with 3% GST.\n\nWhen you sell, you usually get only the gold value, so gold must rise ~15% just to get your money back. Gold ETFs have no making charge or GST."
     }
-   ]
+   ],
+   "order": 16,
+   "day": "Wed 9 Dec"
   },
   {
    "id": "2026-12-03-samjho",
    "type": "Finance Made Easy #5",
-   "when": "Mon 7 Dec · 4:00 pm Irish (Finance Made Easy #5, FDs)",
+   "when": "Wed 9 Dec · morning (Finance Made Easy #5, FDs)",
    "image": "/_q/img/2026-12-03-samjho.png",
    "parts": [
     "Finance Made Easy #5 📘\nEvery day, one finance topic: how it works and what it means for you.\n\nToday: You put ₹1 lakh in a fixed deposit (FD). How does the bank work out your interest, and why do you get a bit more than the rate says? 🧵\n\n#FinanceMadeEasy",
@@ -134,7 +140,9 @@
       "url": "https://www.ujjivansfb.bank.in/banking-blogs/personal-finance/section-194a-tds-fd-rd-interest"
      }
     ]
-   }
+   },
+   "order": 14,
+   "day": "Wed 9 Dec"
   },
   {
    "id": "2026-12-03-news-goldloan",
@@ -160,7 +168,9 @@
     "title": "Gold price fall: lenders ask RBI for six months' relief before auctioning pledged gold",
     "summary": "Gold has fallen about 18% in dollar terms since September, pushing some gold loans above RBI's 75–85% loan-to-value limits. Lenders have asked RBI for six months of relief to avoid auctions, Reuters reported on 3 December 2026.",
     "body": "## What happened\nBanks and NBFCs that give gold loans have asked the Reserve Bank of India for **six months of regulatory relief**, Reuters reported on 3 December 2026, citing two sources. Gold prices have fallen about **18% in dollar terms since September**, which has pushed some gold loans above the allowed **loan-to-value (LTV)** limit. Lenders say they don't want to auction customers' jewellery and want to give borrowers more time to pay.\n\nIndia's gold loan market has roughly **doubled in two years to ₹23.3 lakh crore**. RBI is not reported to have decided anything yet.\n\n## The rule\nRBI caps a gold loan at a share of the gold's value, and lenders must keep checking it during the loan, not only on day one:\n\n| Loan amount | Maximum loan as % of gold value |\n| --- | --- |\n| Up to ₹2.5 lakh | 85% |\n| ₹2.5 lakh – ₹5 lakh | 80% |\n| Above ₹5 lakh | 75% |\n\nWhen gold prices fall, the same loan becomes a bigger share of the gold, and the lender can ask you to repay part of it or pledge more gold. If you don't, the gold can eventually be auctioned after notice.\n\n## What it means for you\n- **Example:** you borrowed ₹80,000 against gold worth ₹1,00,000. After an 18% fall the gold is worth ₹82,000, so the loan is now about **98%** of its value. To bring it back to 85% you'd need to repay about **₹10,300**, or add gold worth enough to cover the gap.\n- If your lender contacts you, ask exactly how much is due, by when, and whether a part-payment stops an auction.\n- Lenders must give notice before an auction. Keep your loan papers and the lender's messages.\n\n*Information only, not advice.*"
-   }
+   },
+   "order": 5,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-03-news-sfb",
@@ -186,7 +196,9 @@
     "title": "RBI tightens rules for small finance banks to become universal banks: ₹50,000 crore asset test",
     "summary": "From 3 December 2026, a small finance bank needs average assets of ₹50,000 crore over four quarters, plus ₹1,000 crore net worth, to apply to become a universal bank. Depositors are not affected: DICGC still insures up to ₹5 lakh per bank.",
     "body": "## What happened\nOn 3 December 2026 the Reserve Bank of India issued the **Universal Banks – Licensing Amendment Guidelines, 2026**, with immediate effect. A small finance bank (SFB) that wants to become a full, \"universal\" bank must now have:\n\n- **average total assets of ₹50,000 crore or more** over the previous four quarters (new), and\n- **a minimum net worth of ₹1,000 crore** (as before).\n\nThe existing conditions on profits, capital and bad loans stay. Business Standard reports that most SFBs are now ineligible. AU Small Finance Bank, Ujjivan Small Finance Bank and Jana Small Finance Bank had applied under the earlier rules; RBI returned Jana's application in 2025.\n\n## What it means for you\n- **Nothing changes for depositors.** Small finance banks are regulated banks. Your savings account, FDs and RDs in an SFB are covered by **DICGC deposit insurance up to ₹5 lakh per depositor, per bank**, principal and interest together.\n- SFBs often pay higher FD rates than large banks. These rules don't change that.\n- If you keep more than ₹5 lakh in one SFB, the amount above ₹5 lakh is not insured, as with any bank.\n\n*Information only, not advice.*"
-   }
+   },
+   "order": 9,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-04-news-rbi",
@@ -231,12 +243,14 @@
       "url": "https://upstox.com/news/market-news/economy/rbi-hikes-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance/article-204469/"
      }
     ]
-   }
+   },
+   "order": 2,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-04-comm-prepay",
    "type": "Community post",
-   "when": "Mon 7 Dec · 4:30 pm Irish",
+   "when": "Tue 8 Dec · afternoon",
    "image": "/_q/img/2026-12-04-comm-prepay.png",
    "parts": [
     "Rates going up? On a ₹30 lakh, 20-year home loan at 8.5%, a one-time ₹1 lakh prepayment early on (same EMI) ends the loan about 20 months sooner and saves roughly ₹4 lakh of interest.\n\nBanks can't charge a prepayment fee on floating-rate home loans for individuals."
@@ -249,12 +263,14 @@
      "followers": true,
      "text": "Rates going up? A ₹1 lakh prepayment on a ₹30 lakh home loan can end it 20 months early and save ~₹4 lakh of interest 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
-   ]
+   ],
+   "order": 11,
+   "day": "Tue 8 Dec"
   },
   {
    "id": "2026-12-04-news-goldloan-rbi",
    "type": "Breaking news",
-   "when": "Mon 7 Dec · 2:15 pm Irish (right after the gold loan post)",
+   "when": "Mon 7 Dec · 2:15 pm Irish (reply-style follow-up to the gold loan post)",
    "image": "/_q/img/2026-12-04-news-goldloan-rbi.png",
    "parts": [
     "🪙 Gold loans: RBI says there is \"no risk or concern\" at the system level, even after the fall in gold prices.\n\nBanks hold about 75–80% of all gold loans, and Governor Malhotra said their LTV levels and loan quality are comfortable (data to end-November).",
@@ -283,12 +299,14 @@
       "url": "https://english.punjabkesari.com/business/no-systemic-risk-from-gold-loans-rbi-governor"
      }
     ]
-   }
+   },
+   "order": 6,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-05-post-emi",
    "type": "Post",
-   "when": "Mon 7 Dec · 1:45 pm Irish",
+   "when": "Mon 7 Dec · 3:45 pm Irish",
    "image": "/_q/img/2026-12-05-post-emi.png",
    "parts": [
     "RBI took repo to 6.00% on 4 Dec (+0.50%). If your home loan rate rises by the full 0.50% (8.5% → 9.0%, 20 years):\n\n₹20 lakh: +₹638 a month\n₹30 lakh: +₹957\n₹50 lakh: +₹1,595\n\nIf the bank keeps your EMI the same instead, the loan runs about 27 months longer."
@@ -301,12 +319,14 @@
      "followers": true,
      "text": "RBI took repo to 6.00% on 4 Dec. Here's what a full 0.50% rise means for your home loan EMI 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
-   ]
+   ],
+   "order": 8,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-05-post-reset",
    "type": "Post",
-   "when": "Mon 7 Dec · 2:30 pm Irish",
+   "when": "Tue 8 Dec · morning",
    "image": "/_q/img/2026-12-05-post-reset.png",
    "parts": [
     "When does RBI's hike reach your EMI?\n\nRepo-linked (EBLR/RLLR): reset at least every 3 months.\nMCLR: on the reset date in your agreement, often every 6 or 12 months.\nFixed rate: no change for the fixed period.\n\nYour loan statement shows the type and reset date."
@@ -319,12 +339,14 @@
      "followers": true,
      "text": "After RBI's hike, when does YOUR EMI actually change? Repo-linked loans: within 3 months. MCLR loans: on your reset date 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
-   ]
+   ],
+   "order": 10,
+   "day": "Tue 8 Dec"
   },
   {
    "id": "2026-12-05-post-emi-vs-tenure",
    "type": "Post",
-   "when": "Mon 7 Dec · 3:30 pm Irish",
+   "when": "Tue 8 Dec · evening",
    "image": "/_q/img/2026-12-05-post-emi-vs-tenure.png",
    "parts": [
     "Pay more EMI or pay longer? After a rate hike, banks often keep the EMI and stretch the loan unless you ask.\n\n₹30 lakh, 20 years, 8.5% → 9.0%:\nEMI +₹957 → total paid ₹64.8 lakh\nSame EMI, +27 months → total ₹69.6 lakh\n\nThat's about ₹4.8 lakh more."
@@ -337,7 +359,9 @@
      "followers": true,
      "text": "After a rate hike, banks often keep your EMI the same and stretch the loan instead.\n\n₹30 lakh, 20 years, 8.5% → 9.0%: paying ₹957 more a month costs ₹64.8 lakh in total. Keeping the EMI adds about 27 months and costs ₹69.6 lakh, roughly ₹4.8 lakh more."
     }
-   ]
+   ],
+   "order": 12,
+   "day": "Tue 8 Dec"
   },
   {
    "id": "2026-12-05-post-reckoner",
@@ -357,12 +381,14 @@
      "followers": true,
      "text": "Save this: what a 0.5% rate rise costs per ₹10 lakh of home loan, for any tenure. Multiply by your loan amount 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
-   ]
+   ],
+   "order": 4,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-05-news-bankrates",
    "type": "Breaking news",
-   "when": "Mon 7 Dec · 12:45 pm Irish",
+   "when": "Mon 7 Dec · 1:00 pm Irish",
    "image": "/_q/img/2026-12-05-news-bankrates.png",
    "parts": [
     "🏦 Five public sector banks have passed on RBI's 0.50% repo hike. Their repo-linked lending rates, mostly from 5 Dec:\n\nBank of Baroda: 8.15% → 8.65%\nPNB: 8.35% → 8.85%\nBank of India: 8.35% → 8.85%\nIndian Overseas Bank: 8.35% → 8.85%\nIndian Bank: 8.20% → 8.70%",
@@ -406,7 +432,9 @@
       "url": "https://www.angelone.in/news/market-updates/bank-of-india-and-indian-overseas-bank-adjust-lending-rates-by-50-bps"
      }
     ]
-   }
+   },
+   "order": 3,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-05-samjho",
@@ -484,7 +512,9 @@
       "url": "https://zeebiz.com/personal-finance/banking/news-what-is-cykyc-20-latest-news-updates-on-new-ckyc-central-kyc-records-registry-20-ckycrr-20-296683"
      }
     ]
-   }
+   },
+   "order": 7,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-07-morning",
@@ -521,7 +551,9 @@
       "url": "https://www.airnews.in/articles/5099c71abb-nse-trims-closing-auction-to-10-minutes-from-december-7"
      }
     ]
-   }
+   },
+   "order": 0,
+   "day": "Mon 7 Dec"
   },
   {
    "id": "2026-12-07-calendar",
@@ -580,7 +612,9 @@
       "First inflation reading since RBI's 4 Dec hike to 6%"
      ]
     ]
-   }
+   },
+   "order": 1,
+   "day": "Mon 7 Dec"
   }
  ]
 }
