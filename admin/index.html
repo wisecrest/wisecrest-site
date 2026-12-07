@@ -41,8 +41,10 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
 .tabs{display:flex;gap:6px;margin:0 0 14px;overflow-x:auto}
 .tabs button{width:auto;padding:8px 14px;border-radius:999px;background:var(--card);color:var(--mute);border:1px solid var(--line);font-size:14px;white-space:nowrap}
 .tabs button.on{color:#1a1200;background:var(--gold);border-color:var(--gold)}
-.ptabs button{font-size:15px;font-weight:700;flex:1}
-body.helper .sw, body.helper #notifBox{display:none!important}
+.ptabs{flex-wrap:wrap}
+.ptabs button{font-size:14px;font-weight:700;flex:1 1 auto}
+.howto{background:#0f1b33;border:1px solid #2b3f66;border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:13px;line-height:1.45}
+body.helper .sw, body.helper #notif{display:none!important}
 body.helper .post textarea{pointer-events:auto}
 .ptabs button.on{background:#fff;color:#111;border-color:#fff}
 .ptabs button i{font-style:normal;display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:9px;background:#e11d48;color:#fff;font-size:12px}
@@ -145,9 +147,7 @@ body.helper .post textarea{pointer-events:auto}
 <!-- dashboard -->
 <section id="s-dash" class="screen">
   <div class="tabs ptabs" id="ptabs">
-    <button data-plat="x" class="on">𝕏 X</button>
-    <button data-plat="c">👥 Community</button>
-    <button data-plat="wa">💬 WhatsApp</button>
+
   </div>
   <div class="tabs" id="tabs">
     <button data-f="pending" class="on">To post</button>
@@ -332,11 +332,28 @@ function ratesCard(p, st) {
   </div>`;
 }
 // Each platform has its own "done" mark, so X, Community and WhatsApp are tracked separately.
+// Tabs: X (normal posts) · one tab per community · WhatsApp (owner only).
+// A community tab is "c:<community name>". Each card in it shows only that community's text.
 let PLAT = "x";
 const commOf = (p) => (Array.isArray(p.community) ? p.community : []);
+const COMM_ORDER = ["Indian Economy & Finance", "Indian Investment Community", "India Investing", "Stock Market India"];
+const SHORT = { "Indian Economy & Finance": "Economy & Finance", "Indian Investment Community": "Investment Comm.", "India Investing": "India Investing", "Stock Market India": "Stock Market India" };
+const commIdx = (p, name) => commOf(p).findIndex((c) => c.name === name);
+function platforms() {
+  const names = new Set(COMM_ORDER);
+  POSTS.forEach((p) => commOf(p).forEach((c) => c.name && names.add(c.name)));
+  const used = [...names].filter((n) => POSTS.some((p) => !p.only && commIdx(p, n) >= 0));
+  return ["x", ...used.map((n) => "c:" + n), ...(HELPER ? [] : ["wa"])];
+}
+function platLabel(pl) { return pl === "x" ? "𝕏 X post" : pl === "wa" ? "💬 WhatsApp" : "👥 " + (SHORT[pl.slice(2)] || pl.slice(2)); }
 function relevant(p, plat) {
-  if (plat === "x") return !p.only || p.only === "x";
-  if (plat === "c") return !p.only && commOf(p).length > 0;
+  if (plat === "x") {
+    if (p.only && p.only !== "x") return false;
+    const c0 = commOf(p)[0];
+    // Posts that go to a community with "Share with followers" ON are posted from that community tab instead.
+    return !(c0 && c0.followers && (p.status || "pending") === "pending");
+  }
+  if (plat.startsWith("c:")) return !p.only && commIdx(p, plat.slice(2)) >= 0;
   // WhatsApp channel started 2 Dec 2026: older posts only via their WhatsApp-only copies.
   return !p.rates && !p.poll && (p.only === "wa" || (!p.only && String(p.id) >= "2026-12-03")) && !POSTS.some((o) => o.wa_of === p.id);
 }
@@ -345,20 +362,29 @@ function pStatus(p, plat) {
   if (plat === "x") return p.status || "pending";
   if (plat === "wa") return d.wa || "pending";
   if (d.c === "skipped") return "skipped";
+  if (plat.startsWith("c:")) return d["c" + commIdx(p, plat.slice(2))] || "pending";
   return commOf(p).every((_, i) => d["c" + i] === "posted") ? "posted" : "pending";
 }
 function stTag(st) { return `<span class="status ${st}">${st === "pending" ? "To post" : st === "posted" ? "Done ✓" : st}</span>`; }
+function howTo(plat) {
+  if (plat === "x") return `<div class="howto"><b>𝕏 X post:</b> post these as a <b>normal post</b> on the timeline (audience “Everyone”, not a community). Use <b>Post on X</b> or copy the text and save the image, then tap <b>✅ Mark posted on X</b>.</div>`;
+  if (plat === "wa") return `<div class="howto"><b>💬 WhatsApp:</b> save the image, copy the text, open the channel, attach the image and paste the text, then tap <b>✅ Mark done</b>.</div>`;
+  const n = plat.slice(2);
+  return `<div class="howto"><b>👥 Post in the “${esc(n)}” community.</b> Tap <b>📣 Share</b> (or copy text + save image) → in X tap <b>“Everyone”</b> at the top → choose <b>${esc(n)}</b> → paste → set <b>“Share with followers”</b> as the card says → <b>Post</b> → tap <b>✅ Mark done</b>.</div>`;
+}
 function render() {
-  document.querySelectorAll("#ptabs button").forEach((b) => {
-    const n = POSTS.filter((p) => relevant(p, b.dataset.plat) && pStatus(p, b.dataset.plat) === "pending").length;
-    b.innerHTML = { x: "𝕏 X", c: "👥 Community", wa: "💬 WhatsApp" }[b.dataset.plat] + (n ? `<i>${n}</i>` : "");
-    b.classList.toggle("on", b.dataset.plat === PLAT);
-  });
+  const plats = platforms();
+  if (!plats.includes(PLAT)) PLAT = "x";
+  $("ptabs").innerHTML = plats.map((pl) => {
+    const n = POSTS.filter((p) => relevant(p, pl) && pStatus(p, pl) === "pending").length;
+    return `<button data-plat="${esc(pl)}" class="${pl === PLAT ? "on" : ""}">${esc(platLabel(pl))}${n ? `<i>${n}</i>` : ""}</button>`;
+  }).join("");
   const list = POSTS.filter((p) => relevant(p, PLAT) && (FILTER === "all" || pStatus(p, PLAT) === FILTER))
     // Newest first. (Before, cards were sorted by the "when" text, i.e. alphabetically by weekday, which mixed up the days.)
     .sort((a, b) => String(b.id).localeCompare(String(a.id)));
-  if (!list.length) { $("list").innerHTML = `<div class="empty">${FILTER === "pending" ? "Nothing waiting here." : "Nothing here yet."}</div>`; return; }
-  $("list").innerHTML = list.map((p) => PLAT === "c" ? commCard(p) : PLAT === "wa" ? waCard(p) : xCard(p)).join("");
+  const head = howTo(PLAT);
+  if (!list.length) { $("list").innerHTML = head + `<div class="empty">${FILTER === "pending" ? "Nothing waiting here." : "Nothing here yet."}</div>`; return; }
+  $("list").innerHTML = head + list.map((p) => PLAT.startsWith("c:") ? commCard(p, PLAT.slice(2)) : PLAT === "wa" ? waCard(p) : xCard(p)).join("");
   document.querySelectorAll(".post textarea").forEach(count);
   list.forEach((p) => { if (p.image && !FILES[p.id]) imageFile(p).then((f) => (FILES[p.id] = f)).catch(() => {}); });
 }
@@ -383,19 +409,17 @@ function xCard(p) {
       <div class="row"><button class="ghost small" data-act="posted">✅ Mark posted on X</button><button class="ghost small" data-act="skipped">Skip</button>${st !== "pending" ? `<button class="ghost small" data-act="pending">Undo</button>` : ""}</div>
     </div>`;
 }
-function commCard(p) {
-  const d = p.done || {}, st = pStatus(p, "c"), cs = commOf(p);
+function commCard(p, name) {
+  const d = p.done || {}, i = commIdx(p, name), c = commOf(p)[i] || {}, ok = d["c" + i] === "posted", st = pStatus(p, "c:" + name);
   return `<div class="post" data-id="${esc(p.id)}">
     <div class="meta"><span class="tag">${esc(p.type || "Post")}</span><span class="when">${esc(p.when || "")}</span>${stTag(st)}</div>
+    <div style="font-size:15px;margin:2px 0 8px">👉 Community: <b>${esc(name)}</b><br>“Share with followers”: <b style="color:${c.followers ? "#22c55e" : "#f87171"}">${c.followers ? "ON" : "OFF"}</b></div>
     ${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}
-    ${cs.map((c, i) => { const ok = d["c" + i] === "posted"; return `<div class="web cpart" style="margin-top:10px${ok ? ";opacity:.6" : ""}">
-      <div style="font-size:14px;margin-bottom:6px">👉 Post in: <b>${esc(c.name)}</b>${ok ? " · <b style=\"color:#22c55e\">Done ✓</b>" : ""}<br>“Share with followers”: <b style="color:${c.followers ? "#22c55e" : "#f87171"}">${c.followers ? "ON" : "OFF"}</b></div>
-      <label><span>Community text</span><span class="cnt"></span></label>
-      <textarea class="ctx" data-ci="${i}">${esc(c.text || "")}</textarea>
-      <div class="row"><button class="x" data-cshare="${i}">📣 Share to ${esc(c.name)}</button></div>
-      <div class="row">${ok ? `<button class="ghost small" data-cdone="${i}" data-v="pending">Undo</button>` : `<button class="ghost small" data-cdone="${i}" data-v="posted">✅ Mark done in ${esc(c.name)}</button>`}</div></div>`; }).join("")}
-    <div style="font-size:12px;opacity:.75;margin-top:8px">In X: tap “Everyone” at the top → pick the community → paste → set “Share with followers” as shown → Post.</div>
-    <div class="row"><button class="ghost small" data-cskip="1">${st === "skipped" ? "Undo skip" : "Skip communities"}</button></div>
+    <div class="cpart"><label><span>Text for ${esc(name)}</span><span class="cnt"></span></label>
+      <textarea class="ctx" data-ci="${i}">${esc(c.text || "")}</textarea></div>
+    <div class="row"><button class="x" data-cshare="${i}">📣 Share to ${esc(name)}</button></div>
+    <div class="row"><button class="ghost small" data-copyc="${i}">Copy text</button>${p.image ? `<button class="ghost small" data-act="save">Save image</button>` : ""}</div>
+    <div class="row">${ok ? `<button class="ghost small" data-cdone="${i}" data-v="pending">Undo</button>` : `<button class="ghost small" data-cdone="${i}" data-v="posted">✅ Mark done in ${esc(name)}</button><button class="ghost small" data-cdone="${i}" data-v="skipped">Skip</button>`}</div>
   </div>`;
 }
 function waCard(p) {
@@ -575,7 +599,7 @@ document.addEventListener("click", (e) => {
     if (v === "posted" && commOf(p)[i] && commOf(p)[i].followers && (p.status || "pending") === "pending") setStatus(p, "posted");
     return;
   }
-  if (b.dataset.cskip) return setDone(p, "c", pStatus(p, "c") === "skipped" ? "pending" : "skipped");
+  if (b.dataset.copyc != null) { const ta = card.querySelector(`textarea[data-ci="${b.dataset.copyc}"]`); return copy(ta.value, ta); }
   if (b.dataset.wadone) return setDone(p, "wa", b.dataset.wadone);
   const act = b.dataset.act;
   if (act === "share") share(card);
