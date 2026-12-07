@@ -113,6 +113,20 @@ body.helper .post textarea{pointer-events:auto}
     <button class="primary" id="loginBtn">Unlock with Face ID</button>
     <div class="err" id="loginErr"></div>
     <button class="link" id="toRecover">Lost or changed your iPhone?</button>
+    <button class="link" id="toHelper">Helper login</button>
+  </div>
+</section>
+
+<!-- helper login (one person, password) -->
+<section id="s-helper" class="screen">
+  <div class="box center">
+    <div class="face">🤝</div>
+    <h2>Helper login</h2>
+    <p>Enter the helper password.</p>
+    <input id="helperPw" type="password" autocomplete="current-password" placeholder="Password" style="width:100%;font-size:16px;padding:12px;border-radius:10px;border:1px solid #334;background:#0b1220;color:#fff;margin:6px 0 10px">
+    <button class="primary" id="helperBtn">Log in</button>
+    <div class="err" id="helperErr"></div>
+    <button class="link" id="helperBack">Back</button>
   </div>
 </section>
 
@@ -166,12 +180,11 @@ function show(id) {
   $("logoutBtn").style.display = id === "dash" ? "" : "none";
 }
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("on"), 2200); }
-// Helper link: wisecrest.in/admin/#k=<key> opens a view-and-mark-done screen without the passkey.
-let HELPER = "";
-try { const hm = location.hash.match(/(?:^#|&)k=([^&]+)/); if (hm) { HELPER = decodeURIComponent(hm[1]); localStorage.setItem("bbHelper", HELPER); history.replaceState(null, "", location.pathname); } else HELPER = localStorage.getItem("bbHelper") || ""; } catch (e) {}
+// One helper can log in with a long password (no passkey) to see posts and mark them done.
+let HELPER = false;
+try { localStorage.removeItem("bbHelper"); } catch (e) {}
 async function api(path, body) {
-  const h = HELPER ? { "x-helper-key": HELPER } : {};
-  const r = await fetch(API + path, body ? { method: "POST", headers: { "content-type": "application/json", ...h }, body: JSON.stringify(body), credentials: "same-origin" } : { headers: h, credentials: "same-origin" });
+  const r = await fetch(API + path, body ? { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), credentials: "same-origin" } : { credentials: "same-origin" });
   const d = await r.json().catch(() => ({}));
   if (!r.ok) { const e = new Error(d.error || "Something went wrong"); e.status = r.status; throw e; }
   return d;
@@ -290,10 +303,7 @@ async function openDash() {
   notifState().catch(() => {});
   try { if (navigator.clearAppBadge) navigator.clearAppBadge(); } catch (e) {}
   try { POSTS = (await api("posts")).posts || []; render(); }
-  catch (e) {
-    if (e.status === 401 && HELPER) { try { localStorage.removeItem("bbHelper"); } catch (x) {} HELPER = ""; $("list").innerHTML = `<div class="empty">This helper link is no longer valid. Ask Pradeep for a new one.</div>`; }
-    else if (e.status === 401) show("login"); else $("list").innerHTML = `<div class="empty">${esc(nice(e))}</div>`;
-  }
+  catch (e) { if (e.status === 401) show("login"); else $("list").innerHTML = `<div class="empty">${esc(nice(e))}</div>`; }
 }
 function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 // X counts every link as 23 characters and most emoji as 2
@@ -585,17 +595,31 @@ $("copyCode").onclick = () => copy($("codeBox").textContent);
 $("codeDone").onclick = openDash;
 $("logoutBtn").onclick = async () => { await api("logout", {}).catch(() => {}); show("login"); };
 
+function openHelper() {
+  HELPER = true;
+  document.body.classList.add("helper");
+  $("sub").textContent = "Helper view · mark posts as done";
+  $("logoutBtn").style.display = "";
+  $("logoutBtn").textContent = "Log out";
+  $("logoutBtn").onclick = async () => { await api("helper/logout", {}).catch(() => {}); location.reload(); };
+  openDash();
+}
+$("toHelper").onclick = () => { show("helper"); setTimeout(() => $("helperPw").focus(), 50); };
+$("helperBack").onclick = () => show("login");
+$("helperBtn").onclick = async () => {
+  $("helperErr").textContent = "";
+  try { await api("helper/login", { password: $("helperPw").value }); $("helperPw").value = ""; openHelper(); }
+  catch (e) { $("helperErr").textContent = e.message || "Could not log in"; }
+};
+$("helperPw").addEventListener("keydown", (e) => { if (e.key === "Enter") $("helperBtn").click(); });
+
 (async function start() {
   const m = location.hash.match(/setup=([^&]+)/);
   if (m) SETUP = decodeURIComponent(m[1]);
   try {
     const s = await api("status");
     if (s.loggedIn) return openDash();
-    if (HELPER) {
-      document.body.classList.add("helper");
-      $("sub").textContent = "Helper view · mark posts as done";
-      return openDash();
-    }
+    if (s.helper) return openHelper();
     if (!s.registered) return show(SETUP ? "setup" : "login");
     show("login");
   } catch (e) {

@@ -303,16 +303,28 @@ async function pendingCount(env, url) {
   return (await loadQueue(env, url)).filter((p) => (p.status || "pending") === "pending").length;
 }
 
-// ---------- helper link ----------
-// A helper can see the posts and mark them done (X / community / WhatsApp) with a secret key in the link,
-// without the owner's passkey. Only the SHA-256 of the key is stored here. Helpers cannot edit text,
+// ---------- helper login (one person, password only) ----------
+// One helper can log in with a long password Claude generated. Only its SHA-256 is stored here.
+// A helper session can see posts and mark them done (X / community / WhatsApp). It cannot edit text,
 // change website settings, approve rates, or reach any other admin function.
-const HELPER_KEY_HASH = "13caea3c1eb43917e2d08408d760fcfa6ea7d29d88fec99807e5262a544b528a";
-async function isHelper(request) {
-  const k = request.headers.get("x-helper-key") || "";
-  if (k.length < 20) return false;
-  const d = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(k)));
-  return [...d].map((b) => b.toString(16).padStart(2, "0")).join("") === HELPER_KEY_HASH;
+// 10 wrong passwords lock helper login for an hour.
+const HELPER_PW_HASH = "49b73a54d52126e1492c71490647035909de6e66937e46933a57e800b69177b3";
+const HELPER_HOURS = 24 * 30;
+const helperCookie = (v, maxAge) => `wch=${v}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=${maxAge}`;
+async function makeHelperSession(env) {
+  const exp = Date.now() + HELPER_HOURS * 3600e3;
+  const payload = `helper.${exp}.${b64u.enc(rand(12))}`;
+  const sig = b64u.enc(await crypto.subtle.sign("HMAC", await hmacKey(env), enc.encode(payload)));
+  return `${payload}.${sig}`;
+}
+async function isHelper(request, env) {
+  const m = (request.headers.get("cookie") || "").match(/(?:^|;\s*)wch=([^;]+)/);
+  if (!m) return false;
+  const p = m[1].split(".");
+  if (p.length !== 4 || p[0] !== "helper" || Number(p[1]) < Date.now()) return false;
+  if ((await env.ADMIN.get("helper-off")) === "1") return false;
+  try { return await crypto.subtle.verify("HMAC", await hmacKey(env), b64u.dec(p[3]), enc.encode(`${p[0]}.${p[1]}.${p[2]}`)); }
+  catch { return false; }
 }
 
 // ---------- router ----------
@@ -335,7 +347,7 @@ export async function onRequest({ request, env, params }) {
   try {
     // --- status ---
     if (path === "status" && method === "GET") {
-      return json({ registered: !!cred, loggedIn: await checkSession(request, env) });
+      return json({ registered: !!cred, loggedIn: await checkSession(request, env), helper: await isHelper(request, env) });
     }
 
     // --- registration (first time, or after recovery) ---
@@ -436,13 +448,24 @@ export async function onRequest({ request, env, params }) {
       return json({ status: "sent", pending: n, ...(await pushAll(env)) });
     }
 
+    if (path === "helper/login" && method === "POST") {
+      if (await tooMany(env, "helper", 10)) return json({ error: "Too many wrong tries. Try again in an hour." }, 429);
+      if ((await env.ADMIN.get("helper-off")) === "1") return json({ error: "Helper login is switched off." }, 403);
+      const pw = String(body.password || "").trim();
+      const ok = pw.length >= 20 && same(await sha256(pw), Uint8Array.from(HELPER_PW_HASH.match(/../g).map((h) => parseInt(h, 16))));
+      if (!ok) { await addFail(env, "helper"); return json({ error: "Wrong password." }, 401); }
+      return json({ ok: true }, 200, { "set-cookie": helperCookie(await makeHelperSession(env), HELPER_HOURS * 3600) });
+    }
+    if (path === "helper/logout" && method === "POST") {
+      return json({ ok: true }, 200, { "set-cookie": helperCookie("x", 0) });
+    }
     if (path === "logout" && method === "POST") {
       return json({ ok: true }, 200, { "set-cookie": cookie("x", 0) });
     }
 
     // --- helper link: see posts + mark done only ---
     if (!(await checkSession(request, env)) ) {
-      if (!(await isHelper(request))) return json({ error: "Please log in." }, 401);
+      if (!(await isHelper(request, env))) return json({ error: "Please log in." }, 401);
       if (path === "posts" && method === "GET") {
         return json({ helper: true, posts: (await loadQueue(env, url)).filter((p) => !p.rates) });
       }
@@ -462,7 +485,7 @@ export async function onRequest({ request, env, params }) {
         const onWebsite = body.status !== undefined ? await syncWebsite(env, url, id) : undefined;
         return json({ ok: true, onWebsite });
       }
-      return json({ error: "Helper link can only view posts and mark them done." }, 403);
+      return json({ error: "Helper login can only view posts and mark them done." }, 403);
     }
 
     if (path === "posts" && method === "GET") {
