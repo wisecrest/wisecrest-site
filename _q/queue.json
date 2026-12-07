@@ -182,13 +182,6 @@
     "What it means for you: nothing changes for your FD or account. A small finance bank is still a bank, so DICGC insurance covers up to ₹5 lakh per depositor in each one. Many SFBs pay higher FD rates than big banks, and that stays the same."
    ],
    "note": "RBI (Universal Banks – Licensing) Amendment Guidelines, 2026, RBI/DOR/2026-27/321, 3 Dec 2026, immediate effect; Business Standard, IANS/Punjab Kesari. Pradeep sent the ET story. Community version is for TOMORROW (Indian Investment Community, followers OFF).",
-   "community": [
-    {
-     "name": "Indian Investment Community",
-     "followers": false,
-     "text": "FD in a small finance bank? RBI changed the rules for SFBs to become full banks. Your deposit and ₹5 lakh cover stay the same 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
-    }
-   ],
    "web": {
     "kind": "news",
     "topic": "rates",
@@ -306,7 +299,7 @@
   {
    "id": "2026-12-05-post-emi",
    "type": "Post",
-   "when": "Mon 7 Dec · 3:45 pm Irish",
+   "when": "Tue 8 Dec · morning",
    "image": "/_q/img/2026-12-05-post-emi.png",
    "parts": [
     "RBI took repo to 6.00% on 4 Dec (+0.50%). If your home loan rate rises by the full 0.50% (8.5% → 9.0%, 20 years):\n\n₹20 lakh: +₹638 a month\n₹30 lakh: +₹957\n₹50 lakh: +₹1,595\n\nIf the bank keeps your EMI the same instead, the loan runs about 27 months longer."
@@ -320,8 +313,8 @@
      "text": "RBI took repo to 6.00% on 4 Dec. Here's what a full 0.50% rise means for your home loan EMI 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
    ],
-   "order": 8,
-   "day": "Mon 7 Dec"
+   "order": 10.5,
+   "day": "Tue 8 Dec"
   },
   {
    "id": "2026-12-05-post-reset",
@@ -396,13 +389,6 @@
     "Savers: Bank of Maharashtra raised FD rates by up to 1.25% from 5 Dec. Its 3–5 year FD goes from 5.00% to 6.25%.\n\nWorth checking: which benchmark your loan uses, its reset date, and whether your bank raised the EMI or quietly extended the tenure."
    ],
    "note": "Sources opened this run: PTI via Siasat (4 Dec, 20:48 IST: BoB 8.15→8.65, Indian Bank 8.20→8.70 'regulatory filing', IOB 8.35→8.85, BoI 8.35→8.85 'immediate effect', BoM FD 'in a statement'); IANS via Punjab Kesari (5 Dec, adds PNB 8.85 from 8.35); Equitybulls (PNB RLLR 8.35→8.85 from 5 Dec; Indian Bank filing text); Angel One (BoI/IOB filings, BoI effective 4 Dec); Sarkaritel (BoB filing); Inshorts/PTI. Every lending rate confirmed by 2+ outlets. BoM FD numbers are PTI only (BoM statement) - Inshorts confirms 'up to 125 bps'. LEFT OUT: BoM 400-day scheme and senior rates (one source), PNB BSP detail (doesn't reconcile). No private bank (SBI/HDFC/ICICI) changes found. EMI maths (Python): 30,00,000/240m at 8.35% = 25,750.59; at 8.85% = 26,703.05; diff 952.46; same EMI at 8.85% → 266.8 months. Example assumes loan rate = RLLR (most borrowers pay a spread on top). Community: Indian Economy & Finance (its 2nd and last slot today); Indian Investment Community already has 2 today.",
-   "community": [
-    {
-     "name": "Indian Economy & Finance",
-     "followers": true,
-     "text": "RBI's hike hits loans: PNB, BoB, BoI, IOB and Indian Bank are up 0.50%. ₹30 lakh loan: about ₹952 more EMI a month 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
-    }
-   ],
    "web": {
     "kind": "news",
     "topic": "rates",
@@ -456,11 +442,6 @@
      "name": "Indian Investment Community",
      "followers": true,
      "text": "Finance Made Easy #6: what is your 14-digit CKYC number, and could it end repeating KYC at every bank, insurer and fund? 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
-    },
-    {
-     "name": "Indian Economy & Finance",
-     "followers": false,
-     "text": "\"One Nation, One KYC\" explained: Finance Made Easy #6 on India's central KYC registry, CKYC 2.0 and SEBI's 24 Dec KYC change 👇\n\nFollow @Bazaarbhav for Finance Made Easy every day: day-to-day finance explained simply, plus every big news story and its impact on local people."
     }
    ],
    "web": {
