@@ -609,6 +609,102 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-12-07-morning",
+   "type": "Morning news",
+   "when": "Mon 7 Dec, 7:00",
+   "image": "/_q/img/2026-12-07-morning.png",
+   "parts": [
+    "📈 New closing hours on NSE from today (7 Dec):\n\nNormal trading: 9:15 am–3:30 pm (no change)\nClosing auction: 3:30–3:40 pm (was till 3:50)\nStock F&O and non-expiry index F&O: till 3:45 pm\nIndex F&O on its expiry day: stops at 3:30 pm",
+    "What it means for you: the day's closing price is now set in a 10-minute auction. After 3:36 pm only limit orders are taken, and entry shuts at a random moment between 3:38 and 3:40 pm.\n\nYou trade near the close? Check the new cut-offs in your broker's app."
+   ],
+   "note": "Sources opened this run: Asianet Newsable/ANI (6 Dec, 15:00 IST: CAS 3:30–3:40, 'previously ran until 3:50 pm', post-close 3:50–4:00 unchanged, stock F&O till 3:45 incl. expiry, expiring index F&O stop 3:30, settlement VWAP 3:00–3:30, NSE circulars dated 3 Dec); Nation Press (7 Dec: same timings, market+limit 3:31–3:36, limit only after, random close 3:38–3:40); Kotak Neo (reference price = VWAP 3:15–3:30, 3% band); AIR News (6 Dec, 'effective in LIVE from December 07, 2026'); IANS via Punjab Kesari and FPJ (6 Dec) confirm framework starts 7 Dec. BSE: only NewsBytes says BSE changes too, so post names NSE only. Carry-forward of unexecuted orders is from 8 Feb 2027 (left out). Checked and skipped: RBI draft 25% Tier-1 cap on bank bonds (not consumer-facing), brokerage rate-path forecasts (opinion), SBI hike story (was Oct 2026), StanChart outage (no India confirmation), gold moves (no clear cause). No community post (morning brief).",
+   "web": {
+    "kind": "news",
+    "topic": "market",
+    "date": "2026-12-07",
+    "title": "NSE's new closing hours from 7 December: 10-minute closing auction, F&O till 3:45 pm",
+    "summary": "From Monday, 7 December 2026, NSE's closing auction session runs from 3:30 pm to 3:40 pm instead of 3:50 pm. Stock derivatives and non-expiring index derivatives trade until 3:45 pm, while index contracts stop at 3:30 pm on their expiry day.",
+    "body": "## What changed\nFrom **Monday, 7 December 2026**, NSE has changed how the trading day ends, under the framework SEBI announced on 15 October. NSE set out the details in circulars dated 3 December.\n\n| Session | From 7 December |\n| --- | --- |\n| Normal trading (shares) | 9:15 am – 3:30 pm (no change) |\n| Closing auction | 3:30 pm – 3:40 pm (earlier ran until 3:50 pm) |\n| Post-closing session | 3:50 pm – 4:00 pm (no change) |\n| Stock futures & options | until 3:45 pm, including expiry days |\n| Index futures & options (not expiring) | until 3:45 pm |\n| Index futures & options on expiry day | until 3:30 pm |\n\n## How the closing price is now set\n- **3:30–3:31 pm:** the exchange works out a reference price: the volume-weighted average price (VWAP) of the last 15 minutes of normal trading.\n- **3:31–3:36 pm:** you can place, change or cancel market and limit orders.\n- **After 3:36 pm:** only limit orders are accepted, and market orders already placed can't be changed or cancelled.\n- **Order entry closes at a random moment between 3:38 and 3:40 pm**, so nobody can time the last second.\n- Orders are matched at a single price, within a band of 3% around the reference price. That price becomes the day's official closing price.\n\n## Expiry-day settlement\nExpiring contracts are no longer settled at the auction closing price. Index contracts settle on an index value worked out from the VWAP of its shares between 3:00 and 3:30 pm; stock contracts on the share's VWAP across exchanges in the same window. The exchanges show indicative settlement values during the last 30 minutes of trading.\n\nA separate change, letting some unexecuted limit orders carry over into the closing auction, starts on 8 February 2027.\n\n## What it means for you\n- **Long-term investors and SIPs:** nothing changes in how you buy or hold. Your portfolio value at the end of the day uses the auction closing price.\n- **If you trade near the close:** your broker's app may have new cut-off times. After 3:36 pm only limit orders work.\n- **If you trade index options:** on expiry day, the expiring contract stops at 3:30 pm, 15 minutes earlier than other contracts.\n\n*Information only, not advice.*",
+    "sources": [
+     {
+      "name": "Asianet Newsable (ANI): NSE announces revised trading hours and settlement rules from Dec 7",
+      "url": "https://newsable.asianetnews.com/business/nse-announces-revised-trading-hours-and-settlement-rules-from-dec-7-articleshow-zn5dkmb"
+     },
+     {
+      "name": "Nation Press: NSE cuts closing auction to 10 minutes, revises F&O timings",
+      "url": "https://www.nationpress.com/business/nse-halves-closing-auction-revamps-fando-timings"
+     },
+     {
+      "name": "Kotak Neo: NSE closing auction and F&O trading rules from 7 December",
+      "url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/"
+     },
+     {
+      "name": "AIR News: NSE trims closing auction to 10 minutes from December 7",
+      "url": "https://www.airnews.in/articles/5099c71abb-nse-trims-closing-auction-to-10-minutes-from-december-7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-calendar",
+   "type": "This week",
+   "when": "Mon 7 Dec, 7:00",
+   "image": "/_q/img/2026-12-07-calendar.png",
+   "parts": [
+    "🗓️ This week (7–13 Dec)\n\nMon 7: NSE's new 10-minute closing auction starts\nWed 9: US Fed rate decision (about 12:30 am Thu, India time)\nThu 10: US inflation for November, 7 pm IST\nSat 12: India's retail inflation (CPI) for November\n\nNo market holiday this week.",
+    "Why it matters: the Fed's call moves the dollar, and with it the rupee and foreign money in Indian shares.\n\nIndia's CPI is the first reading since RBI raised the repo rate to 6% on 4 Dec. It feeds into RBI's next move, and so into loan EMIs and FD rates."
+   ],
+   "note": "Sources opened this run: MoSPI Advance Release Calendar 2026-27 (Sept 2026 PDF: '12th Dec All India Consumer Price Index (CPI)'; next GDP 7 Jan, IIP 28 Dec); IANS via Punjab Kesari (6 Dec) and Free Press Journal (6 Dec): Fed meeting 8–9 Dec, decision 9 Dec, India CPI 12 Dec, SEBI framework from 7 Dec; Upstox (6 Dec): Fed decision 'expected at 12:30am IST on Thursday 10 December', US CPI 'Thursday, 10 December at 7:00 pm IST'; Newsquawk week ahead (4 Dec) agrees on Fed Wed/US CPI Thu; Kotak Neo (1 Dec): only December weekday market holiday is Fri 25 Dec. IPOs left out per instructions. Forex reserves (usual Friday) left out: no source opened for this week. Upstox's 25 bp Fed expectation left out (no predictions). Advance tax 15 Dec falls next week.",
+   "web": {
+    "kind": "calendar",
+    "topic": "market",
+    "date": "2026-12-07",
+    "title": "This week in money: 7–13 December 2026",
+    "summary": "NSE's shorter closing auction starts on Monday, the US Federal Reserve announces its rate decision on Wednesday (early Thursday in India), and India's retail inflation for November is due on Saturday, 12 December. There is no market holiday this week.",
+    "body": "## Key dates\n| Day | What | Why it matters |\n| --- | --- | --- |\n| Mon 7 Dec | NSE's new closing auction (3:30–3:40 pm) starts; F&O trading till 3:45 pm | Changes how the day's closing price is set and when derivatives stop trading |\n| Tue 8 – Wed 9 Dec | US Federal Reserve meeting; decision on Wed 9 Dec (about 12:30 am Thu, India time) | US rates move the dollar, which affects the rupee, gold and foreign investment in Indian shares |\n| Thu 10 Dec | US consumer inflation for November, 7 pm IST | Shapes how markets see the Fed's next steps |\n| Sat 12 Dec | India's retail inflation (CPI) for November, from MoSPI | The first reading since RBI raised the repo rate to 6.00% on 4 December |\n\nStock markets (NSE and BSE) are open Monday to Friday this week. The next weekday market holiday is **Friday, 25 December** (Christmas).\n\n## What it means for you\n- **Borrowers and savers:** inflation is the main thing RBI watches when it sets the repo rate. That rate flows through to home-loan EMIs and FD rates. Try the EMI and FD calculators on wisecrest.in to see what a rate change means for you.\n- **If you send or receive money from abroad, or pay for things in dollars:** a big move by the Fed can shift the rupee within days.\n- **If you trade shares near the close:** see our note on NSE's new closing hours.\n\n## Coming up next\n- MoSPI's monthly jobs survey (PLFS) for November: 15 December\n- Industrial production (IIP) for November: 28 December\n- GDP first advance estimate for 2026-27: 7 January\n\n*Dates come from official calendars and news reports and can change.*",
+    "sources": [
+     {
+      "name": "MoSPI Advance Release Calendar 2026-27",
+      "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1791356248513-ARC_2026_27_Sept_2026.pdf"
+     },
+     {
+      "name": "IANS via Punjab Kesari: RBI policy, US Fed meeting, India CPI data among key triggers this week",
+      "url": "https://english.punjabkesari.com/business/rbi-policy-us-fed-meeting-india-cpi-data-among-key-triggers-to-drive-stock-market-this-week"
+     },
+     {
+      "name": "Upstox: Week ahead – US Fed meeting, inflation data",
+      "url": "https://upstox.com/news/market-news/trading/week-ahead-us-fed-meeting-inflation-data-crude-oil-prices-and-fi-is-activity-among-key-market-triggers-to-watch/article-204531"
+     },
+     {
+      "name": "Kotak Neo: Stock market holiday on December 25",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+     }
+    ],
+    "events": [
+     [
+      "2026-12-07",
+      "NSE new closing auction 3:30–3:40 pm",
+      "Closing price set in a 10-minute auction; F&O till 3:45 pm"
+     ],
+     [
+      "2026-12-09",
+      "US Fed rate decision",
+      "About 12:30 am Thu 10 Dec India time; moves the dollar and rupee"
+     ],
+     [
+      "2026-12-10",
+      "US CPI (November)",
+      "7 pm IST; shapes the Fed outlook"
+     ],
+     [
+      "2026-12-12",
+      "India CPI (November), MoSPI",
+      "First inflation reading since RBI's 4 Dec hike to 6%"
+     ]
+    ]
+   }
   }
  ]
 }
