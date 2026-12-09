@@ -78,7 +78,7 @@ function renderTicker() {
   const fxi = CUR.slice(1, 5).map(([c, , m]) => { const v = fxInr(P.fx.eur, c), pv = fxInr(P.fx.prevEur, c); if (v == null) return null; const d = delta(v * m, pv ? pv * m : null, 2, 1); return [c + "/₹", "₹" + (v * m).toFixed(2), ...tkd(d), "#rupee"]; }).filter(Boolean);
   const items = [
     [["Gold 24K", "सोना 24K"], inr(P.gold.v), ...tkd(dg), "#gold"], [["Silver/kg", "चाँदी/किलो"], inr(P.silver.v), ...tkd(ds), "#silver"], ["Brent", "$" + P.crude.v.toFixed(2), ...tkd(dc), "#crude"], ["USD/₹", "₹" + P.rupee.v.toFixed(2), ...tkd(dr), "#rupee"], ...fxi, [["Inflation", "महँगाई"], pct(P.rates.cpi), "d", "▲", "#interest"],
-    [U.repo_l, pct(REPO.rate), "u", "▲0.25 (" + T(REPO.date) + ")", "#g-repoloan"],
+    [U.repo_l, pct(REPO.rate), "u", "▲" + REPO.chg.toFixed(2) + " (" + T(REPO.date) + ")", "#g-repoloan"],
     [["Best 1-yr FD", "सबसे अच्छी 1-साल FD"], pct(best.v), "", best.s, "#rates"],
     [["Best 2-yr FD", "सबसे अच्छी 2-साल FD"], pct(best2.v), "", best2.s, "#rates"],
     [["Best senior 1-yr FD", "सबसे अच्छी वरिष्ठ 1-साल FD"], pct(bestS.v), "", bestS.s, "#rates"],
