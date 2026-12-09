@@ -285,8 +285,8 @@ PAGES.learn = () => `<div class="wrap page">${crumbs([[null, U.m_learn]])}<h1 cl
 function guidePage(id) {
   const g = GUIDE[id]; if (!g) return notFound();
   const more = GUIDES.filter(x => x.tp === g.tp && x.id !== id).slice(0, 3);
-  return `<div class="wrap page">${crumbs([["#learn", U.m_learn], ["#learn", TOPICS[g.tp].n], [null, g.t]])}<article class="prose"><h1 class="pt">${g.ic} ${T(g.t)}</h1><p class="lead">${T(g.s)}</p><p class="meta" style="margin-top:6px">${u("updated")}${AS_OF}</p><p class="meta byline">✍️ ${T(["By the Wisecrest editorial team · checked against official sources", "Wisecrest संपादकीय टीम · आधिकारिक स्रोतों से जाँचा गया"])} · <a href="#editorial">${T(["How we work", "हम कैसे काम करते हैं"])}</a></p>${T(g.b)}
-  <div class="src">${u("src")}${g.src}. ${u("notadvice")}${AS_OF}.</div></article>
+  return `<div class="wrap page">${crumbs([["#learn", U.m_learn], ["#learn", TOPICS[g.tp].n], [null, g.t]])}<article class="prose"><h1 class="pt">${g.ic} ${T(g.t)}</h1><p class="lead">${T(g.s)}</p><p class="meta" style="margin-top:6px">${u("updated")}${g.upd ? T(g.upd) : AS_OF}</p><p class="meta byline">✍️ ${T(["By the Wisecrest editorial team · checked against official sources", "Wisecrest संपादकीय टीम · आधिकारिक स्रोतों से जाँचा गया"])} · <a href="#editorial">${T(["How we work", "हम कैसे काम करते हैं"])}</a></p>${T(g.b)}
+  <div class="src">${u("src")}${g.src}. ${u("notadvice")}${g.upd ? T(g.upd) : AS_OF}.</div></article>
   ${g.tools.length ? `<h2 class="st">${T(["Work it out", "हिसाब लगाएँ"])}</h2><div class="grid">${g.tools.map(t => toolCard(TOOL[t])).join("")}</div>` : ""}
   ${more.length ? `<h2 class="st">${u("readmore")}</h2><div class="grid">${more.map(guideCard).join("")}</div>` : ""}</div>`;
 }

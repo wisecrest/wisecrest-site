@@ -28,7 +28,7 @@ const ROUTE_GUIDE = {
   dicgc: "is-my-money-safe-if-bank-fails", minbalance: "minimum-balance-charges-rules", upi: "upi-safety-rules", fraud: "lost-money-to-fraud",
   ombudsman: "rbi-ombudsman-complaint", cibil: "cibil-score-explained", repoloan: "repo-rate-hike-home-loan", cardtrap: "credit-card-minimum-due-trap",
   healthins: "health-insurance-terms", terminsurance: "term-insurance-explained", mf: "mutual-funds-sip-basics", fdvsppf: "fd-vs-ppf-vs-debt-fund",
-  npsrules: "new-nps-exit-rules", newact: "new-income-tax-act-2025", ais: "form-16-26as-ais", f15guide: "form-15g-15h-guide", hra8: "hra-50-percent-cities"
+  npsrules: "new-nps-exit-rules", newact: "new-income-tax-act-2025", ais: "form-16-26as-ais", f15guide: "form-15g-15h-guide", hra8: "hra-50-percent-cities", fed: "us-fed-rate-decision-december-2026-india"
 };
 const ROUTE_PERSONA = { sal: "salaried", sen: "senior-citizens", biz: "small-business", first: "first-job", home: "home-buyers", women: "women", farmer: "farmers" };
 const _inv = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [v, k]));
