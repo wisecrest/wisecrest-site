@@ -37,7 +37,7 @@ const PULSE = {
   // Currencies against the rupee, worked out from ECB euro reference rates (AED, SAR from their fixed dollar pegs).
   fx: { d: "2026-11-27", src: ["ECB euro reference rates (cross rates)", "ECB यूरो संदर्भ दरें (क्रॉस रेट)"],
     eur: { "USD": 1.0957, "JPY": 174.81, "GBP": 0.83504, "CHF": 0.9157, "AUD": 1.6431, "CAD": 1.5608, "CNY": 7.2912, "SGD": 1.4132, "INR": 101.9040 }, prevEur: null },
-  rates: { repo: 6.00, sdf: 5.75, msf: 6.25, cpi: 6.09, cpiPrev: 5.54, food: 8.94, cpiMonth: ["October 2026", "अक्टूबर 2026"], fed: "3.75–4.00%" }
+  rates: { repo: 6.00, sdf: 5.75, msf: 6.25, cpi: 6.09, cpiPrev: 5.54, food: 8.94, cpiMonth: ["October 2026", "अक्टूबर 2026"], fed: "4.00–4.25%" }
 };
 
 /* Timeline of what happened (newest first) — "why" in our own words, with the effect. */
@@ -190,7 +190,7 @@ const SEC = {
       [["Inflation above the limit", "महँगाई सीमा से ऊपर"], ["Retail inflation was 6.09% in October, above RBI's 2–6% band. Food was up 8.94%.", "अक्टूबर में खुदरा महँगाई 6.09% रही, RBI के 2–6% दायरे से ऊपर। खाना 8.94% महँगा।"]],
       [["Oil & the rupee", "तेल और रुपया"], ["Costly oil and a weak rupee push up prices across the economy.", "महँगा तेल और कमज़ोर रुपया पूरी अर्थव्यवस्था में दाम बढ़ाते हैं।"]],
       [["RBI turned 'tight'", "RBI का सख़्त रुख़"], ["RBI raised repo to 5.50% on 7 Oct and by another 0.50% to 6.00% on 4 Dec, staying in 'calibrated tightening' mode – more hikes are possible.", "7 अक्टूबर को RBI ने रेपो 5.50% किया और 'सधी हुई सख़्ती' का रुख़ अपनाया – और बढ़ोतरी संभव।"]],
-      [["US rates rising too", "अमेरिका में भी दरें बढ़ रहीं"], ["A US hike on 9 Dec would put more pressure on the rupee, which RBI also watches.", "9 दिसंबर को अमेरिकी बढ़ोतरी रुपये पर और दबाव डालेगी, जिस पर RBI की भी नज़र है।"]]
+      [["US rates rising too", "अमेरिका में भी दरें बढ़ रहीं"], ["The US Fed raised rates to 4.00–4.25% on 9 Dec and signalled two more hikes in 2027, adding pressure on the rupee, which RBI also watches.", "अमेरिकी फ़ेड ने 9 दिसंबर को दर 4.00–4.25% की और 2027 में दो और बढ़ोतरी के संकेत दिए; इससे रुपये पर दबाव, जिस पर RBI की भी नज़र है।"]]
     ],
     chain: [["Oil & food prices rise", "तेल और खाने के दाम बढ़े"], ["Inflation 6.09%", "महँगाई 6.09%"], ["RBI raises repo", "RBI रेपो बढ़ाता है"], ["Banks raise loan rates", "बैंक लोन दरें बढ़ाते हैं"], ["Floating EMIs rise", "फ़्लोटिंग EMI बढ़ती है"], ["FD rates follow, slowly", "FD दरें धीरे-धीरे बढ़ती हैं"]],
     means: [
@@ -325,7 +325,7 @@ function heroCards(k) {
   if (k === "rupee") { const r = P.rupee;
     return card(["1 US dollar", "1 अमेरिकी डॉलर"], fmtFx(r.v), T(["Higher number = weaker rupee", "बड़ा नंबर = कमज़ोर रुपया"]), [[["vs previous day", "पिछले दिन से"], delta(r.v, r.prev.v, 2, 1)], [["vs record low (8 Oct)", "रिकॉर्ड निचले स्तर (8 अक्टूबर) से"], delta(r.v, r.low.v, 2, 1)], [["vs 1 year ago", "1 साल पहले से"], delta(r.v, r.y1.v, 2, 1)]]) + card(["1 euro", "1 यूरो"], fmtFx(fxInr(P.fx.eur, "EUR")), "ECB") + card(["1 UAE dirham", "1 यूएई दिरहम"], fmtFx(fxInr(P.fx.eur, "AED")), T(["via the fixed $ peg", "तय $ पेग से"])); }
   if (k === "interest") { const r = P.rates;
-    return card(["RBI repo rate", "RBI रेपो रेट"], pct(r.repo), T(["since 4 Dec 2026 (+0.50%)", "4 दिसंबर 2026 से (+0.50%)"])) + card(["Retail inflation", "खुदरा महँगाई"], pct(r.cpi), `${T(r.cpiMonth)} · ${T(["food", "खाना"])} ${pct(r.food)}`, [[["vs September", "सितंबर से"], { cls: "dn", arr: "up", txt: "+" + (r.cpi - r.cpiPrev).toFixed(2) + T([" pts", " अंक"]) }]]) + card(["US Fed rate", "अमेरिकी फ़ेड दर"], r.fed, T(["decision on 9 Dec", "9 दिसंबर को फ़ैसला"])) + card(["Best 1-yr FD (our list)", "सबसे अच्छी 1-साल FD (हमारी सूची)"], pct(sorted(1, "g")[0].v), sorted(1, "g")[0].n); }
+    return card(["RBI repo rate", "RBI रेपो रेट"], pct(r.repo), T(["since 4 Dec 2026 (+0.50%)", "4 दिसंबर 2026 से (+0.50%)"])) + card(["Retail inflation", "खुदरा महँगाई"], pct(r.cpi), `${T(r.cpiMonth)} · ${T(["food", "खाना"])} ${pct(r.food)}`, [[["vs September", "सितंबर से"], { cls: "dn", arr: "up", txt: "+" + (r.cpi - r.cpiPrev).toFixed(2) + T([" pts", " अंक"]) }]]) + card(["US Fed rate", "अमेरिकी फ़ेड दर"], r.fed, T(["raised 0.25% on 9 Dec", "9 दिसंबर को 0.25% बढ़ी"])) + card(["Best 1-yr FD (our list)", "सबसे अच्छी 1-साल FD (हमारी सूची)"], pct(sorted(1, "g")[0].v), sorted(1, "g")[0].n); }
   return "";
 }
 function cityTable() { const c = PULSE.cities;

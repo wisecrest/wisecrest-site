@@ -745,15 +745,23 @@ const TOPICS = {
   ins: { ic: "🛡️", n: ["Insurance", "बीमा"] }, inv: { ic: "📈", n: ["Investing basics", "निवेश की बुनियाद"] }, tax: { ic: "🧾", n: ["Tax", "टैक्स"] }, safe: { ic: "🚨", n: ["Fraud & your rights", "धोखाधड़ी और आपके अधिकार"] }, glob: { ic: "🌍", n: ["World events & India", "दुनिया की घटनाएँ और भारत"] }
 };
 const GUIDES = [
-{ id: "fed", tp: "glob", ic: "🇺🇸", upd: ["9 Dec 2026, before the decision", "9 दिसंबर 2026, फ़ैसले से पहले"],
+{ id: "fed", tp: "glob", ic: "🇺🇸", upd: ["10 Dec 2026, after the decision", "10 दिसंबर 2026, फ़ैसले के बाद"],
   t: ["US Fed decision, 9 Dec 2026: everything it means for India", "अमेरिकी फ़ेड का फ़ैसला, 9 दिसंबर 2026: भारत पर हर असर"],
-  s: ["Expected: a 0.25% hike to 4.00–4.25%. What it does to the rupee, gold, petrol, stocks, FDs, loans, NRIs and students, in simple words.", "उम्मीद: 0.25% बढ़ोतरी, 4.00–4.25%। रुपया, सोना, पेट्रोल, शेयर, FD, लोन, NRI और छात्रों पर असर, आसान भाषा में।"],
+  s: ["The Fed raised rates by 0.25% to 4.00–4.25% and signalled two more hikes in 2027. What it does to the rupee, gold, petrol, stocks, FDs, loans, NRIs and students, in simple words.", "फ़ेड ने दर 0.25% बढ़ाकर 4.00–4.25% की और 2027 में दो और बढ़ोतरी के संकेत दिए। रुपया, सोना, पेट्रोल, शेयर, FD, लोन, NRI और छात्रों पर असर, आसान भाषा में।"],
   tools: ["repo", "fd", "gold", "eduloan"],
-  src: "US Federal Reserve (FOMC calendar; revised 2027 schedule, 12 Nov 2026); CME FedWatch and US Treasury yields as reported by Kiplinger, 8 Dec 2026; Reuters poll of economists, 2 Dec 2026; RBI Monetary Policy Statement, 4 Dec 2026; MoSPI CPI release, 12 Nov 2026; PTI (rupee close, 7 Dec 2026); Reuters via Business Recorder (Sensex and Nifty, 8 Dec 2026); HDFC Sky (FPI flows and Brent, 9 Dec 2026); GoodReturns via Upstox (gold, 7 Dec 2026)",
-  b: [`<div class="callout warn"><b>⏳ Result awaited.</b> The Fed announces at <b>12:30 am IST on Thursday 10 December</b> (2:00 pm New York time, Wednesday 9 December). Chair Kevin Warsh's press conference starts at <b>1:00 am IST</b>. We will update this page with the result.</div>
+  src: "US Federal Reserve (FOMC statement and projections, 9 Dec 2026; FOMC calendar; revised 2027 schedule, 12 Nov 2026); CME FedWatch and US Treasury yields as reported by Kiplinger, 8 Dec 2026; Reuters poll of economists, 2 Dec 2026; RBI Monetary Policy Statement, 4 Dec 2026; MoSPI CPI release, 12 Nov 2026; PTI (rupee close, 7 Dec 2026); Reuters via Business Recorder (Sensex and Nifty, 8 Dec 2026); HDFC Sky (FPI flows and Brent, 9 Dec 2026); GoodReturns via Upstox (gold, 7 Dec 2026); Reuters via Yahoo Finance (decision, dot plot and market reaction, 9 Dec 2026)",
+  b: [`<div class="callout warn"><b>✅ Result (12:30 am IST, 10 Dec):</b> the Fed <b>raised its rate by 0.25% to 4.00–4.25%</b>. All 12 voting members agreed. Officials' forecasts point to <b>at least two more hikes in 2027</b>, and 8 of the 18 see three. Indian markets react from 9:00 am today.</div>
+<h3>What the Fed decided</h3>
+<div style="overflow-x:auto"><table class="t"><tr><th>Item</th><th class="n">Result</th></tr>
+<tr><td>Fed rate</td><td class="n"><b>4.00–4.25%</b> (was 3.75–4.00%)</td></tr>
+<tr><td>Vote</td><td class="n">12–0, no dissent</td></tr>
+<tr><td>Hikes this year</td><td class="n">2 (September and December)</td></tr>
+<tr><td>Officials' median view for 2027</td><td class="n">At least 2 more hikes; 8 of 18 see 3</td></tr>
+<tr><td>First reaction (US, 9 Dec)</td><td class="n">Dollar index +0.4% to 105.12; US 10-year yield 4.95% (−0.06); 2-year 4.79%; US shares about −0.5%; gold slightly lower</td></tr></table></div>
+<p>What surprised markets was not the hike but the path ahead: in September, officials did not expect hikes in 2027; now the middle forecast is two. The Fed went ahead despite President Trump publicly asking for a cut.</p>
 <h3>In 30 seconds</h3>
-<ul><li>The US central bank (the Fed) is expected to raise its interest rate by <b>0.25%</b>, from 3.75–4.00% to <b>4.00–4.25%</b>. Markets give this about a 95% chance; a bigger 0.50% hike about 5%; no change about 0%.</li>
-<li>The hike itself is already expected. What will move India is <b>what the Fed says about 2027</b>: more hikes ahead would mean a stronger dollar and pressure on the rupee.</li>
+<ul><li>The US central bank (the Fed) raised its interest rate by <b>0.25%</b>, from 3.75–4.00% to <b>4.00–4.25%</b>, as expected.</li>
+<li>The message on 2027 was <b>tough</b>: more hikes ahead. That usually means a stronger dollar and pressure on the rupee, gold and foreign flows into India.</li>
 <li>The Fed does <b>not</b> set your EMI. The RBI does, and it already raised the repo rate by 0.50% to <b>6.00%</b> on 4 December.</li>
 <li>Who feels it most: people paying in dollars (students abroad, travellers, importers), people receiving dollars (NRI families, exporters, IT companies), gold buyers, and share market investors.</li></ul>
 
@@ -848,17 +856,17 @@ const GUIDES = [
 <h3>🏭 Businesses</h3>
 <p>Companies that borrowed in dollars pay more, both in interest and in rupees per dollar. Importers pay more; many hedge with currency futures. Exporters gain.</p>
 
-<h3>What could happen tonight: four outcomes</h3>
+<h3>The four possible outcomes, and which one happened</h3>
 <div style="overflow-x:auto"><table class="t"><tr><th>Outcome</th><th class="n">Market odds</th><th>What usually follows in India</th></tr>
 <tr><td><b>+0.25%</b>, calm message (one more hike or fewer in 2027)</td><td class="n" rowspan="2">≈95%</td><td>Little change, maybe relief: rupee steady, shares calm.</td></tr>
-<tr><td><b>+0.25%</b>, tough message (two or more hikes in 2027)</td><td>Dollar up, rupee weaker, foreign selling, gold softer globally, IT shares under pressure.</td></tr>
+<tr><td><b>+0.25%</b>, tough message (two or more hikes in 2027) <b>✅ this happened</b></td><td>Dollar up, rupee weaker, foreign selling, gold softer globally, IT shares under pressure.</td></tr>
 <tr><td><b>+0.50%</b></td><td class="n">≈5%</td><td>A sharper version of the above.</td></tr>
 <tr><td><b>No change</b></td><td class="n">≈0%</td><td>Dollar down, rupee and gold up, shares rally.</td></tr></table></div>
 <p class="meta">These are common patterns, not predictions. Markets can react in unexpected ways.</p>
 
 <h3>What to watch, in India time</h3>
-<ul><li><b>Thu 10 Dec, 12:30 am:</b> Fed decision, statement and "dot plot" (each official's rate forecast for 2027).</li>
-<li><b>Thu 10 Dec, 1:00 am:</b> Kevin Warsh's press conference.</li>
+<ul><li>✅ <b>Thu 10 Dec, 12:30 am:</b> Fed decision, statement and "dot plot" (each official's rate forecast for 2027).</li>
+<li>✅ <b>Thu 10 Dec, 1:00 am:</b> Kevin Warsh's press conference.</li>
 <li><b>Thu 10 Dec, 9:00 am / 9:15 am:</b> rupee market opens / Sensex and Nifty open with the first reaction.</li>
 <li><b>Thu 10 Dec, 7:00 pm:</b> US inflation for November.</li>
 <li><b>Mon 14 Dec, 4:00 pm:</b> India's retail inflation for November.</li>
@@ -880,10 +888,18 @@ const GUIDES = [
 <p><b>Is gold going to fall?</b> No one can say. Globally, higher US rates are usually negative for gold, but a weaker rupee supports the Indian price.</p>
 <p><b>I'm an NRI. Does this help me?</b> If the rupee weakens, each dollar or dirham sent home buys more rupees. Whether to time a transfer is your call.</p>
 <div class="callout">Information only. Wisecrest does not give investment advice or predictions. Check figures with your bank or adviser before acting.</div>`,
-`<div class="callout warn"><b>⏳ नतीजे का इंतज़ार।</b> फ़ेड का फ़ैसला <b>गुरुवार 10 दिसंबर, रात 12:30 बजे (भारतीय समय)</b> आएगा (न्यूयॉर्क में बुधवार 9 दिसंबर, दोपहर 2 बजे)। चेयरमैन केविन वॉर्श की प्रेस कॉन्फ़्रेंस <b>रात 1:00 बजे</b>। नतीजा आते ही यह पेज अपडेट होगा।</div>
+`<div class="callout warn"><b>✅ नतीजा (10 दिसंबर, रात 12:30 बजे IST):</b> फ़ेड ने <b>दर 0.25% बढ़ाकर 4.00–4.25%</b> की। सभी 12 वोटिंग सदस्य सहमत। अधिकारियों के अनुमान <b>2027 में कम से कम दो और बढ़ोतरी</b> दिखाते हैं, 18 में से 8 तीन मानते हैं। भारतीय बाज़ार आज सुबह 9 बजे से प्रतिक्रिया देंगे।</div>
+<h3>फ़ेड ने क्या तय किया</h3>
+<div style="overflow-x:auto"><table class="t"><tr><th>मुद्दा</th><th class="n">नतीजा</th></tr>
+<tr><td>फ़ेड दर</td><td class="n"><b>4.00–4.25%</b> (पहले 3.75–4.00%)</td></tr>
+<tr><td>वोट</td><td class="n">12–0, कोई असहमति नहीं</td></tr>
+<tr><td>इस साल बढ़ोतरी</td><td class="n">2 (सितंबर और दिसंबर)</td></tr>
+<tr><td>2027 के लिए अधिकारियों का मध्य अनुमान</td><td class="n">कम से कम 2 और बढ़ोतरी; 18 में से 8 तीन मानते हैं</td></tr>
+<tr><td>पहली प्रतिक्रिया (अमेरिका, 9 दिसंबर)</td><td class="n">डॉलर इंडेक्स +0.4%, 105.12; अमेरिकी 10-साल यील्ड 4.95% (−0.06); 2-साल 4.79%; अमेरिकी शेयर लगभग −0.5%; सोना थोड़ा नीचे</td></tr></table></div>
+<p>बाज़ार को बढ़ोतरी ने नहीं, आगे के रास्ते ने चौंकाया: सितंबर में अधिकारी 2027 में कोई बढ़ोतरी नहीं मान रहे थे; अब मध्य अनुमान दो का है। राष्ट्रपति ट्रंप की कटौती की सार्वजनिक माँग के बावजूद फ़ेड ने दर बढ़ाई।</p>
 <h3>30 सेकंड में</h3>
-<ul><li>अमेरिका का केंद्रीय बैंक (फ़ेड) अपनी ब्याज दर <b>0.25%</b> बढ़ाकर 3.75–4.00% से <b>4.00–4.25%</b> कर सकता है। बाज़ार इसकी संभावना लगभग 95% मान रहा है; 0.50% की बड़ी बढ़ोतरी लगभग 5%; कोई बदलाव नहीं लगभग 0%।</li>
-<li>बढ़ोतरी पहले से अपेक्षित है। भारत पर असर इस बात से होगा कि <b>फ़ेड 2027 के बारे में क्या कहता है</b>: आगे और बढ़ोतरी के संकेत = मज़बूत डॉलर, रुपये पर दबाव।</li>
+<ul><li>अमेरिका के केंद्रीय बैंक (फ़ेड) ने ब्याज दर <b>0.25%</b> बढ़ाकर 3.75–4.00% से <b>4.00–4.25%</b> की, जैसी उम्मीद थी।</li>
+<li>2027 का संदेश <b>सख़्त</b> रहा: आगे और बढ़ोतरी। इससे आम तौर पर डॉलर मज़बूत होता है और रुपये, सोने और भारत में विदेशी निवेश पर दबाव पड़ता है।</li>
 <li>आपकी EMI फ़ेड <b>तय नहीं</b> करता, RBI करता है, और उसने 4 दिसंबर को रेपो 0.50% बढ़ाकर <b>6.00%</b> कर दिया है।</li>
 <li>सबसे ज़्यादा असर: डॉलर में ख़र्च करने वाले (विदेश में पढ़ रहे छात्र, यात्री, आयातक), डॉलर पाने वाले (NRI परिवार, निर्यातक, IT कंपनियाँ), सोना ख़रीदने वाले और शेयर निवेशक।</li></ul>
 
@@ -978,17 +994,17 @@ const GUIDES = [
 <h3>🏭 कारोबार</h3>
 <p>डॉलर में उधार लेने वाली कंपनियों को ब्याज और रुपये, दोनों में ज़्यादा चुकाना पड़ता है। आयातक ज़्यादा चुकाते हैं; कई करेंसी फ़्यूचर्स से हेज करते हैं। निर्यातकों को फ़ायदा।</p>
 
-<h3>आज रात क्या हो सकता है: चार नतीजे</h3>
+<h3>चार संभावित नतीजे, और क्या हुआ</h3>
 <div style="overflow-x:auto"><table class="t"><tr><th>नतीजा</th><th class="n">बाज़ार की संभावना</th><th>भारत में आम तौर पर क्या होता है</th></tr>
 <tr><td><b>+0.25%</b>, नरम संदेश (2027 में एक या कम बढ़ोतरी)</td><td class="n" rowspan="2">≈95%</td><td>ज़्यादा हलचल नहीं, शायद राहत: रुपया स्थिर, शेयर शांत।</td></tr>
-<tr><td><b>+0.25%</b>, सख़्त संदेश (2027 में दो या ज़्यादा बढ़ोतरी)</td><td>डॉलर ऊपर, रुपया कमज़ोर, विदेशी बिकवाली, विदेश में सोना नरम, IT शेयरों पर दबाव।</td></tr>
+<tr><td><b>+0.25%</b>, सख़्त संदेश (2027 में दो या ज़्यादा बढ़ोतरी) <b>✅ यही हुआ</b></td><td>डॉलर ऊपर, रुपया कमज़ोर, विदेशी बिकवाली, विदेश में सोना नरम, IT शेयरों पर दबाव।</td></tr>
 <tr><td><b>+0.50%</b></td><td class="n">≈5%</td><td>ऊपर वाला असर, और तेज़।</td></tr>
 <tr><td><b>कोई बदलाव नहीं</b></td><td class="n">≈0%</td><td>डॉलर नीचे, रुपया और सोना ऊपर, शेयरों में तेज़ी।</td></tr></table></div>
 <p class="meta">ये आम रुझान हैं, भविष्यवाणी नहीं। बाज़ार अप्रत्याशित ढंग से भी चल सकता है।</p>
 
 <h3>क्या देखें, भारतीय समय में</h3>
-<ul><li><b>गुरु 10 दिसंबर, रात 12:30:</b> फ़ेड का फ़ैसला, बयान और "डॉट प्लॉट" (2027 की दरों पर हर अधिकारी का अनुमान)।</li>
-<li><b>गुरु 10 दिसंबर, रात 1:00:</b> केविन वॉर्श की प्रेस कॉन्फ़्रेंस।</li>
+<ul><li>✅ <b>गुरु 10 दिसंबर, रात 12:30:</b> फ़ेड का फ़ैसला, बयान और "डॉट प्लॉट" (2027 की दरों पर हर अधिकारी का अनुमान)।</li>
+<li>✅ <b>गुरु 10 दिसंबर, रात 1:00:</b> केविन वॉर्श की प्रेस कॉन्फ़्रेंस।</li>
 <li><b>गुरु 10 दिसंबर, सुबह 9:00 / 9:15:</b> करेंसी बाज़ार / सेंसेक्स-निफ़्टी खुलते ही पहली प्रतिक्रिया।</li>
 <li><b>गुरु 10 दिसंबर, शाम 7:00:</b> नवंबर की अमेरिकी महँगाई।</li>
 <li><b>सोम 14 दिसंबर, शाम 4:00:</b> नवंबर की भारतीय खुदरा महँगाई।</li>
@@ -1155,7 +1171,7 @@ const GLOSSARY = [
 
 /* ================= news ================= */
 const NEWS = [
- { d: "2026-12-09", tag: ["Fed", "फ़ेड"], t: ["US Fed decides tonight: what it means for India", "अमेरिकी फ़ेड का फ़ैसला आज रात: भारत पर असर"], p: ["A 0.25% hike to 4.00–4.25% is expected at 12:30 am IST on 10 Dec. The rupee, gold, petrol, shares, NRIs and students abroad could all feel it; the guidance on 2027 matters most.", "10 दिसंबर रात 12:30 बजे 0.25% बढ़ोतरी (4.00–4.25%) की उम्मीद। रुपया, सोना, पेट्रोल, शेयर, NRI और विदेश में छात्र, सब पर असर; 2027 के संकेत सबसे अहम।"], g: "fed" },
+ { d: "2026-12-09", tag: ["Fed", "फ़ेड"], t: ["US Fed raises rates to 4.00–4.25%, signals two more hikes in 2027", "अमेरिकी फ़ेड ने दर 4.00–4.25% की, 2027 में दो और बढ़ोतरी के संकेत"], p: ["Unanimous 0.25% hike. The tougher outlook for 2027 usually means a stronger dollar and pressure on the rupee, gold and foreign flows into India. Full India impact explained.", "सर्वसम्मति से 0.25% बढ़ोतरी। 2027 का सख़्त संकेत आम तौर पर मज़बूत डॉलर और रुपये, सोने व भारत में विदेशी निवेश पर दबाव लाता है। भारत पर पूरा असर पढ़ें।"], g: "fed" },
  { d: "2026-12-04", tag: ["RBI", "RBI"], t: ["RBI raises repo rate by 0.50% to 6.00%", "RBI ने रेपो रेट 0.50% बढ़ाकर 6.00% किया"], p: ["Bigger than expected; second hike in a row. Repo-linked home loan EMIs (or tenures) rise again at the next reset: ₹50 lakh over 20 years, about ₹1,569 more a month. Next meeting 3–5 Feb 2027.", "उम्मीद से बड़ी, लगातार दूसरी बढ़ोतरी। रेपो से जुड़े होम लोन की EMI (या अवधि) अगले रीसेट पर फिर बढ़ेगी: ₹50 लाख, 20 साल पर लगभग ₹1,569 महीना ज़्यादा। अगली बैठक 3–5 फ़रवरी 2027।"], g: "repoloan", tool: "repo" },
  { d: "2026-10-07", tag: ["RBI", "RBI"], t: ["RBI raises repo rate to 5.50%", "RBI ने रेपो रेट 5.50% किया"], p: ["First hike since February 2023. Repo-linked home loan EMIs (or tenures) will rise at the next reset. ₹50 lakh over 20 years: about ₹800 more a month.", "फ़रवरी 2023 के बाद पहली बढ़ोतरी। रेपो से जुड़े होम लोन की EMI (या अवधि) अगले रीसेट पर बढ़ेगी। ₹50 लाख, 20 साल: लगभग ₹800 महीना ज़्यादा।"], g: "repoloan", tool: "repo" },
  { d: "2026-10-01", tag: ["Savings", "बचत"], t: ["Small savings rates unchanged for Oct–Dec", "अक्टूबर–दिसंबर के लिए छोटी बचत दरें वही"], p: [`PPF stays at ${SMALL.ppf}%, SSY and SCSS at ${SMALL.scss}%, NSC at ${SMALL.nsc}%.`, `PPF ${SMALL.ppf}%, SSY और SCSS ${SMALL.scss}%, NSC ${SMALL.nsc}% पर बरकरार।`], tool: "ppf" },
@@ -1227,7 +1243,7 @@ const PULSE = {
   // Currencies against the rupee, worked out from ECB euro reference rates (AED, SAR from their fixed dollar pegs).
   fx: { d: "2026-11-27", src: ["ECB euro reference rates (cross rates)", "ECB यूरो संदर्भ दरें (क्रॉस रेट)"],
     eur: { "USD": 1.0957, "JPY": 174.81, "GBP": 0.83504, "CHF": 0.9157, "AUD": 1.6431, "CAD": 1.5608, "CNY": 7.2912, "SGD": 1.4132, "INR": 101.9040 }, prevEur: null },
-  rates: { repo: 6.00, sdf: 5.75, msf: 6.25, cpi: 6.09, cpiPrev: 5.54, food: 8.94, cpiMonth: ["October 2026", "अक्टूबर 2026"], fed: "3.75–4.00%" }
+  rates: { repo: 6.00, sdf: 5.75, msf: 6.25, cpi: 6.09, cpiPrev: 5.54, food: 8.94, cpiMonth: ["October 2026", "अक्टूबर 2026"], fed: "4.00–4.25%" }
 };
 
 /* Timeline of what happened (newest first) — "why" in our own words, with the effect. */
@@ -1380,7 +1396,7 @@ const SEC = {
       [["Inflation above the limit", "महँगाई सीमा से ऊपर"], ["Retail inflation was 6.09% in October, above RBI's 2–6% band. Food was up 8.94%.", "अक्टूबर में खुदरा महँगाई 6.09% रही, RBI के 2–6% दायरे से ऊपर। खाना 8.94% महँगा।"]],
       [["Oil & the rupee", "तेल और रुपया"], ["Costly oil and a weak rupee push up prices across the economy.", "महँगा तेल और कमज़ोर रुपया पूरी अर्थव्यवस्था में दाम बढ़ाते हैं।"]],
       [["RBI turned 'tight'", "RBI का सख़्त रुख़"], ["RBI raised repo to 5.50% on 7 Oct and by another 0.50% to 6.00% on 4 Dec, staying in 'calibrated tightening' mode – more hikes are possible.", "7 अक्टूबर को RBI ने रेपो 5.50% किया और 'सधी हुई सख़्ती' का रुख़ अपनाया – और बढ़ोतरी संभव।"]],
-      [["US rates rising too", "अमेरिका में भी दरें बढ़ रहीं"], ["A US hike on 9 Dec would put more pressure on the rupee, which RBI also watches.", "9 दिसंबर को अमेरिकी बढ़ोतरी रुपये पर और दबाव डालेगी, जिस पर RBI की भी नज़र है।"]]
+      [["US rates rising too", "अमेरिका में भी दरें बढ़ रहीं"], ["The US Fed raised rates to 4.00–4.25% on 9 Dec and signalled two more hikes in 2027, adding pressure on the rupee, which RBI also watches.", "अमेरिकी फ़ेड ने 9 दिसंबर को दर 4.00–4.25% की और 2027 में दो और बढ़ोतरी के संकेत दिए; इससे रुपये पर दबाव, जिस पर RBI की भी नज़र है।"]]
     ],
     chain: [["Oil & food prices rise", "तेल और खाने के दाम बढ़े"], ["Inflation 6.09%", "महँगाई 6.09%"], ["RBI raises repo", "RBI रेपो बढ़ाता है"], ["Banks raise loan rates", "बैंक लोन दरें बढ़ाते हैं"], ["Floating EMIs rise", "फ़्लोटिंग EMI बढ़ती है"], ["FD rates follow, slowly", "FD दरें धीरे-धीरे बढ़ती हैं"]],
     means: [
@@ -1515,7 +1531,7 @@ function heroCards(k) {
   if (k === "rupee") { const r = P.rupee;
     return card(["1 US dollar", "1 अमेरिकी डॉलर"], fmtFx(r.v), T(["Higher number = weaker rupee", "बड़ा नंबर = कमज़ोर रुपया"]), [[["vs previous day", "पिछले दिन से"], delta(r.v, r.prev.v, 2, 1)], [["vs record low (8 Oct)", "रिकॉर्ड निचले स्तर (8 अक्टूबर) से"], delta(r.v, r.low.v, 2, 1)], [["vs 1 year ago", "1 साल पहले से"], delta(r.v, r.y1.v, 2, 1)]]) + card(["1 euro", "1 यूरो"], fmtFx(fxInr(P.fx.eur, "EUR")), "ECB") + card(["1 UAE dirham", "1 यूएई दिरहम"], fmtFx(fxInr(P.fx.eur, "AED")), T(["via the fixed $ peg", "तय $ पेग से"])); }
   if (k === "interest") { const r = P.rates;
-    return card(["RBI repo rate", "RBI रेपो रेट"], pct(r.repo), T(["since 4 Dec 2026 (+0.50%)", "4 दिसंबर 2026 से (+0.50%)"])) + card(["Retail inflation", "खुदरा महँगाई"], pct(r.cpi), `${T(r.cpiMonth)} · ${T(["food", "खाना"])} ${pct(r.food)}`, [[["vs September", "सितंबर से"], { cls: "dn", arr: "up", txt: "+" + (r.cpi - r.cpiPrev).toFixed(2) + T([" pts", " अंक"]) }]]) + card(["US Fed rate", "अमेरिकी फ़ेड दर"], r.fed, T(["decision on 9 Dec", "9 दिसंबर को फ़ैसला"])) + card(["Best 1-yr FD (our list)", "सबसे अच्छी 1-साल FD (हमारी सूची)"], pct(sorted(1, "g")[0].v), sorted(1, "g")[0].n); }
+    return card(["RBI repo rate", "RBI रेपो रेट"], pct(r.repo), T(["since 4 Dec 2026 (+0.50%)", "4 दिसंबर 2026 से (+0.50%)"])) + card(["Retail inflation", "खुदरा महँगाई"], pct(r.cpi), `${T(r.cpiMonth)} · ${T(["food", "खाना"])} ${pct(r.food)}`, [[["vs September", "सितंबर से"], { cls: "dn", arr: "up", txt: "+" + (r.cpi - r.cpiPrev).toFixed(2) + T([" pts", " अंक"]) }]]) + card(["US Fed rate", "अमेरिकी फ़ेड दर"], r.fed, T(["raised 0.25% on 9 Dec", "9 दिसंबर को 0.25% बढ़ी"])) + card(["Best 1-yr FD (our list)", "सबसे अच्छी 1-साल FD (हमारी सूची)"], pct(sorted(1, "g")[0].v), sorted(1, "g")[0].n); }
   return "";
 }
 function cityTable() { const c = PULSE.cities;
