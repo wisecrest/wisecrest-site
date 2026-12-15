@@ -3,14 +3,10 @@
 name: Rebuild website
 
 on:
-  workflow_run:
-    workflows: ["Money Pulse daily update"]
-    types: [completed]
+  # Automatic runs switched off by Pradeep on 15 Dec 2026 (was: after Money Pulse + nightly 21:10 UTC).
   push:
     branches: [main]
     paths: ["site-src/**", "chat.js"]
-  schedule:
-    - cron: "10 21 * * *"   # every evening, picks up rates approved in BB Admin during the day
   workflow_dispatch:
 
 permissions:

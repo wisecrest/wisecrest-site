@@ -3,8 +3,9 @@
 # To stop it: GitHub → Actions → "Money Pulse daily update" → ••• → Disable workflow.
 name: Money Pulse daily update
 on:
-  schedule:
-    - cron: "23 16 * * 1-5"   # 16:23 UTC (9:53 pm IST) on weekdays, after the ECB publishes
+  # Automatic schedule switched off by Pradeep on 15 Dec 2026. To turn back on, restore:
+  # schedule:
+  #   - cron: "23 16 * * 1-5"
   workflow_dispatch: {}
 permissions:
   contents: write
